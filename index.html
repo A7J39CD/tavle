@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Min tavle</title>
+  <link rel="icon" href="icons/partlycloudy_day.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <div id="clock" class="clock">--:--</div>
+      <div id="date" class="date"></div>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="card weather-section">
+      <h2>Vær</h2>
+      <div id="weather" class="weather"></div>
+      <p class="credit">Værdata fra <a href="https://www.yr.no" target="_blank" rel="noopener">yr.no</a> / Meteorologisk institutt</p>
+    </section>
+
+    <section class="card departures-section">
+      <h2>Avganger</h2>
+      <div id="departures" class="departures"></div>
+    </section>
+
+    <section class="card news-section">
+      <div class="news-head">
+        <h2>Nyheter</h2>
+        <div id="news-tabs" class="tabs" role="tablist"></div>
+      </div>
+      <ul id="news" class="news"></ul>
+      <p id="news-updated" class="credit"></p>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/weather.js"></script>
+  <script src="js/departures.js"></script>
+  <script src="js/news.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
