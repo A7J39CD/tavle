@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:23:03.549Z",
+  "updated": "2026-12-13T09:13:21.756Z",
   "sources": [
     {
       "id": "nrk",
@@ -105,12 +105,78 @@
           "link": "https://www.nrk.no/sapmi/sametingsrad-mister-oppdrag-etter-klimamotet-i-antalya-1.18095541",
           "date": "2026-12-10T16:31:17.000Z"
         }
-      ]
+      ],
+      "error": "HTTP 429"
     },
     {
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Fest setebeltene: Så mye kan nettleien øke frem mot 2034",
+          "link": "https://www.vg.no/nyheter/i/oMA4OB/fest-setebeltene-saa-mye-kan-nettleien-oeke-frem-mot-2034?utm_medium=rss",
+          "date": "2026-12-13T09:01:14.000Z"
+        },
+        {
+          "title": "Kongelige pass­opplysninger på avveie – Fiji tar grep",
+          "link": "https://www.vg.no/nyheter/i/WmO4bk/kongelige-passopplysninger-paa-avveie-fiji-tar-grep?utm_medium=rss",
+          "date": "2026-12-13T07:59:39.000Z"
+        },
+        {
+          "title": "Lynrask scoring av Brandsegg-Nygård da Red Wings tapte på straffer",
+          "link": "https://www.vg.no/sport/i/bkn95d/nhl-michael-brandsegg-nygaard-scoret-etter-32-sekunder?utm_medium=rss",
+          "date": "2026-12-13T07:58:37.000Z"
+        },
+        {
+          "title": "– Jeg ble ofte truet på livet",
+          "link": "https://www.vg.no/nyheter/i/WmOArk/toini-18-jeg-ble-ofte-truet-paa-livet?utm_medium=rss",
+          "date": "2026-12-13T07:51:51.000Z"
+        },
+        {
+          "title": "Dommer stanser Trumps golfplaner i Washington",
+          "link": "https://www.vg.no/nyheter/i/OyQLGl/golfbaneprosjekt-i-washington-stanset-inntil-videre-nok-en-juridisk-smell-for-trump?utm_medium=rss",
+          "date": "2026-12-13T05:08:02.000Z"
+        },
+        {
+          "title": "Opplysninger til VG: Myrseth fikk sterk kritikk i møte med LO",
+          "link": "https://www.vg.no/nyheter/i/Oypx31/lo-topper-har-fremmet-kritikk-mot-naeringsminister-cecilie-myrseth?utm_medium=rss",
+          "date": "2026-12-13T05:00:11.000Z"
+        },
+        {
+          "title": "Avtale mellom Canada og India – kutter tollen på nesten alt",
+          "link": "https://www.vg.no/nyheter/i/dJloyJ/avtale-mellom-canada-og-india-kutter-tollen-paa-nesten-alt?utm_medium=rss",
+          "date": "2026-12-13T04:28:02.000Z"
+        },
+        {
+          "title": "Trump: Putin deltar på G20-møtet via video",
+          "link": "https://www.vg.no/nyheter/i/OyQLVV/trump-putin-deltar-paa-g20-moetet-via-video?utm_medium=rss",
+          "date": "2026-12-13T02:22:06.000Z"
+        },
+        {
+          "title": "Dette har aldri skjedd i Serie A-historien: – Blir kaos og drama",
+          "link": "https://www.vg.no/sport/i/OyQ7O1/derby-della-capitale-lazio-og-roma-moetes-til-historisk-derby-paa-vg?utm_medium=rss",
+          "date": "2026-12-12T23:02:56.000Z"
+        },
+        {
+          "title": "Sesongen over for Timon Haugan",
+          "link": "https://www.vg.no/sport/i/Lonv7x/sesongen-over-for-timon-haugan?utm_medium=rss",
+          "date": "2026-12-12T22:08:37.000Z"
+        },
+        {
+          "title": "Stemmetrøbbel under «Skal vi danse»-finalen",
+          "link": "https://www.vg.no/nyheter/i/GPazR6/tv-2-stemmetroebbel-under-skal-vi-danse-finalen?utm_medium=rss",
+          "date": "2026-12-12T21:56:56.000Z"
+        },
+        {
+          "title": "Ute av «Skal vi danse»-finalen: – Reisen vår slutter ikke her",
+          "link": "https://www.vg.no/rampelys/i/9BOjqr/foerste-par-ut-av-skal-vi-danse-finalen?utm_medium=rss",
+          "date": "2026-12-12T21:46:56.000Z"
+        },
+        {
+          "title": "Vonde EM-dager for Nora Mørk: – Utrolig trist",
+          "link": "https://www.vg.no/sport/i/xJ31jp/vonde-em-dager-for-nora-moerk-utrolig-trist?utm_medium=rss",
+          "date": "2026-12-12T21:43:01.000Z"
+        },
         {
           "title": "Blir Fosen-minister: Vedum frykter rettssaker og støy",
           "link": "https://www.vg.no/nyheter/i/EbpOlK/fosen-saken-terje-aasland-overtar-ansvaret?utm_medium=rss",
@@ -142,74 +208,9 @@
           "date": "2026-12-12T19:20:18.000Z"
         },
         {
-          "title": "«Skal vi danse»-finalen: – Ufattelig sensuelt og vakkert",
+          "title": "Victoria Nadine vant «Skal vi danse»",
           "link": "https://www.vg.no/rampelys/i/j3BWoz/skal-vi-danse-finale-2026?utm_medium=rss",
           "date": "2026-12-12T19:05:10.000Z"
-        },
-        {
-          "title": "Storbrann i Trondheim: – Kunne ikke ha vært der i mange flere minutter",
-          "link": "https://www.vg.no/nyheter/i/z0gdpw/storbrann-i-trondheim-skjoente-ikke-hva-som-foregikk?utm_medium=rss",
-          "date": "2026-12-12T18:21:05.000Z"
-        },
-        {
-          "title": "Bodø: Har bestemt at sint elgku kan skytes",
-          "link": "https://www.vg.no/nyheter/i/LonvLP/bodoe-sint-elgku-skal-skytes?utm_medium=rss",
-          "date": "2026-12-12T18:15:09.000Z"
-        },
-        {
-          "title": "Mann skal ha onanert foran gjester på «The Well»",
-          "link": "https://www.vg.no/nyheter/i/JnJKpX/the-well-tiltalt-for-aa-ha-onanert?utm_medium=rss",
-          "date": "2026-12-12T17:43:49.000Z"
-        },
-        {
-          "title": "Verste Klæbo-rekke på ti år: – Som spådd og fryktet",
-          "link": "https://www.vg.no/sport/i/j3B8Ko/heggen-spurtet-ned-klaebo-igjen-verste-klaebo-rekke-paa-ti-aar?utm_medium=rss",
-          "date": "2026-12-12T17:37:33.000Z"
-        },
-        {
-          "title": "Finaleklare: Én peker seg ut som favoritt",
-          "link": "https://www.vg.no/rampelys/i/7PKXB3/skal-vi-danse-dette-er-favoritten?utm_medium=rss",
-          "date": "2026-12-12T17:07:05.000Z"
-        },
-        {
-          "title": "Feller knallhard Liverpool-dom: – Ikke gode nok",
-          "link": "https://www.vg.no/sport/i/WmO97g/liverpool-leeds-i-premier-league-uavgjort?utm_medium=rss",
-          "date": "2026-12-12T16:53:07.000Z"
-        },
-        {
-          "title": "Milla (21) klikket etter nytt fall: – Jeg ble hissig",
-          "link": "https://www.vg.no/sport/i/oMAd1K/ny-nedtur-for-norsk-haap-opploest-i-taarer?utm_medium=rss",
-          "date": "2026-12-12T16:28:47.000Z"
-        },
-        {
-          "title": "Kjempehopp sikret Lindvik sterk verdenscupseier i Tyskland",
-          "link": "https://www.vg.no/sport/i/R19P4x/kjempehopp-sikret-marius-lindvik-sterk-verdenscupseier-i-tyskland?utm_medium=rss",
-          "date": "2026-12-12T16:22:59.000Z"
-        },
-        {
-          "title": "Her er samlivs­terapeutens viktigste råd",
-          "link": "https://www.vg.no/nyheter/i/WmOPqj/samlivsterapeutens-raad-til-de-roedgroenne?utm_medium=rss",
-          "date": "2026-12-12T16:13:36.000Z"
-        },
-        {
-          "title": "Glimt-veteranen Saltnes signerte ny kontrakt: – Jeg er stolt",
-          "link": "https://www.vg.no/sport/i/4E16WV/glimt-veteranen-saltnes-signerte-ny-kontrakt-innroemmer-usikkerhet?utm_medium=rss",
-          "date": "2026-12-12T16:09:50.000Z"
-        },
-        {
-          "title": "Voldtekts­tiltalt forfatter skal ha tilstått – politiet henla likevel saken",
-          "link": "https://www.vg.no/rampelys/i/aGPxx4/voldtektssak-mot-forfatter-klagde-paa-henleggelse?utm_medium=rss",
-          "date": "2026-12-12T16:08:47.000Z"
-        },
-        {
-          "title": "Gravid kvinne drept i israelsk angrep i Gaza: baby operert ut i live",
-          "link": "https://www.vg.no/nyheter/i/WmO9kd/fire-drept-i-nye-israelske-angrep-paa-gazastripen?utm_medium=rss",
-          "date": "2026-12-12T15:44:39.000Z"
-        },
-        {
-          "title": "Verdens største dyrebro har åpnet",
-          "link": "https://www.vg.no/nyheter/i/ARlX85/verdens-stoerste-dyrebro-har-aapnet?utm_medium=rss",
-          "date": "2026-12-12T15:21:20.000Z"
         }
       ]
     },
@@ -217,6 +218,66 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Wall Street Sees the S&P 500 Near 8,600 by the End of 2027. Earnings Have to Do the Heavy Lifting.",
+          "link": "https://www.fool.com/investing/2026/12/13/wall-street-sees-the-s-and-p-500-near-8600-by-the-end-of-2027-earnings-have-to-do-the-heavy-lifting/?.tsrc=rss",
+          "date": "2026-12-13T08:20:02.000Z"
+        },
+        {
+          "title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In",
+          "link": "https://beincrypto.com/bofa-bear-market-warning-signs-flashing/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2026-12-13T08:00:00.000Z"
+        },
+        {
+          "title": "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
+          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/jordi-visser-ai-uncertainty-s-p-500-meme-coin-sees-bitcoin-as-the-future/cN5tgp1R9z8?.tsrc=rss",
+          "date": "2026-12-13T06:07:14.000Z"
+        },
+        {
+          "title": "Warren Buffett Called Economic Forecasts an \"Expensive Distraction.\" History Says He Was Right About the Stock Market.",
+          "link": "https://www.fool.com/investing/2026/12/12/warren-buffett-called-economic-forecasts-an-expensive-distraction-history-says-he-was-right-about-the-stock-market/?.tsrc=rss",
+          "date": "2026-12-13T04:33:02.000Z"
+        },
+        {
+          "title": "Is Treeline Biosciences (TRLN) Fully Valued On Its Recent Rally And Shelf Filing?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/treeline-biosciences-trln-fully-valued-041025234.html?.tsrc=rss",
+          "date": "2026-12-13T04:10:25.000Z"
+        },
+        {
+          "title": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+          "link": "https://www.fool.com/investing/2026/12/12/these-4-stocks-have-risen-since-the-sell-off-began-here-s-what-they-have-in-common/?.tsrc=rss",
+          "date": "2026-12-13T03:12:02.000Z"
+        },
+        {
+          "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
+          "link": "https://247wallst.com/investing/2026/12/12/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/?.tsrc=rss",
+          "date": "2026-12-13T02:47:00.000Z"
+        },
+        {
+          "title": "‘The Majority of AI Companies Will Fail,’ Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here’s What the Wilder Market He Expects Means for a 65-Year-Old With $1 Million",
+          "link": "https://247wallst.com/investing/2026/12/12/the-majority-of-ai-companies-will-fail-former-cisco-ceo-john-chambers-just-said-he-ran-it-through-the-dot-com-crash-heres-what-the-wilder-market-he-expects-means-for-a-65-year-old-with-1-mil/?.tsrc=rss",
+          "date": "2026-12-13T01:17:00.000Z"
+        },
+        {
+          "title": "The Stock Market Has Repeated a Pattern Seen Only 6 Times in Nearly a Century. History Says What Tends to Come Next.",
+          "link": "https://www.fool.com/investing/2026/12/12/the-stock-market-has-repeated-a-pattern-seen-only-6-times-in-nearly-a-century-history-says-what-tends-to-come-next/?.tsrc=rss",
+          "date": "2026-12-13T00:07:02.000Z"
+        },
+        {
+          "title": "Michael Dell Bought Out His Own Shareholders in 2013. Carl Icahn Warned They Were Being ‘Forced to Sell’ Too Cheap. His Dell Shares Are Worth About $80 Billion Today",
+          "link": "https://247wallst.com/investing/2026/12/12/michael-dell-bought-out-his-own-shareholders-in-2013-carl-icahn-warned-they-were-being-forced-to-sell-too-cheap-his-dell-shares-are-worth-about-80-billion-today/?.tsrc=rss",
+          "date": "2026-12-12T22:23:00.000Z"
+        },
+        {
+          "title": "Warren Buffett Wrote in March 2000 That He Had \"No Insights\" Into Tech Stocks. His Berkshire Hathaway Then Gained 65% While the Nasdaq Lost 78%.",
+          "link": "https://www.fool.com/investing/2026/12/12/warren-buffett-wrote-in-march-2000-that-he-had-no-insights-into-tech-stocks-his-berkshire-hathaway-then-gained-65-while-the-nasdaq-lost-78/?.tsrc=rss",
+          "date": "2026-12-12T22:04:02.000Z"
+        },
+        {
+          "title": "Why Mama's Creations Stock Plunged This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2026/12/12/why-mamas-creations-stock-plunged-this-week/?.tsrc=rss",
+          "date": "2026-12-12T22:00:31.000Z"
+        },
         {
           "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
           "link": "https://247wallst.com/investing/2026/12/12/warren-buffett-first-bought-chevron-when-oil-fell-below-zero-heres-what-5000-invested-then-is-worth/?.tsrc=rss",
@@ -256,66 +317,6 @@
           "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
           "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
           "date": "2026-12-12T16:00:00.000Z"
-        },
-        {
-          "title": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/plunging-bank-stocks-dangerous-sign-143000946.html?.tsrc=rss",
-          "date": "2026-12-12T14:30:00.000Z"
-        },
-        {
-          "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
-          "link": "https://www.fool.com/investing/2026/12/12/this-unstoppable-cybersecurity-etf-obliterated-s-and-p-500-in-2026-buy-heading-2027/?.tsrc=rss",
-          "date": "2026-12-12T14:26:01.000Z"
-        },
-        {
-          "title": "President Donald Trump's Tax Policy Lit a $7.5 Trillion Fire Under Wall Street, but an Unlikely Catalyst May Pull the Plug",
-          "link": "https://www.fool.com/investing/2026/12/12/donald-trump-tax-policy-lit-75-trillion-fire-under-wall-street-but-unlikely-catalyst-may-pull-the-plug/?.tsrc=rss",
-          "date": "2026-12-12T14:22:02.000Z"
-        },
-        {
-          "title": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day",
-          "link": "https://finance.yahoo.com/markets/article/bofa-says-4-of-10-bear-market-warning-signs-are-flashing-red-chart-of-the-day-140000241.html?.tsrc=rss",
-          "date": "2026-12-12T14:00:00.000Z"
-        },
-        {
-          "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-          "link": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/?.tsrc=rss",
-          "date": "2026-12-12T13:33:33.000Z"
-        },
-        {
-          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?.tsrc=rss",
-          "date": "2026-12-12T13:17:00.000Z"
-        },
-        {
-          "title": "The stock market is losing its most important asset. Investors should be worried.",
-          "link": "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html?.tsrc=rss",
-          "date": "2026-12-12T13:00:00.000Z"
-        },
-        {
-          "title": "If the Stock Market’s Correction Turns Into a Crash, History Says This Sector Is the Place to Be",
-          "link": "https://www.fool.com/investing/2026/12/12/if-the-stock-markets-correction-turns-into-a-crash-history-says-this-sector-is-the-place-to-be/?.tsrc=rss",
-          "date": "2026-12-12T12:38:02.000Z"
-        },
-        {
-          "title": "A New S&P 500 ETF Targets High-Single-Digit Payouts—But Caps the Upside",
-          "link": "https://www.marketbeat.com/articles/a-new-s-and-p-500-etf-targets-high-single-digit-payouts-but-caps-the-upside/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "date": "2026-12-12T12:35:00.000Z"
-        },
-        {
-          "title": "Broadcom Is Up 11% in a Week. Is Its 100% Growth Guide Really That Good?",
-          "link": "https://www.tikr.com/blog/broadcom-is-up-11-in-a-week-is-its-100-growth-guide-really-that-good?ref=yahoofinance&tlnk=yf-261212-w3r425hw&.tsrc=rss",
-          "date": "2026-12-12T12:21:21.000Z"
-        },
-        {
-          "title": "Nearly Half of the S&P 500 Rides on Just 20 Stocks. Here's What That Means for Your Portfolio.",
-          "link": "https://www.fool.com/investing/2026/12/12/nearly-half-of-the-s-and-p-500-rides-on-just-20-stocks-here-s-what-that-means-for-your-portfolio/?.tsrc=rss",
-          "date": "2026-12-12T12:10:02.000Z"
-        },
-        {
-          "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
-          "link": "https://www.fool.com/investing/2026/12/12/history-says-2027-could-be-a-bumpy-ride-for-stocks-here-are-3-moves-i-d-make-before-january/?.tsrc=rss",
-          "date": "2026-12-12T11:43:01.000Z"
         }
       ]
     },
@@ -323,6 +324,21 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+          "link": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
+          "date": "2026-12-13T02:00:00.000Z"
+        },
+        {
+          "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
+          "link": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
+          "date": "2026-12-13T01:00:00.000Z"
+        },
+        {
+          "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+          "link": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+          "date": "2026-12-13T00:00:00.000Z"
+        },
         {
           "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
           "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
@@ -337,6 +353,11 @@
           "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
           "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
           "date": "2026-12-11T22:13:00.000Z"
+        },
+        {
+          "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+          "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+          "date": "2026-12-11T22:04:00.000Z"
         },
         {
           "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
@@ -402,26 +423,6 @@
           "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
           "link": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
           "date": "2026-12-11T14:00:00.000Z"
-        },
-        {
-          "title": "The CEO Is a Total Dork. That’s Good.",
-          "link": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
-          "date": "2026-12-11T11:35:00.000Z"
-        },
-        {
-          "title": "Alarm Bells are Ringing in the AI Ecosystem",
-          "link": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main",
-          "date": "2026-12-11T11:33:00.000Z"
-        },
-        {
-          "title": "What Past CEO Scandals Say About Nvidia’s Future",
-          "link": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
-          "date": "2026-12-11T10:30:00.000Z"
-        },
-        {
-          "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
-          "date": "2026-12-11T10:06:26.000Z"
         }
       ]
     }
