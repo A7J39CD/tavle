@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:14:56.384Z",
+  "updated": "2026-12-17T03:17:38.133Z",
   "sources": [
     {
       "id": "nrk",
@@ -46,6 +46,31 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Politijakt avslørte Nvidia-kupp til to milliarder kroner",
+          "link": "https://www.vg.no/nyheter/i/4EzELo/politijakt-avsloerte-nvidia-kupp-til-200-millioner-dollar?utm_medium=rss",
+          "date": "2026-12-17T02:57:48.000Z"
+        },
+        {
+          "title": "Google må betale milliardbot og la foreldre slå av AI",
+          "link": "https://www.vg.no/nyheter/i/aGWGv2/google-maa-betale-milliardbot-og-la-foreldre-slaa-av-ai?utm_medium=rss",
+          "date": "2026-12-17T02:12:38.000Z"
+        },
+        {
+          "title": "Politiet etterlyste julenissen etter blinkskuddet",
+          "link": "https://www.vg.no/nyheter/i/Oy3yQE/politiet-etterlyste-julenissen-naa-har-hun-meldt-seg?utm_medium=rss",
+          "date": "2026-12-17T01:18:19.000Z"
+        },
+        {
+          "title": "Nei, men er det ikke ...?",
+          "link": "https://www.vg.no/nyheter/i/yz7EJE/nvidia-sjef-jensen-huang-det-oppstaar-lookalike-konkurranser?utm_medium=rss",
+          "date": "2026-12-17T01:08:32.000Z"
+        },
+        {
+          "title": "Sex Pistols-gitarist hastet til sykehus",
+          "link": "https://www.vg.no/rampelys/i/9BEkXq/sex-pistols-gitarist-hastet-til-sykehus?utm_medium=rss",
+          "date": "2026-12-17T00:40:17.000Z"
+        },
         {
           "title": "Vannmagasinene tømmes, uvanlig lave nivåer",
           "link": "https://www.vg.no/nyheter/i/3B6pOX/vannmagasinene-toemmes-uvanlig-lave-nivaaer?utm_medium=rss",
@@ -120,31 +145,6 @@
           "title": "Taco Bell kommer til Norge",
           "link": "https://www.vg.no/nyheter/i/R1y5Ea/taco-bell-skal-aapne-i-oslo?utm_medium=rss",
           "date": "2026-12-16T17:40:09.000Z"
-        },
-        {
-          "title": "Mistet moren som barn – mandag døde faren",
-          "link": "https://www.vg.no/nyheter/i/7P5pQw/kim-tanaia-49-doede-etter-trafikkulykke?utm_medium=rss",
-          "date": "2026-12-16T17:39:16.000Z"
-        },
-        {
-          "title": "Kan bli dobbelt så dyr som Haaland",
-          "link": "https://www.vg.no/sport/i/j3zvXq/kan-bli-dobbelt-saa-dyr-som-haaland?utm_medium=rss",
-          "date": "2026-12-16T17:38:50.000Z"
-        },
-        {
-          "title": "Slottet om bilde av dronningen: – Alvorlig inngrep i privatlivet",
-          "link": "https://www.vg.no/rampelys/i/AR3rnj/kongehuset-fikk-medhold-tv4-felt-for-sykehusbilde?utm_medium=rss",
-          "date": "2026-12-16T16:52:50.000Z"
-        },
-        {
-          "title": "Skipresidenten om makspris: - Definitivt med på ideen",
-          "link": "https://www.vg.no/sport/i/AR3r23/skipresident-roger-finjord-aapner-for-makspris-i-barneidretten-vil-diskutere-barnehagemodell?utm_medium=rss",
-          "date": "2026-12-16T16:11:47.000Z"
-        },
-        {
-          "title": "Arild Hermstad er kreftfri",
-          "link": "https://www.vg.no/nyheter/i/AR3bxr/arild-hermstad-frisk-fra-kreft?utm_medium=rss",
-          "date": "2026-12-16T16:03:38.000Z"
         }
       ]
     },
@@ -153,9 +153,69 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-          "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss",
-          "date": "2026-12-16T23:02:18.000Z"
+          "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+          "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+          "date": "2026-12-17T02:51:58.000Z"
+        },
+        {
+          "title": "The Nasdaq Is in a Correction. 3 Consumer Stocks to Buy and Hold Through the Volatility.",
+          "link": "https://www.fool.com/investing/2026/12/16/the-nasdaq-is-in-a-correction-3-consumer-stocks-to-buy-and-hold-through-the-volatility/?.tsrc=rss",
+          "date": "2026-12-17T02:20:02.000Z"
+        },
+        {
+          "title": "Organigram Files Its Annual Financial Statements and MD&A",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/organigram-files-annual-financial-statements-014000933.html?.tsrc=rss",
+          "date": "2026-12-17T01:40:00.000Z"
+        },
+        {
+          "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
+          "link": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/?.tsrc=rss",
+          "date": "2026-12-17T01:20:02.000Z"
+        },
+        {
+          "title": "Democrats Will Officially Retake the House and Senate in Less Than 3 Weeks. Here's What History Says the Stock Market Will Do in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/16/democrats-will-officially-retake-the-house-and-senate-in-less-than-3-weeks-here-s-what-history-says-the-stock-market-will-do-in-2027/?.tsrc=rss",
+          "date": "2026-12-17T01:20:02.000Z"
+        },
+        {
+          "title": "‘The Second Fat Pitch Is Here,’ Morgan Stanley’s Mike Wilson Just Said, and the Stock Market Just Threw Him a Curve. Here’s What Buying the Last 21 Broken Lows Did to a 61-Year-Old’s $600,000",
+          "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss",
+          "date": "2026-12-17T01:17:00.000Z"
+        },
+        {
+          "title": "Review & Preview: Miracle on Wall Street?",
+          "link": "https://finance.yahoo.com/m/d1455aa5-652b-350a-8717-376b20ef0075/review-%26-preview%3A-miracle-on.html?.tsrc=rss",
+          "date": "2026-12-17T00:55:00.000Z"
+        },
+        {
+          "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html?.tsrc=rss",
+          "date": "2026-12-17T00:45:48.000Z"
+        },
+        {
+          "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
+          "date": "2026-12-17T00:34:19.000Z"
+        },
+        {
+          "title": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+          "link": "https://www.fool.com/investing/2026/12/16/the-stock-market-is-doing-something-for-only-the-3rd-time-in-155-years-and-history-says-it-s-clear-what-comes-next-for-stocks/?.tsrc=rss",
+          "date": "2026-12-17T00:20:02.000Z"
+        },
+        {
+          "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+          "link": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-fighting-to-stay-positive-for-2026-and-joe-terranova-sees-one-source-of-selling-pressure-fading/?.tsrc=rss",
+          "date": "2026-12-17T00:07:49.000Z"
+        },
+        {
+          "title": "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&P 500 Could Be Headed in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/16/the-stock-market-is-sending-a-warning-seen-only-2-times-in-155-years-history-is-clear-about-where-the-s-and-p-500-could-be-headed-in-2027/?.tsrc=rss",
+          "date": "2026-12-16T23:20:02.000Z"
+        },
+        {
+          "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+          "link": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss",
+          "date": "2026-12-16T23:20:02.000Z"
         },
         {
           "title": "Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions",
@@ -166,6 +226,11 @@
           "title": "Cathie Wood sells $48.3 million of tumbling semiconductor stock",
           "link": "https://www.thestreet.com/investing/stocks/cathie-wood-sells-48-3-million-of-tumbling-semiconductor-stock-nvidia-nvda?.tsrc=rss",
           "date": "2026-12-16T22:52:29.000Z"
+        },
+        {
+          "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
+          "link": "https://finance.yahoo.com/m/53b56377-904b-365f-9e4b-701d0e7f8fe1/spacex-is-developing-ai-chips.html?.tsrc=rss",
+          "date": "2026-12-16T22:50:00.000Z"
         },
         {
           "title": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
@@ -183,74 +248,9 @@
           "date": "2026-12-16T22:30:13.000Z"
         },
         {
-          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/?.tsrc=rss",
-          "date": "2026-12-16T22:16:53.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss",
-          "date": "2026-12-16T22:15:36.000Z"
-        },
-        {
-          "title": "AN2 Therapeutics, Inc. Reports Inducement Grant under Listing Rule 5635(c)(4)",
-          "link": "https://finance.yahoo.com/healthcare/articles/an2-therapeutics-inc-reports-inducement-220000687.html?.tsrc=rss",
-          "date": "2026-12-16T22:00:00.000Z"
-        },
-        {
-          "title": "J-Star Holding Co., Ltd. Regains Compliance with Nasdaq Minimum Publicly Held Shares Requirement",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/j-star-holding-co-ltd-220000872.html?.tsrc=rss",
-          "date": "2026-12-16T22:00:00.000Z"
-        },
-        {
-          "title": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-chipmakers-215733546.html?.tsrc=rss",
-          "date": "2026-12-16T21:57:33.000Z"
-        },
-        {
-          "title": "Canopy Growth Corporation (CGC) Stock Sinks As Market Gains: What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/canopy-growth-corporation-cgc-stock-215004675.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:04.000Z"
-        },
-        {
-          "title": "RTX (RTX) Stock Slides as Market Rises: Facts to Know Before You Trade",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/rtx-rtx-stock-slides-market-215004838.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:04.000Z"
-        },
-        {
-          "title": "Duke Energy (DUK) Stock Slides as Market Rises: Facts to Know Before You Trade",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-duk-stock-slides-215003095.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:03.000Z"
-        },
-        {
-          "title": "Blue Bird (BLBD) Stock Sinks As Market Gains: What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/blue-bird-blbd-stock-sinks-215003000.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:03.000Z"
-        },
-        {
-          "title": "Morgan Stanley (MS) Beats Stock Market Upswing: What Investors Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-beats-stock-215003773.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:03.000Z"
-        },
-        {
-          "title": "Toyota Motor Corporation (TM) Stock Falls Amid Market Uptick: What Investors Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/toyota-motor-corporation-tm-stock-215003787.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:03.000Z"
-        },
-        {
-          "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
-          "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-snaps.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:03.000Z"
-        },
-        {
-          "title": "Interactive Brokers Group, Inc. (IBKR) Surpasses Market Returns: Some Facts Worth Knowing",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/interactive-brokers-group-inc-ibkr-215003271.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:03.000Z"
-        },
-        {
-          "title": "Abbott (ABT) Rises But Trails Market: What Investors Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-rises-trails-market-215002076.html?.tsrc=rss",
-          "date": "2026-12-16T21:50:02.000Z"
+          "title": "Tom Lee Says 'Sellers Have Already Sold' After Rare 50-Year Signal, Predicts 2027 Will Be 'Really Easy' for Stocks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-sellers-already-223007099.html?.tsrc=rss",
+          "date": "2026-12-16T22:30:07.000Z"
         }
       ]
     },
@@ -258,6 +258,31 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Asian Stocks Mostly Higher as Investors Weigh Tech Deals, Fed Outlook",
+          "link": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
+          "date": "2026-12-17T02:38:00.000Z"
+        },
+        {
+          "title": "Gold Rises in Likely Technical Rebound",
+          "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
+          "date": "2026-12-17T01:27:00.000Z"
+        },
+        {
+          "title": "Oil Rises; Recent Selling Appears Overdone",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-recent-selling-appears-overdone-1f125846?mod=rss_markets_main",
+          "date": "2026-12-17T01:21:00.000Z"
+        },
+        {
+          "title": "Yen Consolidates as BOJ’s Two-Day Meeting Kicks Off",
+          "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+          "date": "2026-12-17T00:48:00.000Z"
+        },
+        {
+          "title": "Nikkei Rises 1.3%, Tracking Wall Street Gains",
+          "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
+          "date": "2026-12-17T00:19:00.000Z"
+        },
         {
           "title": "Opinion | Time to Grab Putin’s Assets",
           "link": "https://www.wsj.com/opinion/russian-assets-europe-vladimir-putin-g-20-f835fb54?mod=rss_markets_main",
@@ -332,31 +357,6 @@
           "title": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
           "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
           "date": "2026-12-16T19:14:00.000Z"
-        },
-        {
-          "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
-          "link": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=rss_markets_main",
-          "date": "2026-12-16T18:34:00.000Z"
-        },
-        {
-          "title": "The Dollar Is On an AI-Fueled Bull Run",
-          "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
-          "date": "2026-12-16T17:55:00.000Z"
-        },
-        {
-          "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
-          "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
-          "date": "2026-12-16T17:08:00.000Z"
-        },
-        {
-          "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
-          "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=rss_markets_main",
-          "date": "2026-12-16T16:35:00.000Z"
-        },
-        {
-          "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
-          "link": "https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main",
-          "date": "2026-12-16T15:15:00.000Z"
         }
       ]
     }
