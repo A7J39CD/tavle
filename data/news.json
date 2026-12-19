@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-19T05:02:07.826Z",
+  "updated": "2026-12-19T10:44:06.384Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Ida fekk Frp-bilen knust som 25-åring – no står politikarane opp mot hets saman",
+          "link": "https://www.nrk.no/artikkel/ida-fekk-frp-bilen-knust-som-25-aring-no-star-politikarane-opp-mot-hets-saman-1536544",
+          "date": "2026-12-19T10:05:20.000Z"
+        },
+        {
+          "title": "Sakna hjelp då ho vart gravid: – Det er ingen eg kan ringje",
+          "link": "https://www.nrk.no/artikkel/sakna-hjelp-da-ho-vart-gravid-det-er-ingen-eg-kan-ringje-1534535",
+          "date": "2026-12-19T09:39:28.000Z"
+        },
+        {
+          "title": "Eline og Simen skal sikre norsk suverenitet: Men huset deres råtner og drikkevannet er borte",
+          "link": "https://www.nrk.no/tromsogfinnmark/xl/familier-skal-sikre-norsk-suverenitet-pa-svalbard-1.18060831",
+          "date": "2026-12-19T07:25:21.000Z"
+        },
         {
           "title": "Luigi Mangione dømt til over 35 års fengsel",
           "link": "https://www.nrk.no/artikkel/luigi-mangione-domt-til-over-35-ars-fengsel-1536538",
@@ -41,8 +56,8 @@
           "date": "2026-12-18T17:55:00.000Z"
         },
         {
-          "title": "Filmet da lastebil med 300 griser veltet: – Det kom noen stygge ord",
-          "link": "https://www.nrk.no/artikkel/filmet-da-lastebil-med-300-griser-veltet-det-kom-noen-stygge-ord-1536530",
+          "title": "Filmet da lastebil med 300 slaktede griser veltet: – Det kom noen stygge ord",
+          "link": "https://www.nrk.no/artikkel/filmet-da-lastebil-med-300-slaktede-griser-veltet-det-kom-noen-stygge-ord-1536530",
           "date": "2026-12-18T17:26:41.000Z"
         },
         {
@@ -89,21 +104,6 @@
           "title": "John Carew blir hylla av prins William: – Eit stort kompliment",
           "link": "https://www.nrk.no/artikkel/john-carew-blir-hylla-av-prins-william-eit-stort-kompliment-1536366",
           "date": "2026-12-18T11:32:57.000Z"
-        },
-        {
-          "title": "EU slakter dyre særløsninger på jernbanen – nå vurderes enklere anlegg i Norge",
-          "link": "https://www.nrk.no/artikkel/eu-slakter-dyre-sarlosninger-pa-jernbanen-na-vurderes-enklere-anlegg-i-norge-1535382",
-          "date": "2026-12-18T11:14:29.000Z"
-        },
-        {
-          "title": "Kriminelt nettverk avslørt i Oslo: – 14 personer tiltalt under «mafiaparagrafen»",
-          "link": "https://www.nrk.no/artikkel/kriminelt-nettverk-avslort-i-oslo-14-personer-tiltalt-under-mafiaparagrafen-1536465",
-          "date": "2026-12-18T10:34:16.000Z"
-        },
-        {
-          "title": "Equinor går vidare med omstridd oljeprosjekt",
-          "link": "https://www.nrk.no/artikkel/equinor-gar-vidare-med-omstridd-oljeprosjekt-1535943",
-          "date": "2026-12-18T10:18:32.000Z"
         }
       ]
     },
@@ -111,6 +111,46 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Elsker «gamle» Svinesund: – Det er dette som er harrytur!",
+          "link": "https://www.vg.no/nyheter/i/z0gK61/svinesund-nordmenn-handler-for-15-millioner-kroner-om-dagen?utm_medium=rss",
+          "date": "2026-12-19T09:43:20.000Z"
+        },
+        {
+          "title": "Mehl til VG: – Motivert for å stå på for partiet",
+          "link": "https://www.vg.no/nyheter/i/3B6xqL/emilie-enger-mehl-om-mulig-lederkandidatur?utm_medium=rss",
+          "date": "2026-12-19T09:36:37.000Z"
+        },
+        {
+          "title": "Banker om dataangrep: Garanterer betaling i minst syv døgn",
+          "link": "https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn?utm_medium=rss",
+          "date": "2026-12-19T09:00:13.000Z"
+        },
+        {
+          "title": "Fikk julegave fra KISS-legende: – Utrolig stas",
+          "link": "https://www.vg.no/rampelys/i/6PkVoL/gene-simmons-sendte-gave-til-stortingspresident-masud-gharahkhani?utm_medium=rss",
+          "date": "2026-12-19T08:27:47.000Z"
+        },
+        {
+          "title": "Skien: Mann i 50-årene alvorlig skadet etter arbeidsulykke",
+          "link": "https://www.vg.no/nyheter/i/Xo6aRx/skien-mann-alvorlig-skadet-etter-arbeidsulykke?utm_medium=rss",
+          "date": "2026-12-19T07:26:03.000Z"
+        },
+        {
+          "title": "Solberg og Anaheim i nytt NHL-tap mot Minnesota",
+          "link": "https://www.vg.no/sport/i/r8WVzR/nhl-stian-solberg-fikk-to-skudd-paa-maal-tapte-23-mot-minnesota?utm_medium=rss",
+          "date": "2026-12-19T07:23:04.000Z"
+        },
+        {
+          "title": "Martin Ødegaard: – Det er fort meg som har fått flest slag i trynet",
+          "link": "https://www.vg.no/sport/i/z0gK9v/martin-oedegaard-i-vg-intervju?utm_medium=rss",
+          "date": "2026-12-19T06:45:57.000Z"
+        },
+        {
+          "title": "Selvkritisk Mørk fikk trøst av kjæresten: – Oppgitt og lei meg",
+          "link": "https://www.vg.no/sport/i/4EzryR/selvkritisk-nora-moerk-fikk-troest-av-kjaeresten-oppgitt-og-lei-meg?utm_medium=rss",
+          "date": "2026-12-19T06:45:41.000Z"
+        },
         {
           "title": "Spiste sitt siste måltid tre ganger",
           "link": "https://www.vg.no/nyheter/i/GPQ5Qq/spiste-sitt-siste-maaltid-tre-ganger?utm_medium=rss",
@@ -147,7 +187,7 @@
           "date": "2026-12-18T22:55:04.000Z"
         },
         {
-          "title": "Peikt på etter Vedum-exit: – Kjekt å bli nemnt",
+          "title": "Peikt på etter Vedum-exit: –⁠ Kjekt å bli nemnt",
           "link": "https://www.vg.no/nyheter/i/xJ49np/peikt-paa-etter-vedum-exit-kjekt-aa-bli-nemnt?utm_medium=rss",
           "date": "2026-12-18T22:46:05.000Z"
         },
@@ -170,46 +210,6 @@
           "title": "Odd Nerdrum siktet for overgrep: Slik har fornærmede forklart seg",
           "link": "https://www.vg.no/nyheter/i/mM1vd1/odd-nerdrum-siktet-for-seksuelle-overgrep-mot-ung-jente?utm_medium=rss",
           "date": "2026-12-18T20:57:43.000Z"
-        },
-        {
-          "title": "Alvorlig trafikkulykke i Ålesund: Tre til sykehus",
-          "link": "https://www.vg.no/nyheter/i/JnEp5J/front-mot-front-ulykke-i-aalesund?utm_medium=rss",
-          "date": "2026-12-18T20:23:36.000Z"
-        },
-        {
-          "title": "Telegraph: Hevder tidligere United-spiller Tom Cleverley tar over som RBK-trener",
-          "link": "https://www.vg.no/sport/i/0v4r72/telegraph-journalist-tidligere-engelsk-landslagsspiller-paa-vei-til-rosenborg?utm_medium=rss",
-          "date": "2026-12-18T20:15:49.000Z"
-        },
-        {
-          "title": "Alanis Morissette anklages for å eie Gucci-veske full av dop",
-          "link": "https://www.vg.no/rampelys/i/KLpnA6/alanis-morissette-anklages-for-aa-eie-gucci-veske-full-av-narkotika?utm_medium=rss",
-          "date": "2026-12-18T20:12:55.000Z"
-        },
-        {
-          "title": "Vedum gir seg – disse kan ta over",
-          "link": "https://www.vg.no/nyheter/i/mM1vaE/senterpartiet-bjoern-arild-gram-aapner-opp-for-aa-bli-partileder?utm_medium=rss",
-          "date": "2026-12-18T18:44:53.000Z"
-        },
-        {
-          "title": "Støre takker Vedum: – Har grunn til å være stolt",
-          "link": "https://www.vg.no/nyheter/i/53nrwX/stoere-takker-vedum?utm_medium=rss",
-          "date": "2026-12-18T18:25:50.000Z"
-        },
-        {
-          "title": "Til EM-finalen etter 32 år: – Voldsomt imponert",
-          "link": "https://www.vg.no/sport/i/qOR3Og/tyskland-til-em-finalen-etter-32-aar-voldsomt-imponert?utm_medium=rss",
-          "date": "2026-12-18T18:17:22.000Z"
-        },
-        {
-          "title": "Solbakken åpner for Viking-kometen på landslaget",
-          "link": "https://www.vg.no/sport/i/KLpG0y/solbakken-aapner-for-viking-kometen-tobias-moi-paa-landslaget?utm_medium=rss",
-          "date": "2026-12-18T18:04:34.000Z"
-        },
-        {
-          "title": "Vedum gir seg som partileder: – På tide å gi stafettpinnen videre",
-          "link": "https://www.vg.no/nyheter/i/4Ezrxg/nrk-vedum-gir-seg-som-partileder?utm_medium=rss",
-          "date": "2026-12-18T17:55:54.000Z"
         }
       ]
     },
@@ -217,6 +217,41 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "5 Wall Street Banks See the S&P 500 at 8,700+ in 2027 — and History Backs Them Up",
+          "link": "https://www.fool.com/investing/2026/12/19/5-wall-street-banks-see-the-s-and-p-500-at-8-700-in-2027-and-history-backs-them-up/?.tsrc=rss",
+          "date": "2026-12-19T10:20:02.000Z"
+        },
+        {
+          "title": "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
+          "link": "https://247wallst.com/investing/2026/12/19/charlie-munger-said-the-mungers-are-different-when-warren-buffett-chose-an-index-fund-for-his-wife-heres-which-rule-fits-a-71-year-old-husband-with-600000-in-one-stock/?.tsrc=rss",
+          "date": "2026-12-19T10:12:00.000Z"
+        },
+        {
+          "title": "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next.",
+          "link": "https://www.fool.com/investing/2026/12/19/the-stock-market-is-doing-something-only-witnessed-2-times-in-155-years-history-suggests-this-could-come-next/?.tsrc=rss",
+          "date": "2026-12-19T10:10:02.000Z"
+        },
+        {
+          "title": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+          "link": "https://www.fool.com/investing/2026/12/19/prediction-spacex-will-be-the-most-watched-stock-of-2027-and-elon-musk-is-only-part-of-the-reason/?.tsrc=rss",
+          "date": "2026-12-19T09:37:01.000Z"
+        },
+        {
+          "title": "The 2 Biggest Threats to President Donald Trump's Economy and the AI-Driven Bull Market in 2027 Are, Ironically, Trump and AI",
+          "link": "https://www.fool.com/investing/2026/12/19/2-biggest-threats-to-donald-trump-economy-and-ai-driven-bull-market-in-2027-are-trump-and-ai/?.tsrc=rss",
+          "date": "2026-12-19T09:24:01.000Z"
+        },
+        {
+          "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031",
+          "link": "https://www.fool.com/investing/2026/12/19/prediction-usd10-000-invested-in-apple-stock-today-will-be-worth-this-much-in-2031/?.tsrc=rss",
+          "date": "2026-12-19T08:20:01.000Z"
+        },
+        {
+          "title": "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
+          "link": "https://www.fool.com/investing/2026/12/19/the-stock-market-has-done-something-twice-in-a-month-it-had-managed-that-in-only-9-earlier-stretches-of-the-past-99-years-history-says-what-usually-follows/?.tsrc=rss",
+          "date": "2026-12-19T05:23:01.000Z"
+        },
         {
           "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
           "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
@@ -271,41 +306,6 @@
           "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
           "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/?.tsrc=rss",
           "date": "2026-12-18T22:33:01.000Z"
-        },
-        {
-          "title": "BC-Select Stock Indices",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013714.html?.tsrc=rss",
-          "date": "2026-12-18T22:30:13.000Z"
-        },
-        {
-          "title": "Defense Supplier ATI Poised To Hit Buy Point As Profit Growth Accelerates",
-          "link": "https://finance.yahoo.com/m/01fae9c2-ad38-364f-a60e-fa6c567465e2/defense-supplier-ati-poised.html?.tsrc=rss",
-          "date": "2026-12-18T22:27:43.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/?.tsrc=rss",
-          "date": "2026-12-18T22:23:29.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/?.tsrc=rss",
-          "date": "2026-12-18T22:15:10.000Z"
-        },
-        {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-          "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
-          "date": "2026-12-18T22:14:00.000Z"
-        },
-        {
-          "title": "Wall Street stocks rally rolls on",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
-          "date": "2026-12-18T22:12:14.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/?.tsrc=rss",
-          "date": "2026-12-18T22:06:54.000Z"
         }
       ]
     },
