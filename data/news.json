@@ -1,13 +1,23 @@
 {
-  "updated": "2026-12-19T19:18:09.388Z",
+  "updated": "2026-12-19T22:24:52.568Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
         {
-          "title": "Gasslekkasje i Larvik - evakuerte beboere",
-          "link": "https://www.nrk.no/artikkel/gasslekkasje-i-larvik-evakuerte-beboere-1536567",
+          "title": "En tredje sjanse for Amina",
+          "link": "https://www.nrk.no/buskerud/xl/amina-mistet-alt-to-ganger-1.18095974",
+          "date": "2026-12-19T21:03:52.000Z"
+        },
+        {
+          "title": "Nusa herjet i norsk duell: – Han er ustoppelig",
+          "link": "https://www.nrk.no/artikkel/nusa-herjet-i-norsk-duell-han-er-ustoppelig-1536565",
+          "date": "2026-12-19T19:23:03.000Z"
+        },
+        {
+          "title": "Gasslekkasje i Larvik – evakuerte beboere får dra hjem igjen",
+          "link": "https://www.nrk.no/artikkel/gasslekkasje-i-larvik-evakuerte-beboere-far-dra-hjem-igjen-1536567",
           "date": "2026-12-19T18:45:40.000Z"
         },
         {
@@ -94,16 +104,6 @@
           "title": "Alvorleg trafikkulykke i Ålesund",
           "link": "https://www.nrk.no/artikkel/alvorleg-trafikkulykke-i-alesund-1536537",
           "date": "2026-12-18T20:24:10.000Z"
-        },
-        {
-          "title": "Bjørn Arild Gram: Åpen for å ta over som partileder",
-          "link": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735",
-          "date": "2026-12-18T18:36:53.000Z"
-        },
-        {
-          "title": "Kommentar: Ved rundreisens slutt",
-          "link": "https://www.nrk.no/artikkel/ved-rundreisens-slutt-1536514",
-          "date": "2026-12-18T18:15:40.000Z"
         }
       ]
     },
@@ -111,6 +111,41 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Kong Charles flytter juletalen hjem",
+          "link": "https://www.vg.no/rampelys/i/oM6eeR/kong-charles-flytter-juletalen-hjem?utm_medium=rss",
+          "date": "2026-12-19T22:12:05.000Z"
+        },
+        {
+          "title": "Vant «Spillet»",
+          "link": "https://www.vg.no/rampelys/i/r8W5om/vant-spillet?utm_medium=rss",
+          "date": "2026-12-19T21:09:16.000Z"
+        },
+        {
+          "title": "Netanyahu ber demonstranter kjempe «i gatene og overalt»",
+          "link": "https://www.vg.no/nyheter/i/mM1e31/netanyahu-ber-demonstranter-kjempe-i-gatene-og-over-alt?utm_medium=rss",
+          "date": "2026-12-19T20:40:15.000Z"
+        },
+        {
+          "title": "Sabotasje mot skitrekk: – Aldri opplevd noe sånt",
+          "link": "https://www.vg.no/nyheter/i/dJmrXq/sabotasje-mot-skitrekk-aldri-opplevd-noe-saant?utm_medium=rss",
+          "date": "2026-12-19T20:25:40.000Z"
+        },
+        {
+          "title": "Frisk Asker vant toppkampen – slo serieleder Vålerenga",
+          "link": "https://www.vg.no/sport/i/7P5yq4/frisk-asker-vant-toppkampen-slo-serieleder-vaalerenga?utm_medium=rss",
+          "date": "2026-12-19T20:08:03.000Z"
+        },
+        {
+          "title": "Nusa-assist i etterlengtet triumf – Ryerson utvist for Dortmund",
+          "link": "https://www.vg.no/sport/i/4EzVEo/nusa-assist-i-etterlengtet-triumf-ryerson-utvist-for-dortmund?utm_medium=rss",
+          "date": "2026-12-19T19:32:53.000Z"
+        },
+        {
+          "title": "Cody Gakpo i praktslag da Liverpool vant: – Majestetisk",
+          "link": "https://www.vg.no/sport/i/z0rkA5/liverpooltottenham-21-cody-gakpo-scorer-to-maal?utm_medium=rss",
+          "date": "2026-12-19T19:23:25.000Z"
+        },
         {
           "title": "Advarer mot billige julegaver: – Det er ikke bestemors feil",
           "link": "https://www.vg.no/forbruker/i/oMA477/framtiden-i-vaare-hender-har-funnet-ulovlige-tungmetaller-i-julegaver?utm_medium=rss",
@@ -132,7 +167,7 @@
           "date": "2026-12-19T18:16:43.000Z"
         },
         {
-          "title": "NYT: USA mener Russland sto bak eksplosjon i Serbia",
+          "title": "NYT: USA mener Russland sto bak eksplosjonen i Serbia",
           "link": "https://www.vg.no/nyheter/i/7P5yKw/nyt-usa-mener-russiske-spioner-sto-bak-eksplosjon?utm_medium=rss",
           "date": "2026-12-19T17:53:14.000Z"
         },
@@ -175,41 +210,6 @@
           "title": "Brentford-keeperen så rødt – stortap mot Newcastle",
           "link": "https://www.vg.no/sport/i/GPQ5Wl/brentford-keeperen-saa-roedt-stortap-mot-newcastle?utm_medium=rss",
           "date": "2026-12-19T14:29:00.000Z"
-        },
-        {
-          "title": "Ruuds nye trener rådførte seg med Nadal: – Kjemien var god",
-          "link": "https://www.vg.no/sport/i/9BExLr/ruuds-nye-trener-raadfoerte-seg-med-nadal-kjemien-var-god?utm_medium=rss",
-          "date": "2026-12-19T13:33:16.000Z"
-        },
-        {
-          "title": "Sleipt juleføre: Flere uhell i Innlandet",
-          "link": "https://www.vg.no/nyheter/i/bkzj6g/kjoeretoey-fast-i-groeften-politiet-ber-om-forsiktighet?utm_medium=rss",
-          "date": "2026-12-19T13:04:02.000Z"
-        },
-        {
-          "title": "Bruker 100.000 på julelys: – Det er litt crazy",
-          "link": "https://www.vg.no/nyheter/i/6PzXrz/bruker-100-000-paa-julelys-det-er-litt-crazy?utm_medium=rss",
-          "date": "2026-12-19T12:49:19.000Z"
-        },
-        {
-          "title": "Værtrøbbel i alpinsporten – to verdenscuprenn avlyst",
-          "link": "https://www.vg.no/sport/i/kM3BGA/vaertroebbel-i-alpinsporten-to-verdenscuprenn-avlyst?utm_medium=rss",
-          "date": "2026-12-19T12:23:18.000Z"
-        },
-        {
-          "title": "Fortsatt folk i Sherpatrappa – Røde Kors på vei opp igjen",
-          "link": "https://www.vg.no/nyheter/i/0v4gz6/flere-personer-har-skadet-seg-opp-sherpatrappa-i-tromsoe?utm_medium=rss",
-          "date": "2026-12-19T11:37:19.000Z"
-        },
-        {
-          "title": "Cleverley koblet til Rosenborg: Klubben med ny melding",
-          "link": "https://www.vg.no/sport/i/AR3JBE/rbk-koblede-cleverley-leder-ikke-plymouth-i-dag?utm_medium=rss",
-          "date": "2026-12-19T11:11:27.000Z"
-        },
-        {
-          "title": "«Dune»-distributør beklager etter Kina-bråket",
-          "link": "https://www.vg.no/rampelys/i/R1yaqJ/premiere-paa-dune-part-three-avlyst-i-kina?utm_medium=rss",
-          "date": "2026-12-19T10:57:26.000Z"
         }
       ]
     },
@@ -217,6 +217,46 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
+          "link": "https://www.fool.com/investing/2026/12/19/warren-buffett-said-in-1999-that-the-stock-market-was-unlikely-to-repeat-its-previous-17-years-history-says-he-was-right/?.tsrc=rss",
+          "date": "2026-12-19T21:58:01.000Z"
+        },
+        {
+          "title": "Attractive entry point: Kevin Mahn’s 10 stocks to buy before 2027",
+          "link": "https://www.thestreet.com/video/attractive-entry-point-kevin-mahns-10-stock-to-buy-before-2027?.tsrc=rss",
+          "date": "2026-12-19T21:33:27.000Z"
+        },
+        {
+          "title": "If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy.",
+          "link": "https://www.fool.com/investing/2026/12/19/if-the-stock-market-crashes-in-2027-these-are-the-first-4-stocks-i-d-buy/?.tsrc=rss",
+          "date": "2026-12-19T20:37:02.000Z"
+        },
+        {
+          "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
+          "link": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/?.tsrc=rss",
+          "date": "2026-12-19T20:17:00.000Z"
+        },
+        {
+          "title": "Why Jabil Stock Surged 34.3% This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2026/12/19/why-jabil-stock-surged-34-3-this-week/?.tsrc=rss",
+          "date": "2026-12-19T19:53:15.000Z"
+        },
+        {
+          "title": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
+          "link": "https://www.fool.com/investing/2026/12/19/if-the-fed-raises-interest-rates-again-in-2027-history-says-this-is-the-best-move-investors-can-make/?.tsrc=rss",
+          "date": "2026-12-19T19:35:02.000Z"
+        },
+        {
+          "title": "A 55-year-old pulled his retirement fund from the market in 2022 — the cost of staying in cash is staggering",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/55-old-pulled-retirement-fund-193000021.html?.tsrc=rss",
+          "date": "2026-12-19T19:30:00.000Z"
+        },
+        {
+          "title": "Should You Sell Bloom Energy Stock After This Week's Jump?",
+          "link": "https://www.fool.com/investing/2026/12/19/should-you-sell-bloom-energy-stock-after-this-week-s-jump/?.tsrc=rss",
+          "date": "2026-12-19T19:13:01.000Z"
+        },
         {
           "title": "Bank of America resets Micron stock price target after earnings",
           "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-micron-stock-price-target-after-earnings?.tsrc=rss",
@@ -276,41 +316,6 @@
           "title": "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes.",
           "link": "https://www.fool.com/investing/2026/12/19/uh-oh-wall-street-biggest-bubble-no-not-ai-looks-to-be-bursting-right-before-investors-eyes/?.tsrc=rss",
           "date": "2026-12-19T14:26:02.000Z"
-        },
-        {
-          "title": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later)",
-          "link": "https://www.fool.com/investing/2026/12/19/3-dividend-stocks-to-buy-in-2027-and-hold-until-2032-or-later/?.tsrc=rss",
-          "date": "2026-12-19T13:20:02.000Z"
-        },
-        {
-          "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
-          "date": "2026-12-19T13:03:42.000Z"
-        },
-        {
-          "title": "The average investor has forgotten how to invest",
-          "link": "https://finance.yahoo.com/markets/article/the-average-investor-has-forgotten-how-to-invest-130000554.html?.tsrc=rss",
-          "date": "2026-12-19T13:00:00.000Z"
-        },
-        {
-          "title": "Prediction: The S&P 500 Will Rise by 19.2% in 2027, According to 9 Wall Street Banks",
-          "link": "https://www.fool.com/investing/2026/12/19/prediction-sp-500-rise-19-percent-2027-according-wall-street-banks/?.tsrc=rss",
-          "date": "2026-12-19T12:51:01.000Z"
-        },
-        {
-          "title": "Why This AI Cloud Stock Is at the Top of My Watchlist for 2027 After Its 57% Crash",
-          "link": "https://www.fool.com/investing/2026/12/19/why-ai-cloud-stock-top-my-watchlist-2027-after-its-57-crash/?.tsrc=rss",
-          "date": "2026-12-19T12:32:02.000Z"
-        },
-        {
-          "title": "Is 2027 Really the Stock Market's Best Year of the Presidential Cycle? Here's What History Says.",
-          "link": "https://www.fool.com/investing/2026/12/19/is-2027-really-the-stock-markets-best-year-of-the-presidential-cycle-heres-what-history-says/?.tsrc=rss",
-          "date": "2026-12-19T12:20:02.000Z"
-        },
-        {
-          "title": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
-          "link": "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/?.tsrc=rss",
-          "date": "2026-12-19T12:17:51.000Z"
         }
       ]
     },
