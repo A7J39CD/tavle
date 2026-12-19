@@ -1,13 +1,23 @@
 {
-  "updated": "2026-12-18T20:54:31.975Z",
+  "updated": "2026-12-19T00:01:36.614Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
         {
-          "title": "Alvorleg trafikkulykke i Ålesund",
-          "link": "https://www.nrk.no/artikkel/alvorleg-trafikkulykke-i-alesund-1536537",
+          "title": "Luigi Mangione dømt til over 35 års fengsel",
+          "link": "https://www.nrk.no/artikkel/luigi-mangione-domt-til-over-35-ars-fengsel-1536538",
+          "date": "2026-12-18T22:17:25.000Z"
+        },
+        {
+          "title": "Nora Mørk med klar melding etter semifinaledramaet: – Vi er ikke maskiner",
+          "link": "https://www.nrk.no/artikkel/nora-mork-med-klar-melding-etter-semifinaledramaet-vi-er-ikke-maskiner-1536527",
+          "date": "2026-12-18T21:23:58.000Z"
+        },
+        {
+          "title": "Alvorleg trafikkulykke i Ålesund - knuste bildelar ligg strødd i vegen",
+          "link": "https://www.nrk.no/artikkel/alvorleg-trafikkulykke-i-alesund-knuste-bildelar-ligg-strodd-i-vegen-1536537",
           "date": "2026-12-18T20:24:10.000Z"
         },
         {
@@ -29,6 +39,11 @@
           "title": "Vedum gir seg: – Et enormt privilegium",
           "link": "https://www.nrk.no/artikkel/vedum-gir-seg-et-enormt-privilegium-1536502",
           "date": "2026-12-18T17:55:00.000Z"
+        },
+        {
+          "title": "Filmet da lastebil med 300 griser veltet: – Det kom noen stygge ord",
+          "link": "https://www.nrk.no/artikkel/filmet-da-lastebil-med-300-griser-veltet-det-kom-noen-stygge-ord-1536530",
+          "date": "2026-12-18T17:26:41.000Z"
         },
         {
           "title": "Steen Olsen om støtten i livets tøffeste periode: – Glad hun orker det",
@@ -89,21 +104,6 @@
           "title": "Equinor går vidare med omstridd oljeprosjekt",
           "link": "https://www.nrk.no/artikkel/equinor-gar-vidare-med-omstridd-oljeprosjekt-1535943",
           "date": "2026-12-18T10:18:32.000Z"
-        },
-        {
-          "title": "SUS kuttar tilsvarande 250 årsverk, trass protestar",
-          "link": "https://www.nrk.no/artikkel/sus-kuttar-tilsvarande-250-arsverk-trass-protestar-1536419",
-          "date": "2026-12-18T09:50:33.000Z"
-        },
-        {
-          "title": "Cassandra ville bli fin til 30-årsdagen",
-          "link": "https://www.nrk.no/dokumentar/xl/fire-legar-ansvarleg-for-92-klinikkar-_-skadd-etter-botox-behandling-1.18082917",
-          "date": "2026-12-18T09:36:00.000Z"
-        },
-        {
-          "title": "Politiet etter brannen i Trondheim Spektrum: Fleire hypotesar er svekka",
-          "link": "https://www.nrk.no/artikkel/politiet-etter-brannen-i-trondheim-spektrum-fleire-hypotesar-er-svekka-1536444",
-          "date": "2026-12-18T09:23:59.000Z"
         }
       ]
     },
@@ -112,7 +112,42 @@
       "name": "VG",
       "items": [
         {
-          "title": "Alvorlig trafikkulykke i Ålesund",
+          "title": "Trump truer med å trekke soldater ut av Sør-Korea",
+          "link": "https://www.vg.no/nyheter/i/z0r9dK/trump-truer-med-aa-trekke-soldater-ut-av-soer-korea?utm_medium=rss",
+          "date": "2026-12-18T23:40:50.000Z"
+        },
+        {
+          "title": "Trump varsler mulig møte med Kim Jong-un",
+          "link": "https://www.vg.no/nyheter/i/kM3K2B/trump-varsler-mulig-moete-med-kim-jong-un?utm_medium=rss",
+          "date": "2026-12-18T22:55:04.000Z"
+        },
+        {
+          "title": "Peikt på etter Vedum-exit: – Kjekt å bli nemnt",
+          "link": "https://www.vg.no/nyheter/i/xJ49np/peikt-paa-etter-vedum-exit-kjekt-aa-bli-nemnt?utm_medium=rss",
+          "date": "2026-12-18T22:46:05.000Z"
+        },
+        {
+          "title": "Knust etter avgjørende utvisning: – Jeg har skyldfølelse",
+          "link": "https://www.vg.no/sport/i/r8W9Q3/live-rushfeldt-deila-tok-paa-seg-skylden-etter-dramaet?utm_medium=rss",
+          "date": "2026-12-18T22:15:16.000Z"
+        },
+        {
+          "title": "Luigi Mangione dømt til over 35 års fengsel",
+          "link": "https://www.vg.no/nyheter/i/53nrLm/drapet-rystet-usa-i-dag-faar-han-straffen?utm_medium=rss",
+          "date": "2026-12-18T21:29:08.000Z"
+        },
+        {
+          "title": "Tapte brutalt semifinaledrama: – Skikkelig kjipt",
+          "link": "https://www.vg.no/sport/i/ezPkRl/norges-semifinalerekke-brutt?utm_medium=rss",
+          "date": "2026-12-18T21:23:47.000Z"
+        },
+        {
+          "title": "Odd Nerdrum siktet for overgrep: Slik har fornærmede forklart seg",
+          "link": "https://www.vg.no/nyheter/i/mM1vd1/odd-nerdrum-siktet-for-seksuelle-overgrep-mot-ung-jente?utm_medium=rss",
+          "date": "2026-12-18T20:57:43.000Z"
+        },
+        {
+          "title": "Alvorlig trafikkulykke i Ålesund: Tre til sykehus",
           "link": "https://www.vg.no/nyheter/i/JnEp5J/front-mot-front-ulykke-i-aalesund?utm_medium=rss",
           "date": "2026-12-18T20:23:36.000Z"
         },
@@ -175,41 +210,6 @@
           "title": "IBU rammet av dataangrep – personopplysninger kan være på avveie",
           "link": "https://www.vg.no/nyheter/i/ezPk54/ibu-rammet-av-dataangrep-personopplysninger-kan-vaere-paa-avveie?utm_medium=rss",
           "date": "2026-12-18T16:50:10.000Z"
-        },
-        {
-          "title": "Kombinert: Oftebro på pallen i Ramsau – verdenscuplederen vant på hjemmebane",
-          "link": "https://www.vg.no/sport/i/KLpbr4/kombinert-oftebro-paa-pallen-i-ramsau-verdenscuplederen-vant-paa-hjemmebane?utm_medium=rss",
-          "date": "2026-12-18T16:21:39.000Z"
-        },
-        {
-          "title": "Zelenskyj: God mulighet for permanent våpenhvile",
-          "link": "https://www.vg.no/nyheter/i/6Pk543/zelenskyj-god-mulighet-for-permanent-vaapenhvile?utm_medium=rss",
-          "date": "2026-12-18T16:13:45.000Z"
-        },
-        {
-          "title": "Belarus kan bli en hodepine for Norge",
-          "link": "https://www.vg.no/sport/i/kMR1dA/nye-eu-sanksjoner-kan-skape-hodebry-for-norges-landslag?utm_medium=rss",
-          "date": "2026-12-18T15:48:42.000Z"
-        },
-        {
-          "title": "Glatt juleutfart over hele landet – farevarsel om is",
-          "link": "https://www.vg.no/nyheter/i/2v3jQx/glatt-juleutfart-over-hele-landet?utm_medium=rss",
-          "date": "2026-12-18T14:42:52.000Z"
-        },
-        {
-          "title": "Minst 135 kommuner har fått anonymt innsynskrav om vanninfrastruktur – flere har svart",
-          "link": "https://www.vg.no/nyheter/i/9BE82E/minst-135-kommuner-har-faatt-anonymt-innsynskrav-om-vanninfrastruktur-flere-har-svart?utm_medium=rss",
-          "date": "2026-12-18T14:08:22.000Z"
-        },
-        {
-          "title": "Høiby får unntak fra varetekt for å feire julaften med familien",
-          "link": "https://www.vg.no/nyheter/i/Oy3W7E/marius-borg-hoeiby-faar-feire-julaften-med-familien?utm_medium=rss",
-          "date": "2026-12-18T13:55:38.000Z"
-        },
-        {
-          "title": "Full jubel og full krise: – Kan ikke drive på den måten",
-          "link": "https://www.vg.no/sport/i/3B651q/haandballkrise-i-norge-vi-sliter-jeg-har-vondt-i-magen?utm_medium=rss",
-          "date": "2026-12-18T13:53:30.000Z"
         }
       ]
     },
@@ -218,99 +218,104 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits New High; BlackBerry, Carnival Surge (Live Coverage)",
+          "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+          "link": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/?.tsrc=rss",
+          "date": "2026-12-18T23:08:14.000Z"
+        },
+        {
+          "title": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch",
+          "link": "https://finance.yahoo.com/m/dd69c64a-e9c5-3a11-99d8-8e84b10c57dc/rigetti-and-other-quantum.html?.tsrc=rss",
+          "date": "2026-12-18T22:54:00.000Z"
+        },
+        {
+          "title": "This Iconic Dow Stock Just Slid Again After an 11% Sales Drop -- Pushing Its Yield Past 5%. Is Its Dividend Safe for 2027?",
+          "link": "https://www.fool.com/investing/2026/12/18/this-iconic-dow-stock-just-slid-again-after-an-11-sales-drop-pushing-its-yield-past-5-is-its-dividend-safe-for-2027/?.tsrc=rss",
+          "date": "2026-12-18T22:38:01.000Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/?.tsrc=rss",
+          "date": "2026-12-18T22:33:01.000Z"
+        },
+        {
+          "title": "BC-Select Stock Indices",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013714.html?.tsrc=rss",
+          "date": "2026-12-18T22:30:13.000Z"
+        },
+        {
+          "title": "Defense Supplier ATI Poised To Hit Buy Point As Profit Growth Accelerates",
+          "link": "https://finance.yahoo.com/m/01fae9c2-ad38-364f-a60e-fa6c567465e2/defense-supplier-ati-poised.html?.tsrc=rss",
+          "date": "2026-12-18T22:27:43.000Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/?.tsrc=rss",
+          "date": "2026-12-18T22:23:29.000Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/?.tsrc=rss",
+          "date": "2026-12-18T22:15:10.000Z"
+        },
+        {
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+          "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
+          "date": "2026-12-18T22:14:00.000Z"
+        },
+        {
+          "title": "Wall Street stocks rally rolls on",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
+          "date": "2026-12-18T22:12:14.000Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/?.tsrc=rss",
+          "date": "2026-12-18T22:06:54.000Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Nike Falls as Revenue and EPS Continue to Slide",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-nike-falls-as-revenue-and-eps-continue-to-slide/?.tsrc=rss",
+          "date": "2026-12-18T22:06:21.000Z"
+        },
+        {
+          "title": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be",
+          "link": "https://247wallst.com/investing/2026/12/18/if-a-bear-market-comes-these-defense-dividend-stocks-are-the-safe-place-to-be/?.tsrc=rss",
+          "date": "2026-12-18T22:00:53.000Z"
+        },
+        {
+          "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/hepsiburada-announces-intent-delist-american-220000902.html?.tsrc=rss",
+          "date": "2026-12-18T22:00:00.000Z"
+        },
+        {
+          "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-receives-nasdaq-220000547.html?.tsrc=rss",
+          "date": "2026-12-18T22:00:00.000Z"
+        },
+        {
+          "title": "Early Entry On Cloudflare Stock Kept It Profitable When It Came Back To Earth",
+          "link": "https://finance.yahoo.com/m/ece4f902-f9a9-315e-b642-a90fbb09d073/early-entry-on-cloudflare.html?.tsrc=rss",
+          "date": "2026-12-18T21:58:49.000Z"
+        },
+        {
+          "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
+          "link": "https://finance.yahoo.com/m/3a79c399-b6ea-3dfa-97e5-aab0bafe9ede/what-to-expect-from-the-new.html?.tsrc=rss",
+          "date": "2026-12-18T21:56:20.000Z"
+        },
+        {
+          "title": "Stock Market Today: Dow Jumps 600, Nasdaq Extends Rally; BlackBerry, Carnival Surge",
           "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-          "date": "2026-12-18T20:27:13.000Z"
+          "date": "2026-12-18T21:49:32.000Z"
         },
         {
-          "title": "The Dates That Matter Most For GE Aerospace Stock",
-          "link": "https://www.trefis.com/stock/ge/articles/636865/the-dates-that-matter-most-for-ge-aerospace-stock/2026-12-18?.tsrc=rss",
-          "date": "2026-12-18T20:26:10.000Z"
+          "title": "This Market Bounce Is for Real. Act Accordingly.",
+          "link": "https://finance.yahoo.com/m/f6492e12-b8b6-38ac-9ace-e2df282f6cff/this-market-bounce-is-for.html?.tsrc=rss",
+          "date": "2026-12-18T21:49:00.000Z"
         },
         {
-          "title": "Consumer Sentiment Rises to 10-Month High, Tops Forecast",
-          "link": "https://finance.yahoo.com/video/consumer-sentiment-rises-10-month-201938394.html?.tsrc=rss",
-          "date": "2026-12-18T20:19:38.000Z"
-        },
-        {
-          "title": "Why Anthropic Stock Is Up Again",
-          "link": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/?.tsrc=rss",
-          "date": "2026-12-18T19:37:02.000Z"
-        },
-        {
-          "title": "Opinion: Expectations Are “Too Low Currently,” per Lyn Alden. Micron Could Survive a 70% Estimate Cut and Stay Cheap",
-          "link": "https://www.tikr.com/blog/opinion-expectations-are-too-low-currently-per-lyn-alden-micron-could-survive-a-70-estimate-cut-and-stay-cheap?ref=yahoofinance&tlnk=yf-261218-w789c52m&.tsrc=rss",
-          "date": "2026-12-18T19:36:32.000Z"
-        },
-        {
-          "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
-          "link": "https://finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html?.tsrc=rss",
-          "date": "2026-12-18T19:24:00.000Z"
-        },
-        {
-          "title": "Week’s Best: Markets Recently Corrected. What Now?",
-          "link": "https://finance.yahoo.com/m/482328e6-6ab0-3676-a3b4-4a10304e3ebc/week%E2%80%99s-best%3A-markets-recently.html?.tsrc=rss",
-          "date": "2026-12-18T19:21:00.000Z"
-        },
-        {
-          "title": "Anthropic Eyes Another Record High, Nears Bullish Targets",
-          "link": "https://finance.yahoo.com/m/04b0f1f3-bf24-32a0-808f-52dd60eab555/anthropic-eyes-another-record.html?.tsrc=rss",
-          "date": "2026-12-18T19:04:37.000Z"
-        },
-        {
-          "title": "Why Nike Stock Is Sinking Today",
-          "link": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/?.tsrc=rss",
-          "date": "2026-12-18T19:04:02.000Z"
-        },
-        {
-          "title": "Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End",
-          "link": "https://finance.yahoo.com/technology/ai/articles/santa-claus-rally-2026-3-190000299.html?.tsrc=rss",
-          "date": "2026-12-18T19:00:00.000Z"
-        },
-        {
-          "title": "CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
-          "link": "https://finance.yahoo.com/video/cleanspark-sells-372-million-bitcoin-190000725.html?.tsrc=rss",
-          "date": "2026-12-18T19:00:00.000Z"
-        },
-        {
-          "title": "Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now",
-          "link": "https://www.fool.com/investing/2026/12/18/strategists-say-the-ai-sell-off-has-gone-too-far-these-are-the-stocks-they-favor-now/?.tsrc=rss",
-          "date": "2026-12-18T18:55:50.000Z"
-        },
-        {
-          "title": "Sector Update: Energy Stocks Higher Friday Afternoon",
-          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-friday-185235342.html?.tsrc=rss",
-          "date": "2026-12-18T18:52:35.000Z"
-        },
-        {
-          "title": "Update: US Equity Indexes Rise as Consumer Discretionary, Industrials Extend Stock Rally",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-consumer-184733411.html?.tsrc=rss",
-          "date": "2026-12-18T18:47:33.000Z"
-        },
-        {
-          "title": "Why SanDisk Keeps Falling",
-          "link": "https://www.fool.com/investing/2026/12/18/why-sandisk-keeps-falling/?.tsrc=rss",
-          "date": "2026-12-18T18:44:01.000Z"
-        },
-        {
-          "title": "Wall Street Advances Intraday Following Strong Consumer Sentiment Report",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-intraday-following-183625905.html?.tsrc=rss",
-          "date": "2026-12-18T18:36:25.000Z"
-        },
-        {
-          "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
-          "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18?.tsrc=rss",
-          "date": "2026-12-18T18:31:51.000Z"
-        },
-        {
-          "title": "GM Tapped to Make Tomahawk Parts. Why That’s a Good Idea.",
-          "link": "https://finance.yahoo.com/m/695708ad-33bf-3174-852c-1d497ded5ecb/gm-tapped-to-make-tomahawk.html?.tsrc=rss",
-          "date": "2026-12-18T18:31:00.000Z"
-        },
-        {
-          "title": "Micron Is Plummeting After Earnings. Is the Stock a Buy Right Now?",
-          "link": "https://www.fool.com/investing/2026/12/18/micron-is-plummeting-after-earnings-is-the-stock-a-buy-right-now/?.tsrc=rss",
-          "date": "2026-12-18T18:30:02.000Z"
+          "title": "Update: Wall Street Notches Weekly Gains as Rally Extends to Third Day",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-notches-weekly-gains-214728532.html?.tsrc=rss",
+          "date": "2026-12-18T21:47:28.000Z"
         }
       ]
     },
@@ -318,6 +323,46 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Luigi Mangione Sentenced in CEO Killing",
+          "link": "https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479?mod=rss_markets_main",
+          "date": "2026-12-18T22:52:00.000Z"
+        },
+        {
+          "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+          "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
+          "date": "2026-12-18T22:39:00.000Z"
+        },
+        {
+          "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+          "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+          "date": "2026-12-18T22:36:00.000Z"
+        },
+        {
+          "title": "Auto & Transport Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=rss_markets_main",
+          "date": "2026-12-18T22:24:00.000Z"
+        },
+        {
+          "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+          "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+          "date": "2026-12-18T21:49:00.000Z"
+        },
+        {
+          "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+          "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+          "date": "2026-12-18T21:34:00.000Z"
+        },
+        {
+          "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
+          "link": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main",
+          "date": "2026-12-18T21:32:00.000Z"
+        },
+        {
+          "title": "Stocks Gain To Close out the Week",
+          "link": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+          "date": "2026-12-18T21:31:00.000Z"
+        },
         {
           "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
           "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
@@ -344,21 +389,6 @@
           "date": "2026-12-18T17:49:00.000Z"
         },
         {
-          "title": "Auto & Transport Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=rss_markets_main",
-          "date": "2026-12-18T17:35:00.000Z"
-        },
-        {
-          "title": "U.S. Treasury Yields Higher Before Shortened Holiday Week",
-          "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
-          "date": "2026-12-18T16:00:00.000Z"
-        },
-        {
-          "title": "Euro Could Stay Weak vs. Dollar in 2027",
-          "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
-          "date": "2026-12-18T15:27:00.000Z"
-        },
-        {
           "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
           "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
           "date": "2026-12-18T14:09:00.000Z"
@@ -367,16 +397,6 @@
           "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
           "link": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
           "date": "2026-12-18T14:00:00.000Z"
-        },
-        {
-          "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
-          "link": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
-          "date": "2026-12-18T11:58:00.000Z"
-        },
-        {
-          "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
-          "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
-          "date": "2026-12-18T11:43:00.000Z"
         },
         {
           "title": "The Year That AI Tanked the Corporate Bond Market",
@@ -389,7 +409,7 @@
           "date": "2026-12-18T10:30:00.000Z"
         },
         {
-          "title": "Stock Market Today: Major Indexes Extend Gains",
+          "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
           "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
           "date": "2026-12-18T09:49:04.000Z"
         },
@@ -402,21 +422,6 @@
           "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
           "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
           "date": "2026-12-18T07:48:00.000Z"
-        },
-        {
-          "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
-          "link": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main",
-          "date": "2026-12-18T02:08:00.000Z"
-        },
-        {
-          "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
-          "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main",
-          "date": "2026-12-18T02:00:00.000Z"
-        },
-        {
-          "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
-          "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
-          "date": "2026-12-18T00:51:00.000Z"
         }
       ]
     }
