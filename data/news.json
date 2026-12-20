@@ -1,10 +1,35 @@
 {
-  "updated": "2026-12-20T17:38:11.044Z",
+  "updated": "2026-12-20T20:44:19.411Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
+          "link": "https://www.nrk.no/artikkel/mulig-knivstikking-mann-funnet-skadd-i-hage-i-sandefjord-1536610",
+          "date": "2026-12-20T20:24:12.000Z"
+        },
+        {
+          "title": "Kampen om ledervervet: – Tar på meg oppgavene partiet ønsker",
+          "link": "https://www.nrk.no/artikkel/kampen-om-ledervervet-tar-pa-meg-oppgavene-partiet-onsker-1536548",
+          "date": "2026-12-20T20:14:51.000Z"
+        },
+        {
+          "title": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
+          "link": "https://www.nrk.no/artikkel/henter-inn-superstjerner-som-trenere-det-er-litt-desperasjon-1536102",
+          "date": "2026-12-20T19:46:18.000Z"
+        },
+        {
+          "title": "Julie spilte bort alt på nettkasino: – Som en desperat ekskjæreste",
+          "link": "https://www.nrk.no/buskerud/xl/ulovlig-nettkasino-i-norge_-julie-spilte-bort-arv-og-lante-penger-pa-casinofriday-1.18067939",
+          "date": "2026-12-20T19:11:17.000Z"
+        },
+        {
+          "title": "Haaland reagerte på straffesituasjon i gigantoppgjøret: – I alle dager",
+          "link": "https://www.nrk.no/artikkel/haaland-reagerte-pa-straffesituasjon-i-gigantoppgjoret-i-alle-dager-1536604",
+          "date": "2026-12-20T18:24:16.000Z"
+        },
         {
           "title": "Iran har erklært én dags stenging av offentlig sektor som følge av gassmangel",
           "link": "https://www.nrk.no/artikkel/iran-har-erklart-en-dags-stenging-av-offentlig-sektor-som-folge-av-gassmangel-1536598",
@@ -21,8 +46,8 @@
           "date": "2026-12-20T16:29:59.000Z"
         },
         {
-          "title": "Norge har varslet protest etter bronsefinalen",
-          "link": "https://www.nrk.no/artikkel/norge-har-varslet-protest-etter-bronsefinalen-1536594",
+          "title": "Norge har lagt inn protest etter bronsefinalen: – Vi føler at vi har en god sak",
+          "link": "https://www.nrk.no/artikkel/norge-har-lagt-inn-protest-etter-bronsefinalen-vi-foler-at-vi-har-en-god-sak-1536594",
           "date": "2026-12-20T16:15:48.000Z"
         },
         {
@@ -79,31 +104,6 @@
           "title": "Spiller om 12 millioner kroner – dro hjem for å jobbe nattskift mellom VM-kampene",
           "link": "https://www.nrk.no/artikkel/spiller-om-12-millioner-kroner-dro-hjem-for-a-jobbe-nattskift-mellom-vm-kampene-1536410",
           "date": "2026-12-20T07:12:43.000Z"
-        },
-        {
-          "title": "Flere henrettet for kirkeangrep i Jordan",
-          "link": "https://www.nrk.no/nyheter/flere-henrettet-for-kirkeangrep-i-jordan-1.18097789",
-          "date": "2026-12-20T03:09:48.000Z"
-        },
-        {
-          "title": "Vance møtt med buing: – Kom deg opp på scenen",
-          "link": "https://www.nrk.no/nyheter/vance-mott-med-buing_-_-kom-deg-opp-pa-scenen-1.18097786",
-          "date": "2026-12-20T00:39:51.000Z"
-        },
-        {
-          "title": "Demonstrasjoner i Tel Aviv utviklet seg til opptøyer",
-          "link": "https://www.nrk.no/artikkel/demonstrasjoner-i-tel-aviv-utviklet-seg-til-opptoyer-1536569",
-          "date": "2026-12-19T22:24:00.000Z"
-        },
-        {
-          "title": "En tredje sjanse for Amina",
-          "link": "https://www.nrk.no/buskerud/xl/amina-mistet-alt-to-ganger-1.18095974",
-          "date": "2026-12-19T21:03:52.000Z"
-        },
-        {
-          "title": "Nusa herjet i norsk duell: – Han er ustoppelig",
-          "link": "https://www.nrk.no/artikkel/nusa-herjet-i-norsk-duell-han-er-ustoppelig-1536565",
-          "date": "2026-12-19T19:23:03.000Z"
         }
       ]
     },
@@ -111,6 +111,46 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Aden Foyer (30) forlovet: – Lykkerus!",
+          "link": "https://www.vg.no/rampelys/i/GPQnXl/cat-haave-og-aden-foyer-er-forlovet?utm_medium=rss",
+          "date": "2026-12-20T20:29:27.000Z"
+        },
+        {
+          "title": "Én drept etter Hizbollah-demonstrasjon i Beirut",
+          "link": "https://www.vg.no/nyheter/i/7P54wo/en-drept-etter-hizbollah-demonstrasjon-i-beirut?utm_medium=rss",
+          "date": "2026-12-20T20:24:29.000Z"
+        },
+        {
+          "title": "Skuespillerdatter Lola Sheen: Trodde ikke hun ville bli 19 år",
+          "link": "https://www.vg.no/rampelys/i/mM1yzE/lola-sheen-trodde-ikke-hun-ville-bli-19?utm_medium=rss",
+          "date": "2026-12-20T20:11:25.000Z"
+        },
+        {
+          "title": "Premier League-klubben Ipswich i formkrise – sparker manageren",
+          "link": "https://www.vg.no/sport/i/0v4XlA/premier-league-klubben-ipswich-i-formkrise-sparker-manageren?utm_medium=rss",
+          "date": "2026-12-20T20:02:25.000Z"
+        },
+        {
+          "title": "Mann funnet skadet i hage – politiet mistenker knivstikking",
+          "link": "https://www.vg.no/nyheter/i/M51p20/sandefjord-funn-av-person-som-fremstaar-knivstukket?utm_medium=rss",
+          "date": "2026-12-20T19:43:23.000Z"
+        },
+        {
+          "title": "Norsk EM-fiasko: Gjekstad varsler oppvask",
+          "link": "https://www.vg.no/sport/i/EbwLKG/norsk-em-fiasko-ole-gustav-gjekstad-varsler-oppvask?utm_medium=rss",
+          "date": "2026-12-20T19:24:22.000Z"
+        },
+        {
+          "title": "Frankrike tilbake på tronen: Smadret Tyskland",
+          "link": "https://www.vg.no/sport/i/bkzaok/frankrike-vant-em-gullet-i-kvinnehaandball?utm_medium=rss",
+          "date": "2026-12-20T18:36:12.000Z"
+        },
+        {
+          "title": "Marerittsesongen fortsetter for Manchester United: – Vondt å se på",
+          "link": "https://www.vg.no/sport/i/KLpel7/premier-league-manchester-united-tapte-23-mot-arsenal?utm_medium=rss",
+          "date": "2026-12-20T18:24:28.000Z"
+        },
         {
           "title": "Kraftig nordlys over hele landet i kveld",
           "link": "https://www.vg.no/rampelys/i/Pvyeab/kraftig-nordlys-over-hele-landet-i-kveld?utm_medium=rss",
@@ -132,7 +172,7 @@
           "date": "2026-12-20T16:48:03.000Z"
         },
         {
-          "title": "Norge sprakk igjen – tapte bronsen etter kjempedrama",
+          "title": "Norge varsler protest: – Det er nesten litt morsomt",
           "link": "https://www.vg.no/sport/i/Br3vjg/reistad-satte-rekord-norge-tapte-bronsen-etter-kjempedrama?utm_medium=rss",
           "date": "2026-12-20T16:16:09.000Z"
         },
@@ -170,46 +210,6 @@
           "title": "Forsker om de voldsomme protestene i Israel: – Kan svekke Netanyahu",
           "link": "https://www.vg.no/nyheter/i/GPQek9/israel-netanyahu-roper-tilhengerne-ut-i-gatene?utm_medium=rss",
           "date": "2026-12-20T13:24:14.000Z"
-        },
-        {
-          "title": "Mann i 50-årene omkom i dykkerulykke i Trøndelag",
-          "link": "https://www.vg.no/nyheter/i/wd80PG/dykkerulykke-i-troendelag-fremstaar-alvorlig?utm_medium=rss",
-          "date": "2026-12-20T13:08:41.000Z"
-        },
-        {
-          "title": "Han er årets målkonge i toppligaene",
-          "link": "https://www.vg.no/sport/i/JnE3pJ/raphinha-alene-paa-toppen-er-aarets-maalkonge-i-toppligaene?utm_medium=rss",
-          "date": "2026-12-20T12:42:59.000Z"
-        },
-        {
-          "title": "Ni henrettet i Jordan",
-          "link": "https://www.vg.no/nyheter/i/0v4beG/ni-henrettet-i-jordan?utm_medium=rss",
-          "date": "2026-12-20T11:35:39.000Z"
-        },
-        {
-          "title": "To biler truffet av hjul fra samme lastebil på E39 i Rogaland",
-          "link": "https://www.vg.no/nyheter/i/Br3mAQ/to-biler-truffet-av-hjul-fra-samme-lastebil-paa-e39-i-rogaland?utm_medium=rss",
-          "date": "2026-12-20T11:34:08.000Z"
-        },
-        {
-          "title": "Mariah Careys eksmann åpner opp om skilsmissen",
-          "link": "https://www.vg.no/rampelys/i/nLwMjm/nick-cannon-om-mariah-carey-det-var-min-skyld?utm_medium=rss",
-          "date": "2026-12-20T11:31:30.000Z"
-        },
-        {
-          "title": "Derfor velger Rosenborg Tom Cleverley: – Passer perfekt inn",
-          "link": "https://www.vg.no/sport/i/6Pkyx0/derfor-velger-rosenborg-tom-cleverley?utm_medium=rss",
-          "date": "2026-12-20T11:05:06.000Z"
-        },
-        {
-          "title": "Støre om Norges nye rolle: Tar våre egne valg",
-          "link": "https://www.vg.no/nyheter/i/7P56R4/stoere-om-norges-nye-rolle-tar-vaare-egne-valg?utm_medium=rss",
-          "date": "2026-12-20T11:03:16.000Z"
-        },
-        {
-          "title": "Hevder Justin Timberlake ville klippe bort deler av dokumentaren",
-          "link": "https://www.vg.no/rampelys/i/3B6o4P/justin-timberlake-ville-klippe-bort-deler-av-dokumentaren?utm_medium=rss",
-          "date": "2026-12-20T10:11:25.000Z"
         }
       ]
     },
@@ -217,6 +217,46 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Early Warning Report Issued Pursuant to National Instrument 62‐103 Acquisition of Securities of Docebo Inc. by Intercap Inc.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/early-warning-report-issued-pursuant-202900205.html?.tsrc=rss",
+          "date": "2026-12-20T20:29:00.000Z"
+        },
+        {
+          "title": "Larry Fink’s Father Owned a Shoe Store and His Mother Taught English. Their Savings Were ‘an Order of Magnitude Bigger’ Than Their Pay Suggested. A 65-Year-Old Who Retired With $600,000 in 1990 and Stayed in Stocks Still Had More Than $2 Million at 88",
+          "link": "https://247wallst.com/investing/2026/12/20/larry-finks-father-owned-a-shoe-store-and-his-mother-taught-english-their-savings-were-an-order-of-magnitude-bigger-than-their-pay-suggested-a-65-year-old-who-retired-with-600000-in-1990-and/?.tsrc=rss",
+          "date": "2026-12-20T20:17:00.000Z"
+        },
+        {
+          "title": "Honeywell Shareholders From Five Years Ago Have Seen $1,000 Grow to Less Than $1,300, Even After a Gain of More Than 10% This Year",
+          "link": "https://247wallst.com/investing/2026/12/20/honeywell-shareholders-from-five-years-ago-have-seen-1000-grow-to-less-than-1300-even-after-a-gain-of-more-than-10-this-year/?.tsrc=rss",
+          "date": "2026-12-20T19:24:08.000Z"
+        },
+        {
+          "title": "Why MaxLinear Stock Surged 22.3% This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2026/12/20/why-maxlinear-stock-surged-22-3-this-week/?.tsrc=rss",
+          "date": "2026-12-20T19:00:16.000Z"
+        },
+        {
+          "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
+          "link": "https://finance.yahoo.com/m/fc88dff7-0d97-3b03-b58f-263b9961c0e4/anthropic%E2%80%99s-nasdaq-100.html?.tsrc=rss",
+          "date": "2026-12-20T19:00:00.000Z"
+        },
+        {
+          "title": "These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now.",
+          "link": "https://www.fool.com/investing/2026/12/20/these-are-the-top-10-largest-stocks-in-the-s-and-p-500-index-here-are-the-2-to-buy-right-now/?.tsrc=rss",
+          "date": "2026-12-20T18:50:01.000Z"
+        },
+        {
+          "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+          "link": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
+          "date": "2026-12-20T18:29:42.000Z"
+        },
+        {
+          "title": "Worried About More Market Sell-Offs? Here Are 2 Stocks to Own Before the Start of 2027.",
+          "link": "https://www.fool.com/investing/2026/12/20/worried-about-more-market-sell-offs-here-are-2-stocks-to-own-before-the-start-of-2027/?.tsrc=rss",
+          "date": "2026-12-20T18:20:01.000Z"
+        },
         {
           "title": "Did Johnson & Johnson Beat the S&P 500 Over a Decade? $1,000 From 2016 Is Worth Less Than $3,000 Today",
           "link": "https://247wallst.com/investing/2026/12/20/did-johnson-johnson-beat-the-sp-500-over-a-decade-1000-from-2016-is-worth-less-than-3000-today/?.tsrc=rss",
@@ -226,6 +266,11 @@
           "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
           "link": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/?.tsrc=rss",
           "date": "2026-12-20T17:20:01.000Z"
+        },
+        {
+          "title": "“80% of Our Volume” for Fiscal 2027 Is Already Committed, Says Micron’s CEO. Bears Are Fighting Over the Last 20%",
+          "link": "https://www.tikr.com/blog/80-of-our-volume-for-fiscal-2027-is-already-committed-says-microns-ceo-bears-are-fighting-over-the-last-20?ref=yahoofinance&tlnk=yf-261220-4c2j2p9m&.tsrc=rss",
+          "date": "2026-12-20T16:51:15.000Z"
         },
         {
           "title": "Butterfly Network’s Narrower Losses Add Context to Jim Cramer’s Speculative Buy",
@@ -271,51 +316,6 @@
           "title": "3 Quality Large Cap Stocks to Watch After the Market Selloff",
           "link": "https://finance.yahoo.com/markets/stocks/articles/3-quality-large-cap-stocks-141012991.html?.tsrc=rss",
           "date": "2026-12-20T14:10:12.000Z"
-        },
-        {
-          "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/chastened-stock-watchers-sees-rocky-140001020.html?.tsrc=rss",
-          "date": "2026-12-20T14:00:01.000Z"
-        },
-        {
-          "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
-          "link": "https://www.tikr.com/blog/tesla-just-gained-13-in-a-week-on-self-driving-wins-in-europe-and-south-america-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261220-8f555763&.tsrc=rss",
-          "date": "2026-12-20T13:51:42.000Z"
-        },
-        {
-          "title": "Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says.",
-          "link": "https://www.fool.com/investing/2026/12/20/will-higher-interest-rates-trigger-a-bear-market-in-2027-heres-what-history-says/?.tsrc=rss",
-          "date": "2026-12-20T13:49:01.000Z"
-        },
-        {
-          "title": "Better Payments Stock for 2027: Visa or Mastercard?",
-          "link": "https://www.fool.com/investing/2026/12/20/better-payments-stock-for-2027-visa-or-mastercard/?.tsrc=rss",
-          "date": "2026-12-20T13:49:01.000Z"
-        },
-        {
-          "title": "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.",
-          "link": "https://www.fool.com/investing/2026/12/20/prediction-nike-will-get-removed-from-the-dow-in-2027-here-are-3-stocks-that-could-replace-it/?.tsrc=rss",
-          "date": "2026-12-20T13:35:01.000Z"
-        },
-        {
-          "title": "Prediction: 1 of the Worst Investments of the Past 5 Years Could Be 1 of the Best in 2027.",
-          "link": "https://www.fool.com/investing/2026/12/20/predict-worst-investments-past-5-years-could-be-best-in-2027/?.tsrc=rss",
-          "date": "2026-12-20T13:22:02.000Z"
-        },
-        {
-          "title": "Here's How Much $50,000 Invested in Realty Income Stock Pays Each Year",
-          "link": "https://www.fool.com/investing/2026/12/20/here-s-how-much-usd50-000-invested-in-realty-income-stock-pays-each-year/?.tsrc=rss",
-          "date": "2026-12-20T13:22:02.000Z"
-        },
-        {
-          "title": "What If the S&P 500 Delivers a 0% or 1% Return in 2026? That's Not Normal. But I'm Not Worried.",
-          "link": "https://www.fool.com/investing/2026/12/20/what-if-the-s-and-p-500-delivers-a-0-or-1-return-in-2026-that-s-not-normal-but-i-m-not-worried/?.tsrc=rss",
-          "date": "2026-12-20T13:12:02.000Z"
-        },
-        {
-          "title": "$100,000 to Invest Next Year? Why I'd Still Put 75% to 80% Into an S&P 500 Index Fund, From an Investing Pro",
-          "link": "https://www.kiplinger.com/investing/s-and-p-index-fund-strategy-from-an-investing-pro?.tsrc=rss",
-          "date": "2026-12-20T13:00:00.000Z"
         }
       ]
     },
