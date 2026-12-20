@@ -1,10 +1,45 @@
 {
-  "updated": "2026-12-20T06:47:52.593Z",
+  "updated": "2026-12-20T12:58:45.911Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Vogntog mista dekk på E39 – to bilar har fått større skader",
+          "link": "https://www.nrk.no/artikkel/vogntog-mista-dekk-pa-e39-to-bilar-har-fatt-storre-skader-1536589",
+          "date": "2026-12-20T11:49:54.000Z"
+        },
+        {
+          "title": "Tom Cleverley ansatt som ny Rosenborg-trener – røper samtaler med Solskjær",
+          "link": "https://www.nrk.no/artikkel/tom-cleverley-ansatt-som-ny-rosenborg-trener-roper-samtaler-med-solskjar-1536583",
+          "date": "2026-12-20T11:06:43.000Z"
+        },
+        {
+          "title": "Den glatte Sherpatrappa blir kalla livsfarleg – turistinformasjonen vil ha vakter på staden",
+          "link": "https://www.nrk.no/artikkel/den-glatte-sherpatrappa-blir-kalla-livsfarleg-turistinformasjonen-vil-ha-vakter-pa-staden-1536579",
+          "date": "2026-12-20T11:04:09.000Z"
+        },
+        {
+          "title": "Kommentar: Jul i rød, hvit og blåfjell",
+          "link": "https://www.nrk.no/artikkel/jul-i-rod-hvit-og-blafjell-1536570",
+          "date": "2026-12-20T09:29:31.000Z"
+        },
+        {
+          "title": "Lite håp om å finne overlevende etter gruveulykke i India",
+          "link": "https://www.nrk.no/artikkel/lite-hap-om-a-finne-overlevende-etter-gruveulykke-i-india-1536571",
+          "date": "2026-12-20T08:55:05.000Z"
+        },
+        {
+          "title": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
+          "link": "https://www.nrk.no/artikkel/travel-siste-helg-for-jul-politiet-rakk-ikkje-over-alle-oppdraga-1536574",
+          "date": "2026-12-20T07:44:07.000Z"
+        },
+        {
+          "title": "Spiller om 12 millioner kroner – dro hjem for å jobbe nattskift mellom VM-kampene",
+          "link": "https://www.nrk.no/artikkel/spiller-om-12-millioner-kroner-dro-hjem-for-a-jobbe-nattskift-mellom-vm-kampene-1536410",
+          "date": "2026-12-20T07:12:43.000Z"
+        },
         {
           "title": "Flere henrettet for kirkeangrep i Jordan",
           "link": "https://www.nrk.no/nyheter/flere-henrettet-for-kirkeangrep-i-jordan-1.18097789",
@@ -69,41 +104,6 @@
           "title": "Håndballjentene slår tilbake: – Arrogant og historieløst",
           "link": "https://www.nrk.no/artikkel/handballjentene-slar-tilbake-arrogant-og-historielost-1536547",
           "date": "2026-12-19T11:49:12.000Z"
-        },
-        {
-          "title": "Stor hjelpeaksjon i Sherpatrappa: – Det verste eg har opplevd",
-          "link": "https://www.nrk.no/artikkel/stor-hjelpeaksjon-i-sherpatrappa-det-verste-eg-har-opplevd-1536551",
-          "date": "2026-12-19T11:49:09.000Z"
-        },
-        {
-          "title": "Gigantiske «Macho Queen» bløffet om norsk rederi",
-          "link": "https://www.nrk.no/artikkel/gigantiske-macho-queen-bloffet-om-norsk-rederi-1535733",
-          "date": "2026-12-19T11:38:42.000Z"
-        },
-        {
-          "title": "Skiforbundet om alpin-VM: – Dekning av underskudd har ikke vært tema",
-          "link": "https://www.nrk.no/artikkel/skiforbundet-om-alpin-vm-dekning-av-underskudd-har-ikke-vart-tema-1536343",
-          "date": "2026-12-19T11:13:07.000Z"
-        },
-        {
-          "title": "Pakistans første Netflix-serie: – Ble hekta",
-          "link": "https://www.nrk.no/artikkel/pakistans-forste-netflix-serie-ble-hekta-1536311",
-          "date": "2026-12-19T10:39:12.000Z"
-        },
-        {
-          "title": "Ida fekk Frp-bilen knust som 25-åring – no står politikarane opp mot hets saman",
-          "link": "https://www.nrk.no/artikkel/ida-fekk-frp-bilen-knust-som-25-aring-no-star-politikarane-opp-mot-hets-saman-1536544",
-          "date": "2026-12-19T10:05:20.000Z"
-        },
-        {
-          "title": "Sakna hjelp då ho vart gravid: – Det er ingen eg kan ringje",
-          "link": "https://www.nrk.no/artikkel/sakna-hjelp-da-ho-vart-gravid-det-er-ingen-eg-kan-ringje-1534535",
-          "date": "2026-12-19T09:39:28.000Z"
-        },
-        {
-          "title": "Eline og Simen skal sikre norsk suverenitet: Men huset deres råtner og drikkevannet er borte",
-          "link": "https://www.nrk.no/tromsogfinnmark/xl/familier-skal-sikre-norsk-suverenitet-pa-svalbard-1.18060831",
-          "date": "2026-12-19T07:25:21.000Z"
         }
       ]
     },
@@ -111,6 +111,91 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Han er årets målkonge i toppligaene",
+          "link": "https://www.vg.no/sport/i/JnE3pJ/raphinha-alene-paa-toppen-er-aarets-maalkonge-i-toppligaene?utm_medium=rss",
+          "date": "2026-12-20T12:42:59.000Z"
+        },
+        {
+          "title": "Ni henrettet i Jordan",
+          "link": "https://www.vg.no/nyheter/i/0v4beG/ni-henrettet-i-jordan?utm_medium=rss",
+          "date": "2026-12-20T11:35:39.000Z"
+        },
+        {
+          "title": "To biler truffet av hjul fra samme lastebil på E39 i Rogaland",
+          "link": "https://www.vg.no/nyheter/i/Br3mAQ/to-biler-truffet-av-hjul-fra-samme-lastebil-paa-e39-i-rogaland?utm_medium=rss",
+          "date": "2026-12-20T11:34:08.000Z"
+        },
+        {
+          "title": "Mariah Careys eksmann åpner opp om skilsmissen",
+          "link": "https://www.vg.no/rampelys/i/nLwMjm/nick-cannon-om-mariah-carey-det-var-min-skyld?utm_medium=rss",
+          "date": "2026-12-20T11:31:30.000Z"
+        },
+        {
+          "title": "Derfor velger Rosenborg Tom Cleverley: – Passer perfekt inn",
+          "link": "https://www.vg.no/sport/i/6Pkyx0/derfor-velger-rosenborg-tom-cleverley?utm_medium=rss",
+          "date": "2026-12-20T11:05:06.000Z"
+        },
+        {
+          "title": "Støre om Norges nye rolle: Tar våre egne valg",
+          "link": "https://www.vg.no/nyheter/i/7P56R4/stoere-om-norges-nye-rolle-tar-vaare-egne-valg?utm_medium=rss",
+          "date": "2026-12-20T11:03:16.000Z"
+        },
+        {
+          "title": "Hevder Justin Timberlake ville klippe bort deler av dokumentaren",
+          "link": "https://www.vg.no/rampelys/i/3B6o4P/justin-timberlake-ville-klippe-bort-deler-av-dokumentaren?utm_medium=rss",
+          "date": "2026-12-20T10:11:25.000Z"
+        },
+        {
+          "title": "Braathen i tet etter thrilleromgang – Kristoffersen sjanseløs",
+          "link": "https://www.vg.no/sport/i/0v4b1J/braathen-i-tet-etter-thrilleromgang-kristoffersen-sjanseloes?utm_medium=rss",
+          "date": "2026-12-20T09:50:23.000Z"
+        },
+        {
+          "title": "Slind brøt med akillessmerter: – Det er for tidlig",
+          "link": "https://www.vg.no/sport/i/Br3mpG/astrid-oeyre-slind-maatte-bryte-20-kilometeren-i-granaasen?utm_medium=rss",
+          "date": "2026-12-20T09:29:38.000Z"
+        },
+        {
+          "title": "Trump fikk over 100 kandidater godkjent før maktskiftet",
+          "link": "https://www.vg.no/nyheter/i/AR3X1A/republikanerne-godkjenner-over-100-av-donald-trumps-kandidater?utm_medium=rss",
+          "date": "2026-12-20T09:04:26.000Z"
+        },
+        {
+          "title": "Guterres tar farvel med FN: Peker på USA og Russland som dårlige forbilder",
+          "link": "https://www.vg.no/nyheter/i/bkze1v/fn-sjef-antonio-guterres-verden-blir-mer-splittet-for-hver-dag?utm_medium=rss",
+          "date": "2026-12-20T08:40:01.000Z"
+        },
+        {
+          "title": "Kvinnenes storslalåmrenn i St. Moritz avlyst",
+          "link": "https://www.vg.no/sport/i/EbwmP2/kvinnenes-storslalaamrenn-i-st-moritz-avlyst?utm_medium=rss",
+          "date": "2026-12-20T08:33:33.000Z"
+        },
+        {
+          "title": "Ryerson får det glatte lag i tyske medier",
+          "link": "https://www.vg.no/sport/i/kM3erj/julian-ryerson-faar-det-glatte-lag-i-tyske-medier-etter-dortmunds-tap-mot-leipzig?utm_medium=rss",
+          "date": "2026-12-20T07:58:18.000Z"
+        },
+        {
+          "title": "Julefyll i natt: Slåssing, trusler og kvelertak",
+          "link": "https://www.vg.no/nyheter/i/7P5yOw/julefyll-i-natt-slaassing-trusler-og-kvelertak?utm_medium=rss",
+          "date": "2026-12-20T07:56:07.000Z"
+        },
+        {
+          "title": "I 2032 kan dette bli Norges første kommune der flertallet har innvandrer­bakgrunn",
+          "link": "https://www.vg.no/nyheter/i/z0g9gK/i-2032-kan-dette-bli-norges-foerste-kommune-der-flertallet-har-innvandrerbakgrunn?utm_medium=rss",
+          "date": "2026-12-20T07:31:42.000Z"
+        },
+        {
+          "title": "Fullt hus til jul? Slik unngår du kjøkkenkaos",
+          "link": "https://www.godt.no/aktuelt/i/4E1A49/fullt-hus-til-jul-slik-unngaar-du-kjoekkenkaos?utm_medium=rss",
+          "date": "2026-12-20T07:20:33.000Z"
+        },
+        {
+          "title": "Russland: Massivt angrep mot Krym-broen",
+          "link": "https://www.vg.no/nyheter/i/3B6o3P/russland-nye-angrep-mot-krym-broen?utm_medium=rss",
+          "date": "2026-12-20T07:01:18.000Z"
+        },
         {
           "title": "Mens vi venter på snøen – her står de på ski på Kreta",
           "link": "https://www.vg.no/nyheter/i/1v7x2e/naa-er-det-skifoere-paa-kreta?utm_medium=rss",
@@ -125,91 +210,6 @@
           "title": "Oklahoma saksøker USAs justisdepartement i Epstein-saken",
           "link": "https://www.vg.no/nyheter/i/JnE3LJ/oklahoma-saksoeker-usas-justisdepartement-i-epstein-saken?utm_medium=rss",
           "date": "2026-12-20T03:00:13.000Z"
-        },
-        {
-          "title": "Google-forsker slutter: Advarer mot «KI-Tsjernobyl»",
-          "link": "https://www.vg.no/nyheter/i/7P5yJ8/google-forsker-slutter-advarer-mot-ai-tsjernobyl?utm_medium=rss",
-          "date": "2026-12-20T02:50:51.000Z"
-        },
-        {
-          "title": "Emilie Kiser (27) har fått en datter",
-          "link": "https://www.vg.no/rampelys/i/yz7Gyg/emilie-kiser-har-faatt-sitt-tredje-barn?utm_medium=rss",
-          "date": "2026-12-20T02:13:11.000Z"
-        },
-        {
-          "title": "Lily Collins droppet fest på grunn av JD Vance",
-          "link": "https://www.vg.no/rampelys/i/Oy3avk/emily-in-paris-lily-collins-droppet-fest-paa-grunn-av-jd-vance?utm_medium=rss",
-          "date": "2026-12-20T01:09:39.000Z"
-        },
-        {
-          "title": "Hollywood-produsent dømt for overgrep mot syv kvinner",
-          "link": "https://www.vg.no/rampelys/i/GPQeqJ/hollywood-produsent-doemt-for-overgrep-mot-syv-kvinner?utm_medium=rss",
-          "date": "2026-12-20T00:20:55.000Z"
-        },
-        {
-          "title": "Taxibåt gikk på land – ni personer involvert",
-          "link": "https://www.vg.no/nyheter/i/g30RRq/taxibaat-staar-paa-land-ni-personer-involvert?utm_medium=rss",
-          "date": "2026-12-19T22:49:05.000Z"
-        },
-        {
-          "title": "Bestemor Astri (87) fikk se barnebarnet bli helten: – Jeg fikk noen tårer",
-          "link": "https://www.vg.no/sport/i/r8We9e/bestemor-astri-87-fikk-se-barnebarnet-bli-helten-jeg-fikk-noen-taarer?utm_medium=rss",
-          "date": "2026-12-19T22:23:05.000Z"
-        },
-        {
-          "title": "Kong Charles flytter juletalen hjem",
-          "link": "https://www.vg.no/rampelys/i/oM6eeR/kong-charles-flytter-juletalen-hjem?utm_medium=rss",
-          "date": "2026-12-19T22:12:05.000Z"
-        },
-        {
-          "title": "Vant «Spillet»",
-          "link": "https://www.vg.no/rampelys/i/r8W5om/vant-spillet?utm_medium=rss",
-          "date": "2026-12-19T21:09:16.000Z"
-        },
-        {
-          "title": "Netanyahu ber demonstranter kjempe «i gatene og overalt»",
-          "link": "https://www.vg.no/nyheter/i/mM1e31/netanyahu-ber-demonstranter-kjempe-i-gatene-og-over-alt?utm_medium=rss",
-          "date": "2026-12-19T20:40:15.000Z"
-        },
-        {
-          "title": "Sabotasje mot skitrekk: – Aldri opplevd noe sånt",
-          "link": "https://www.vg.no/nyheter/i/dJmrXq/sabotasje-mot-skitrekk-aldri-opplevd-noe-saant?utm_medium=rss",
-          "date": "2026-12-19T20:25:40.000Z"
-        },
-        {
-          "title": "Frisk Asker vant toppkampen – slo serieleder Vålerenga",
-          "link": "https://www.vg.no/sport/i/7P5yq4/frisk-asker-vant-toppkampen-slo-serieleder-vaalerenga?utm_medium=rss",
-          "date": "2026-12-19T20:08:03.000Z"
-        },
-        {
-          "title": "Nusa-assist i etterlengtet triumf – Ryerson utvist for Dortmund",
-          "link": "https://www.vg.no/sport/i/4EzVEo/nusa-assist-i-etterlengtet-triumf-ryerson-utvist-for-dortmund?utm_medium=rss",
-          "date": "2026-12-19T19:32:53.000Z"
-        },
-        {
-          "title": "Cody Gakpo i praktslag da Liverpool vant: – Majestetisk",
-          "link": "https://www.vg.no/sport/i/z0rkA5/liverpooltottenham-21-cody-gakpo-scorer-to-maal?utm_medium=rss",
-          "date": "2026-12-19T19:23:25.000Z"
-        },
-        {
-          "title": "Advarer mot billige julegaver: – Det er ikke bestemors feil",
-          "link": "https://www.vg.no/forbruker/i/oMA477/framtiden-i-vaare-hender-har-funnet-ulovlige-tungmetaller-i-julegaver?utm_medium=rss",
-          "date": "2026-12-19T18:46:03.000Z"
-        },
-        {
-          "title": "Gasslekkasje i Larvik: Evakuerte får dra hjem",
-          "link": "https://www.vg.no/nyheter/i/PvyE45/gasslekkasje-i-tanumveien-naboer-evakueres?utm_medium=rss",
-          "date": "2026-12-19T18:43:40.000Z"
-        },
-        {
-          "title": "Kjæresteparet gjør feriene til maratonjakt",
-          "link": "https://www.vg.no/forbruker/i/M5gVJo/kjaeresteparet-gjoer-feriene-til-maratonjakt?utm_medium=rss",
-          "date": "2026-12-19T18:32:49.000Z"
-        },
-        {
-          "title": "Kong Charles om Spice Girls: – Kjente dem veldig godt",
-          "link": "https://www.vg.no/rampelys/i/AR3J6q/kong-charles-forteller-om-moetet-med-spice-girls?utm_medium=rss",
-          "date": "2026-12-19T18:16:43.000Z"
         }
       ]
     },
@@ -217,6 +217,81 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Should You Really Invest in the S&P 500 Right Now? History Offers a Clear Answer.",
+          "link": "https://www.fool.com/investing/2026/12/20/should-you-really-invest-in-the-sp-500-right-now-history-offers-a-clear-answer/?.tsrc=rss",
+          "date": "2026-12-20T12:50:02.000Z"
+        },
+        {
+          "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss",
+          "date": "2026-12-20T12:47:35.000Z"
+        },
+        {
+          "title": "Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.",
+          "link": "https://www.fool.com/investing/2026/12/20/why-wait-for-a-market-crash-3-top-stocks-trading-at-bargain-prices-to-buy-now/?.tsrc=rss",
+          "date": "2026-12-20T12:20:02.000Z"
+        },
+        {
+          "title": "The Stock Market Did Something Exceptionally Rare -- Only the 3rd Time Since the 1870s -- and History Makes Clear What's Next for Stocks",
+          "link": "https://www.fool.com/investing/2026/12/20/stock-market-did-something-exceptionally-rare-only-3rd-time-since-1870s-history-makes-clear-what-next-for-stocks/?.tsrc=rss",
+          "date": "2026-12-20T11:51:01.000Z"
+        },
+        {
+          "title": "‘$100 From 1965 Is Now a Little Over 6 Million’: Wes Moss on Why Berkshire Is Beating the S&P 4-to-1 Without Buffett",
+          "link": "https://247wallst.com/personal-finance/2026/12/20/100-from-1965-is-now-a-little-over-6-million-wes-moss-on-why-berkshire-is-beating-the-sp-4-to-1-without-buffett/?.tsrc=rss",
+          "date": "2026-12-20T11:22:39.000Z"
+        },
+        {
+          "title": "Export controls are the new hottest issue in AI: What to watch this week",
+          "link": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html?.tsrc=rss",
+          "date": "2026-12-20T11:00:00.000Z"
+        },
+        {
+          "title": "Anthropic’s AI Will Do a Month’s Work in “Under Four Minutes,” per Chamath Palihapitiya. Its $2 Trillion Valuation Needs That",
+          "link": "https://www.tikr.com/blog/anthropics-ai-will-do-a-months-work-in-under-four-minutes-per-chamath-palihapitiya-its-2-trillion-valuation-needs-that?ref=yahoofinance&tlnk=yf-261220-v9rp8vp6&.tsrc=rss",
+          "date": "2026-12-20T10:56:22.000Z"
+        },
+        {
+          "title": "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)",
+          "link": "https://www.fool.com/investing/2026/12/20/stock-market-will-make-big-move-2027-good-news/?.tsrc=rss",
+          "date": "2026-12-20T10:32:01.000Z"
+        },
+        {
+          "title": "Investors need to stop chasing the next hot stock in 2027",
+          "link": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html?.tsrc=rss",
+          "date": "2026-12-20T10:30:00.000Z"
+        },
+        {
+          "title": "If the Stock Market Crashes, Warren Buffett Said This Is the Smartest Move Investors Can Make",
+          "link": "https://www.fool.com/investing/2026/12/20/stock-market-crash-warren-buffett-smartest-move-investors-make/?.tsrc=rss",
+          "date": "2026-12-20T10:05:01.000Z"
+        },
+        {
+          "title": "3 Dividend Stocks to Buy in December and Hold Forever",
+          "link": "https://www.fool.com/investing/2026/12/20/3-dividend-stocks-to-buy-in-december-and-hold-forever/?.tsrc=rss",
+          "date": "2026-12-20T09:26:01.000Z"
+        },
+        {
+          "title": "Democrats Officially Retake the House and Senate 2 Weeks From Today -- but There's an Even Bigger Winner in 2027",
+          "link": "https://www.fool.com/investing/2026/12/20/democrats-officially-retake-house-and-senate-2-weeks-from-today-theres-even-bigger-winner-in-2027/?.tsrc=rss",
+          "date": "2026-12-20T09:23:02.000Z"
+        },
+        {
+          "title": "Stop Expecting an Average Year From the S&P 500",
+          "link": "https://www.fool.com/investing/2026/12/20/stop-expecting-an-average-year-from-the-s-and-p-500/?.tsrc=rss",
+          "date": "2026-12-20T09:00:02.000Z"
+        },
+        {
+          "title": "Tom Lee Spots A Bullish Signal After Brutal Stock Rout, Asks ‘You Sure It Makes Sense To Be Bearish?’",
+          "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-bullish-signal-sp-500-after-brutal-stock-rout/cNdBvcIRadL?.tsrc=rss",
+          "date": "2026-12-20T08:50:48.000Z"
+        },
+        {
+          "title": "IBM Stock Is Up About 21% in a Month. Here's My Take on It Now.",
+          "link": "https://www.fool.com/investing/2026/12/20/ibm-stock-is-up-about-21-in-a-month-here-s-my-take-on-it-now/?.tsrc=rss",
+          "date": "2026-12-20T06:58:02.000Z"
+        },
         {
           "title": "Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
           "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/gold-and-stocks-steal-bitcoin-s-thunder-in-a-five-year-performance-showdown-btc-back-where-it-started/cNdBpjoRad9?.tsrc=rss",
@@ -236,86 +311,6 @@
           "title": "Why Is Roivant Sciences (ROIV) Joining The S&P 500 Such A Big Deal?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/why-roivant-sciences-roiv-joining-010816895.html?.tsrc=rss",
           "date": "2026-12-20T01:08:16.000Z"
-        },
-        {
-          "title": "CNBC's Jim Cramer Has 1 Ultimate Rule for Buying Beaten-Down Stocks in a Down Market",
-          "link": "https://www.fool.com/investing/2026/12/19/cnbc-s-jim-cramer-has-1-ultimate-rule-for-buying-beaten-down-stocks-in-a-down-market/?.tsrc=rss",
-          "date": "2026-12-20T00:59:01.000Z"
-        },
-        {
-          "title": "Why Pasqal Holding Stock Soared 54.1% This Week",
-          "link": "https://www.fool.com/coverage/market-movers/2026/12/19/why-pasqal-holding-stock-soared-54-1-this-week/?.tsrc=rss",
-          "date": "2026-12-20T00:41:05.000Z"
-        },
-        {
-          "title": "Armstrong recasts Coinbase as an ‘agentic finance company’ built for AI agents",
-          "link": "https://www.coinspeaker.com/coinbase-agentic-finance-armstrong/?.tsrc=rss",
-          "date": "2026-12-19T23:15:57.000Z"
-        },
-        {
-          "title": "Dell Is Down 50% Since Its October High. Here's the Price I'd Pay.",
-          "link": "https://www.fool.com/investing/2026/12/19/dell-is-down-50-since-its-october-high-here-s-the-price-i-d-pay/?.tsrc=rss",
-          "date": "2026-12-19T22:20:02.000Z"
-        },
-        {
-          "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
-          "link": "https://www.fool.com/investing/2026/12/19/warren-buffett-said-in-1999-that-the-stock-market-was-unlikely-to-repeat-its-previous-17-years-history-says-he-was-right/?.tsrc=rss",
-          "date": "2026-12-19T21:58:01.000Z"
-        },
-        {
-          "title": "Attractive entry point: Kevin Mahn’s 10 stocks to buy before 2027",
-          "link": "https://www.thestreet.com/video/attractive-entry-point-kevin-mahns-10-stock-to-buy-before-2027?.tsrc=rss",
-          "date": "2026-12-19T21:33:27.000Z"
-        },
-        {
-          "title": "If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy.",
-          "link": "https://www.fool.com/investing/2026/12/19/if-the-stock-market-crashes-in-2027-these-are-the-first-4-stocks-i-d-buy/?.tsrc=rss",
-          "date": "2026-12-19T20:37:02.000Z"
-        },
-        {
-          "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
-          "link": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/?.tsrc=rss",
-          "date": "2026-12-19T20:17:00.000Z"
-        },
-        {
-          "title": "Why Jabil Stock Surged 34.3% This Week",
-          "link": "https://www.fool.com/coverage/market-movers/2026/12/19/why-jabil-stock-surged-34-3-this-week/?.tsrc=rss",
-          "date": "2026-12-19T19:53:15.000Z"
-        },
-        {
-          "title": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
-          "link": "https://www.fool.com/investing/2026/12/19/if-the-fed-raises-interest-rates-again-in-2027-history-says-this-is-the-best-move-investors-can-make/?.tsrc=rss",
-          "date": "2026-12-19T19:35:02.000Z"
-        },
-        {
-          "title": "A 55-year-old pulled his retirement fund from the market in 2022 — the cost of staying in cash is staggering",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/55-old-pulled-retirement-fund-193000021.html?.tsrc=rss",
-          "date": "2026-12-19T19:30:00.000Z"
-        },
-        {
-          "title": "Should You Sell Bloom Energy Stock After This Week's Jump?",
-          "link": "https://www.fool.com/investing/2026/12/19/should-you-sell-bloom-energy-stock-after-this-week-s-jump/?.tsrc=rss",
-          "date": "2026-12-19T19:13:01.000Z"
-        },
-        {
-          "title": "Bank of America resets Micron stock price target after earnings",
-          "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-micron-stock-price-target-after-earnings?.tsrc=rss",
-          "date": "2026-12-19T19:03:00.000Z"
-        },
-        {
-          "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
-          "link": "https://www.fool.com/investing/2026/12/19/the-s-and-p-500-and-dow-just-had-a-surprise-holiday-correction-here-are-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss",
-          "date": "2026-12-19T18:40:01.000Z"
-        },
-        {
-          "title": "Stock Market Week Ahead: Challenges To A New Uptrend",
-          "link": "https://finance.yahoo.com/m/b381d33b-c85a-3dea-a96e-1580e281e520/stock-market-week-ahead%3A.html?.tsrc=rss",
-          "date": "2026-12-19T18:20:24.000Z"
-        },
-        {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "link": "https://www.fool.com/investing/2026/12/19/the-fed-just-raised-rates-during-a-december-sell-off-history-says-what-could-happen-in-2027/?.tsrc=rss",
-          "date": "2026-12-19T18:06:01.000Z"
         }
       ]
     },
@@ -323,6 +318,16 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
+          "link": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
+          "date": "2026-12-20T12:02:00.000Z"
+        },
+        {
+          "title": "Nike’s Comeback Remains a Shot in the Dark",
+          "link": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
+          "date": "2026-12-20T10:30:00.000Z"
+        },
         {
           "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
           "link": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
@@ -409,19 +414,9 @@
           "date": "2026-12-18T14:00:00.000Z"
         },
         {
-          "title": "The Year That AI Tanked the Corporate Bond Market",
-          "link": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
-          "date": "2026-12-18T10:30:00.000Z"
-        },
-        {
           "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
           "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
           "date": "2026-12-18T10:30:00.000Z"
-        },
-        {
-          "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
-          "date": "2026-12-18T09:49:04.000Z"
         }
       ]
     }
