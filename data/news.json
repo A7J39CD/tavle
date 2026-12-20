@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-19T22:24:52.568Z",
+  "updated": "2026-12-20T01:15:30.977Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Store demonstrasjoner i Tel Aviv – Netanyahu ber støttespillerne kjempe",
+          "link": "https://www.nrk.no/artikkel/store-demonstrasjoner-i-tel-aviv-netanyahu-ber-stottespillerne-kjempe-1536569",
+          "date": "2026-12-19T22:24:00.000Z"
+        },
         {
           "title": "En tredje sjanse for Amina",
           "link": "https://www.nrk.no/buskerud/xl/amina-mistet-alt-to-ganger-1.18095974",
@@ -99,11 +104,6 @@
           "title": "Nora Mørk med klar melding etter semifinaledramaet: – Vi er ikke maskiner",
           "link": "https://www.nrk.no/artikkel/nora-mork-med-klar-melding-etter-semifinaledramaet-vi-er-ikke-maskiner-1536527",
           "date": "2026-12-18T21:23:58.000Z"
-        },
-        {
-          "title": "Alvorleg trafikkulykke i Ålesund",
-          "link": "https://www.nrk.no/artikkel/alvorleg-trafikkulykke-i-alesund-1536537",
-          "date": "2026-12-18T20:24:10.000Z"
         }
       ]
     },
@@ -111,6 +111,26 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Lily Collins droppet fest på grunn av JD Vance",
+          "link": "https://www.vg.no/rampelys/i/Oy3avk/emily-in-paris-lily-collins-droppet-fest-paa-grunn-av-jd-vance?utm_medium=rss",
+          "date": "2026-12-20T01:09:39.000Z"
+        },
+        {
+          "title": "Hollywood-produsent dømt for overgrep mot syv kvinner",
+          "link": "https://www.vg.no/rampelys/i/GPQeqJ/hollywood-produsent-doemt-for-overgrep-mot-syv-kvinner?utm_medium=rss",
+          "date": "2026-12-20T00:20:55.000Z"
+        },
+        {
+          "title": "Taxibåt gikk på land – ni personer involvert",
+          "link": "https://www.vg.no/nyheter/i/g30RRq/taxibaat-staar-paa-land-ni-personer-involvert?utm_medium=rss",
+          "date": "2026-12-19T22:49:05.000Z"
+        },
+        {
+          "title": "Bestemor Astri (87) fikk se barnebarnet bli helten: – Jeg fikk noen tårer",
+          "link": "https://www.vg.no/sport/i/r8We9e/bestemor-astri-87-fikk-se-barnebarnet-bli-helten-jeg-fikk-noen-taarer?utm_medium=rss",
+          "date": "2026-12-19T22:23:05.000Z"
+        },
         {
           "title": "Kong Charles flytter juletalen hjem",
           "link": "https://www.vg.no/rampelys/i/oM6eeR/kong-charles-flytter-juletalen-hjem?utm_medium=rss",
@@ -190,26 +210,6 @@
           "title": "Norsk biskop utnevnt til sentralt verv i Vatikanet",
           "link": "https://www.vg.no/nyheter/i/kM3Bq6/norsk-biskop-utnevnt-til-sentralt-verv-i-vatikanet?utm_medium=rss",
           "date": "2026-12-19T16:40:15.000Z"
-        },
-        {
-          "title": "Dårlige nyheter for juleværet – regn i vente",
-          "link": "https://www.vg.no/nyheter/i/xJ4VjG/spoeker-for-hvit-jul-for-mange-regn-i-vente?utm_medium=rss",
-          "date": "2026-12-19T16:21:03.000Z"
-        },
-        {
-          "title": "Insisterte på å bruke sin egen rumpe",
-          "link": "https://www.vg.no/rampelys/i/7P5618/axel-boeyum-insisterte-paa-aa-bruke-sin-egen-rumpe-i-rinnan?utm_medium=rss",
-          "date": "2026-12-19T15:36:30.000Z"
-        },
-        {
-          "title": "Warholm om bryllupet: – Ble tatt på senga",
-          "link": "https://www.vg.no/sport/i/r8WzpR/karsten-warholm-om-bryllupet-med-oda-djupvik-ble-tatt-paa-senga?utm_medium=rss",
-          "date": "2026-12-19T15:07:05.000Z"
-        },
-        {
-          "title": "Brentford-keeperen så rødt – stortap mot Newcastle",
-          "link": "https://www.vg.no/sport/i/GPQ5Wl/brentford-keeperen-saa-roedt-stortap-mot-newcastle?utm_medium=rss",
-          "date": "2026-12-19T14:29:00.000Z"
         }
       ]
     },
@@ -217,6 +217,26 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "CNBC's Jim Cramer Has 1 Ultimate Rule for Buying Beaten-Down Stocks in a Down Market",
+          "link": "https://www.fool.com/investing/2026/12/19/cnbc-s-jim-cramer-has-1-ultimate-rule-for-buying-beaten-down-stocks-in-a-down-market/?.tsrc=rss",
+          "date": "2026-12-20T00:59:01.000Z"
+        },
+        {
+          "title": "Why Pasqal Holding Stock Soared 54.1% This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2026/12/19/why-pasqal-holding-stock-soared-54-1-this-week/?.tsrc=rss",
+          "date": "2026-12-20T00:41:05.000Z"
+        },
+        {
+          "title": "Armstrong recasts Coinbase as an ‘agentic finance company’ built for AI agents",
+          "link": "https://www.coinspeaker.com/coinbase-agentic-finance-armstrong/?.tsrc=rss",
+          "date": "2026-12-19T23:15:57.000Z"
+        },
+        {
+          "title": "Dell Is Down 50% Since Its October High. Here's the Price I'd Pay.",
+          "link": "https://www.fool.com/investing/2026/12/19/dell-is-down-50-since-its-october-high-here-s-the-price-i-d-pay/?.tsrc=rss",
+          "date": "2026-12-19T22:20:02.000Z"
+        },
         {
           "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
           "link": "https://www.fool.com/investing/2026/12/19/warren-buffett-said-in-1999-that-the-stock-market-was-unlikely-to-repeat-its-previous-17-years-history-says-he-was-right/?.tsrc=rss",
@@ -296,26 +316,6 @@
           "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
           "link": "https://www.fool.com/investing/2026/12/19/his-alternative-s-and-p-500-index-is-outperforming-spy-this-year-and-is-worth-a-look/?.tsrc=rss",
           "date": "2026-12-19T16:20:02.000Z"
-        },
-        {
-          "title": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending",
-          "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-160952804.html?.tsrc=rss",
-          "date": "2026-12-19T16:09:52.000Z"
-        },
-        {
-          "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-          "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
-          "date": "2026-12-19T15:52:08.000Z"
-        },
-        {
-          "title": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now.",
-          "link": "https://www.fool.com/investing/2026/12/19/investing-in-an-sp-500-etf-this-alternative-could-be-a-safer-bet-right-now/?.tsrc=rss",
-          "date": "2026-12-19T15:05:02.000Z"
-        },
-        {
-          "title": "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes.",
-          "link": "https://www.fool.com/investing/2026/12/19/uh-oh-wall-street-biggest-bubble-no-not-ai-looks-to-be-bursting-right-before-investors-eyes/?.tsrc=rss",
-          "date": "2026-12-19T14:26:02.000Z"
         }
       ]
     },
@@ -323,6 +323,11 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+          "link": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+          "date": "2026-12-20T00:00:00.000Z"
+        },
         {
           "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
           "link": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21?mod=rss_markets_main",
@@ -387,11 +392,6 @@
           "title": "See How Much Nvidia Stock Is Held by Members of Congress",
           "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
           "date": "2026-12-18T19:00:00.000Z"
-        },
-        {
-          "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
-          "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-          "date": "2026-12-18T17:49:00.000Z"
         },
         {
           "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
