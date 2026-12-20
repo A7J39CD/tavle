@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-20T20:44:19.411Z",
+  "updated": "2026-12-20T23:53:18.225Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "49 millionar kan snart stå utan mat",
+          "link": "https://www.nrk.no/artikkel/49-millionar-kan-snart-sta-utan-mat-1536301",
+          "date": "2026-12-20T22:01:40.000Z"
+        },
         {
           "title": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
           "link": "https://www.nrk.no/artikkel/mulig-knivstikking-mann-funnet-skadd-i-hage-i-sandefjord-1536610",
@@ -99,11 +104,6 @@
           "title": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
           "link": "https://www.nrk.no/artikkel/travel-siste-helg-for-jul-politiet-rakk-ikkje-over-alle-oppdraga-1536574",
           "date": "2026-12-20T07:44:07.000Z"
-        },
-        {
-          "title": "Spiller om 12 millioner kroner – dro hjem for å jobbe nattskift mellom VM-kampene",
-          "link": "https://www.nrk.no/artikkel/spiller-om-12-millioner-kroner-dro-hjem-for-a-jobbe-nattskift-mellom-vm-kampene-1536410",
-          "date": "2026-12-20T07:12:43.000Z"
         }
       ]
     },
@@ -111,6 +111,21 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Bombegruppe på vei - mistenkelig gjenstand i tunnel i Bergen",
+          "link": "https://www.vg.no/nyheter/i/pMp4a6/bombegruppe-paa-vei-mistenkelig-gjenstand-i-tunnel-i-bergen?utm_medium=rss",
+          "date": "2026-12-20T23:16:33.000Z"
+        },
+        {
+          "title": "KI-ekspert etter advarsel: Må temmes med «hjernekirurgi»",
+          "link": "https://www.vg.no/nyheter/i/53nyLW/google-forsker-slutter-advarer-mot-ki-tsjernobyl?utm_medium=rss",
+          "date": "2026-12-20T22:24:04.000Z"
+        },
+        {
+          "title": "Real Madrid vant stort – men har en «umulig» oppgave",
+          "link": "https://www.vg.no/sport/i/r8WGj8/real-madrid-vant-stort-men-har-en-umulig-oppgave?utm_medium=rss",
+          "date": "2026-12-20T21:53:58.000Z"
+        },
         {
           "title": "Aden Foyer (30) forlovet: – Lykkerus!",
           "link": "https://www.vg.no/rampelys/i/GPQnXl/cat-haave-og-aden-foyer-er-forlovet?utm_medium=rss",
@@ -195,21 +210,6 @@
           "title": "Kunst-skandale: Nesten alt i Picasso-utstilling var falskt",
           "link": "https://www.vg.no/nyheter/i/aGWq3d/nesten-alt-i-picasso-utstilling-var-falskt?utm_medium=rss",
           "date": "2026-12-20T14:03:49.000Z"
-        },
-        {
-          "title": "Cor Dekker vant igjen i dart-VM – én seier unna mulig Littler-kamp",
-          "link": "https://www.vg.no/sport/i/JnERQb/dart-vm-cor-dekker-videre-i-vm-etter-aa-ha-slaatt-ian-white?utm_medium=rss",
-          "date": "2026-12-20T13:50:09.000Z"
-        },
-        {
-          "title": "Braathen-festen fortsetter: Sesongens sjette seier",
-          "link": "https://www.vg.no/sport/i/JnEREj/braathen-festen-fortsetter-sesongens-sjette-seier?utm_medium=rss",
-          "date": "2026-12-20T13:43:33.000Z"
-        },
-        {
-          "title": "Forsker om de voldsomme protestene i Israel: – Kan svekke Netanyahu",
-          "link": "https://www.vg.no/nyheter/i/GPQek9/israel-netanyahu-roper-tilhengerne-ut-i-gatene?utm_medium=rss",
-          "date": "2026-12-20T13:24:14.000Z"
         }
       ]
     },
@@ -217,6 +217,41 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash",
+          "link": "https://247wallst.com/personal-finance/2026/12/20/billionaire-ray-dalio-called-gold-risk-reducing-and-return-enhancing-in-2019-100000-in-gold-then-is-now-about-252000-and-it-barely-slipped-in-the-2020-crash/?.tsrc=rss",
+          "date": "2026-12-20T23:44:00.000Z"
+        },
+        {
+          "title": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027",
+          "link": "https://www.fool.com/investing/2026/12/20/the-nasdaq-is-in-correction-territory-here-are-2-top-growth-stocks-to-buy-hand-over-fist-before-they-skyrocket-in-2027/?.tsrc=rss",
+          "date": "2026-12-20T23:29:02.000Z"
+        },
+        {
+          "title": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss",
+          "date": "2026-12-20T23:07:12.000Z"
+        },
+        {
+          "title": "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
+          "link": "https://www.fool.com/investing/2026/12/20/if-another-stock-market-crash-arrives-history-says-what-the-first-year-after-the-bottom-looks-like/?.tsrc=rss",
+          "date": "2026-12-20T23:03:02.000Z"
+        },
+        {
+          "title": "$1,000 in Citigroup From Five Years Ago Is Worth More Than $2,100, but the Stock Is Still More Than 65% Below Its 2006 High",
+          "link": "https://247wallst.com/investing/2026/12/20/1000-in-citigroup-from-five-years-ago-is-worth-more-than-2100-but-the-stock-is-still-more-than-65-below-its-2006-high/?.tsrc=rss",
+          "date": "2026-12-20T21:51:05.000Z"
+        },
+        {
+          "title": "Stock Futures Begin Trading After Best Market Rally Since April 2025",
+          "link": "https://finance.yahoo.com/m/72495b0c-d407-3c01-b5c9-322209f02842/stock-futures-begin-trading.html?.tsrc=rss",
+          "date": "2026-12-20T21:10:00.000Z"
+        },
+        {
+          "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html?.tsrc=rss",
+          "date": "2026-12-20T21:08:01.000Z"
+        },
         {
           "title": "Early Warning Report Issued Pursuant to National Instrument 62‐103 Acquisition of Securities of Docebo Inc. by Intercap Inc.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/early-warning-report-issued-pursuant-202900205.html?.tsrc=rss",
@@ -281,41 +316,6 @@
           "title": "Rocket Lab Reached 100 Launches Just Before Jim Cramer Reconsidered the Stock",
           "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-reached-100-launches-164533742.html?.tsrc=rss",
           "date": "2026-12-20T16:45:33.000Z"
-        },
-        {
-          "title": "Arm Holdings’ Data Center Royalties Doubled After Jim Cramer’s Trust Exited",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-data-center-royalties-164509001.html?.tsrc=rss",
-          "date": "2026-12-20T16:45:09.000Z"
-        },
-        {
-          "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-changed-164353832.html?.tsrc=rss",
-          "date": "2026-12-20T16:43:53.000Z"
-        },
-        {
-          "title": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market",
-          "link": "https://www.fool.com/investing/2026/12/20/damning-new-inflation-report-spells-disaster-for-donald-trump-economy-and-wall-street-ai-fueled-stock-market/?.tsrc=rss",
-          "date": "2026-12-20T16:21:01.000Z"
-        },
-        {
-          "title": "Paychex Pays Retirees a 4.3% Yield and Has Raised Its Dividend 164% in 10 Years. Here’s What $1,000 Became",
-          "link": "https://247wallst.com/investing/2026/12/20/paychex-pays-retirees-a-4-3-yield-and-has-raised-its-dividend-164-in-10-years-heres-what-1000-became/?.tsrc=rss",
-          "date": "2026-12-20T15:07:52.000Z"
-        },
-        {
-          "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-          "link": "https://www.fool.com/investing/2026/12/20/prediction-this-1-vanguard-etf-will-outperform-the-s-and-p-500-for-the-next-decade/?.tsrc=rss",
-          "date": "2026-12-20T15:05:02.000Z"
-        },
-        {
-          "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss",
-          "date": "2026-12-20T14:12:51.000Z"
-        },
-        {
-          "title": "3 Quality Large Cap Stocks to Watch After the Market Selloff",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/3-quality-large-cap-stocks-141012991.html?.tsrc=rss",
-          "date": "2026-12-20T14:10:12.000Z"
         }
       ]
     },
@@ -323,6 +323,11 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Opinion | A Federal Reserve for Main Street",
+          "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+          "date": "2026-12-20T21:44:00.000Z"
+        },
         {
           "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
           "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
@@ -412,11 +417,6 @@
           "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
           "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
           "date": "2026-12-18T14:09:00.000Z"
-        },
-        {
-          "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
-          "link": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
-          "date": "2026-12-18T14:00:00.000Z"
         },
         {
           "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
