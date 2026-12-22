@@ -1,10 +1,30 @@
 {
-  "updated": "2026-12-21T20:06:16.945Z",
+  "updated": "2026-12-22T02:07:07.966Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Brukar millionar på fosterheimar – Barneombodet meiner kommunane tenkjer kortsiktig",
+          "link": "https://www.nrk.no/artikkel/brukar-millionar-pa-fosterheimar-barneombodet-meiner-kommunane-tenkjer-kortsiktig-1536441",
+          "date": "2026-12-21T22:49:15.000Z"
+        },
+        {
+          "title": "VAR-drama: Tomålsscoreren så rødt, men slapp unna",
+          "link": "https://www.nrk.no/artikkel/var-drama-tomalsscoreren-sa-rodt-men-slapp-unna-1536726",
+          "date": "2026-12-21T21:58:50.000Z"
+        },
+        {
+          "title": "Norsk oppdagelse med i ny BBC-serie",
+          "link": "https://www.nrk.no/artikkel/norsk-oppdagelse-med-i-ny-bbc-serie-1536700",
+          "date": "2026-12-21T21:45:59.000Z"
+        },
+        {
+          "title": "Reagerer på at kongehuset visste at Høiby skulle pågripes",
+          "link": "https://www.nrk.no/artikkel/reagerer-pa-at-kongehuset-visste-at-hoiby-skulle-pagripes-1536721",
+          "date": "2026-12-21T20:31:30.000Z"
+        },
         {
           "title": "Dobbeltdrapet i Halden: Vil trolig be om tvungent psykisk helsevern",
           "link": "https://www.nrk.no/artikkel/dobbeltdrapet-i-halden-vil-trolig-be-om-tvungent-psykisk-helsevern-1535530",
@@ -41,8 +61,8 @@
           "date": "2026-12-21T17:33:56.000Z"
         },
         {
-          "title": "To nordmenn i seierskampen i voldsom snø: – Nesten som å kjøre i blinde",
-          "link": "https://www.nrk.no/artikkel/to-nordmenn-i-seierskampen-i-voldsom-sno-nesten-som-a-kjore-i-blinde-1536711",
+          "title": "Mulig seier glapp etter kjempefeil: – Unødvendig",
+          "link": "https://www.nrk.no/artikkel/mulig-seier-glapp-etter-kjempefeil-unodvendig-1536711",
           "date": "2026-12-21T17:06:36.000Z"
         },
         {
@@ -84,26 +104,6 @@
           "title": "Over 277.000 så «Dunesday» i helgen: – Var i praksis utsolgt",
           "link": "https://www.nrk.no/artikkel/over-277000-sa-dunesday-i-helgen-var-i-praksis-utsolgt-1536516",
           "date": "2026-12-21T13:31:47.000Z"
-        },
-        {
-          "title": "Kaller justisministeren inn på teppet etter at jente (16) ble lovet bort til voksen mann",
-          "link": "https://www.nrk.no/artikkel/kaller-justisministeren-inn-pa-teppet-etter-at-jente-16-ble-lovet-bort-til-voksen-mann-1536659",
-          "date": "2026-12-21T13:00:25.000Z"
-        },
-        {
-          "title": "Kommuner bruker millioner på å sparke toppsjefer: – Ellevill utvikling",
-          "link": "https://www.nrk.no/artikkel/kommuner-bruker-millioner-pa-a-sparke-toppsjefer-ellevill-utvikling-1535458",
-          "date": "2026-12-21T11:43:56.000Z"
-        },
-        {
-          "title": "Varslar permittering av tilsette etter brannen i Trondheim Spektrum",
-          "link": "https://www.nrk.no/artikkel/varslar-permittering-av-tilsette-etter-brannen-i-trondheim-spektrum-1536673",
-          "date": "2026-12-21T11:35:58.000Z"
-        },
-        {
-          "title": "Fekk førarkortet beslaglagt etter ho snudde i 110-sone: – Kjennest som eit overgrep",
-          "link": "https://www.nrk.no/artikkel/fekk-forarkortet-beslaglagt-etter-ho-snudde-i-110-sone-kjennest-som-eit-overgrep-1535766",
-          "date": "2026-12-21T10:32:44.000Z"
         }
       ]
     },
@@ -111,6 +111,51 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Politiet stoppet full manns jakt på løkringer i Oslo",
+          "link": "https://www.vg.no/nyheter/i/PvywlX/politiet-stoppet-full-manns-jakt-paa-loekringer-i-oslo?utm_medium=rss",
+          "date": "2026-12-22T01:48:13.000Z"
+        },
+        {
+          "title": "Forbyr senatorer å ha sex med ansatte",
+          "link": "https://www.vg.no/nyheter/i/kM31VA/forbyr-senatorer-aa-ha-sex-med-ansatte?utm_medium=rss",
+          "date": "2026-12-22T00:58:28.000Z"
+        },
+        {
+          "title": "«Jerngeneralen» kan utfordre Zelenskyj: – Et potensielt alternativ",
+          "link": "https://www.vg.no/nyheter/i/lMzLO9/jerngeneralen-kan-utfordre-zelenskyj-et-potensielt-alternativ?utm_medium=rss",
+          "date": "2026-12-21T23:50:46.000Z"
+        },
+        {
+          "title": "VAR-drama da Chelsea røk for Aston Villa",
+          "link": "https://www.vg.no/sport/i/z0rePb/var-drama-da-chelsea-roek-for-aston-villa?utm_medium=rss",
+          "date": "2026-12-21T21:59:05.000Z"
+        },
+        {
+          "title": "Kongressen strammer grepet om databrikker til Kina",
+          "link": "https://www.vg.no/nyheter/i/bkzdJA/kongressen-vedtar-strengere-eksportregler-for-databrikker-til-kina?utm_medium=rss",
+          "date": "2026-12-21T21:52:06.000Z"
+        },
+        {
+          "title": "Vil kurere kreftsyke med «blekemiddel»: - Dette er galskap",
+          "link": "https://www.vg.no/nyheter/i/kM3yMj/fda-aapner-for-kreftstudie-med-blekemiddel?utm_medium=rss",
+          "date": "2026-12-21T21:45:56.000Z"
+        },
+        {
+          "title": "Michael Jackson-boet slår tilbake mot Paris",
+          "link": "https://www.vg.no/rampelys/i/4EzOJ9/michael-jackson-boet-slaar-tilbake-mot-paris?utm_medium=rss",
+          "date": "2026-12-21T21:41:36.000Z"
+        },
+        {
+          "title": "Grønland fryktet amerikansk aksjon: Forberedte seg på kidnapping",
+          "link": "https://www.vg.no/nyheter/i/j3zbmz/groenlands-ledere-hadde-plan-hvis-usa-tok-regjeringssjefen?utm_medium=rss",
+          "date": "2026-12-21T21:09:13.000Z"
+        },
+        {
+          "title": "Lege ved Ålesund sykehus forvekslet pasienter – gjennomgikk omfattende operasjon",
+          "link": "https://www.vg.no/nyheter/i/vkOyVX/lege-ved-aalesund-sykehus-forvekslet-pasienter-gjennomgikk-omfattende-operasjon?utm_medium=rss",
+          "date": "2026-12-21T20:23:44.000Z"
+        },
         {
           "title": "«Bonusfamilien»-stjerne om rykte: – Det var så teit",
           "link": "https://www.vg.no/rampelys/i/53nW0O/skuespiller-marianne-morck-om-ryktet-det-var-saa-tamt?utm_medium=rss",
@@ -137,6 +182,11 @@
           "date": "2026-12-21T18:21:40.000Z"
         },
         {
+          "title": "Trailer: Ikke lov å le på julaften",
+          "link": "https://tv.vg.no/video/421399/trailer-ikke-lov-a-le-pa-julaften?utm_medium=rss",
+          "date": "2026-12-21T18:14:23.000Z"
+        },
+        {
           "title": "Voldtektsanklager rystet TV-suksess – nå krever deltagerne svar",
           "link": "https://www.vg.no/rampelys/i/g30RJ1/gift-ved-foerste-blikk-skandalen-krever-uavhengig-gransking?utm_medium=rss",
           "date": "2026-12-21T17:38:59.000Z"
@@ -147,7 +197,7 @@
           "date": "2026-12-21T17:33:56.000Z"
         },
         {
-          "title": "Braathen jakter sin fjerde strake seier – to nordmenn på skuddhold",
+          "title": "Braathen tabbet seg ut: – Hva er det som skjer?",
           "link": "https://www.vg.no/sport/i/Lo1dl4/toeffe-forhold-i-alta-badia-to-nordmenn-paa-skuddhold?utm_medium=rss",
           "date": "2026-12-21T17:17:37.000Z"
         },
@@ -160,56 +210,6 @@
           "title": "NRK fjernet «Familien Nerdrum»: - Terskelen er svært høy",
           "link": "https://www.vg.no/rampelys/i/qORX3g/nrk-fjernet-familien-nerdrum-etter-henvendelse?utm_medium=rss",
           "date": "2026-12-21T16:25:28.000Z"
-        },
-        {
-          "title": "Røabadet åpner til jul",
-          "link": "https://www.vg.no/nyheter/i/kM31aB/roeabadet-aapner-til-jul?utm_medium=rss",
-          "date": "2026-12-21T16:08:25.000Z"
-        },
-        {
-          "title": "Nye hormonregler: – Vil nok skuffe mange",
-          "link": "https://www.vg.no/forbruker/i/8P67z1/nye-hormonregler-vil-nok-skuffe-mange?utm_medium=rss",
-          "date": "2026-12-21T15:43:47.000Z"
-        },
-        {
-          "title": "Dopet ned og voldtatt i 13 år: Eksmann dømt til livstidsstraff",
-          "link": "https://www.vg.no/nyheter/i/7P5Q2K/straffeutmaaling-i-overgrepssaken-mot-joanne-young?utm_medium=rss",
-          "date": "2026-12-21T14:53:23.000Z"
-        },
-        {
-          "title": "Helseminister Jan Christian Vestre har blitt far",
-          "link": "https://www.vg.no/nyheter/i/R1y8gW/helseminister-jan-christian-vestre-har-blitt-far?utm_medium=rss",
-          "date": "2026-12-21T14:32:15.000Z"
-        },
-        {
-          "title": "Braathen kjører fra verden: – Rask og lekende",
-          "link": "https://www.vg.no/sport/i/JnEMRR/lucas-pinheiro-braathen-representerer-ny-teknisk-retning-i-alpin?utm_medium=rss",
-          "date": "2026-12-21T14:22:09.000Z"
-        },
-        {
-          "title": "Jo Nesbø om ny Netflix-sesong: – Nå er jeg bare tent",
-          "link": "https://www.vg.no/rampelys/i/ezPX39/ny-sesong-av-harry-hole-paa-netflix-naa-er-jeg-bare-tent?utm_medium=rss",
-          "date": "2026-12-21T14:10:54.000Z"
-        },
-        {
-          "title": "Hareide om milliard-nei: – En verkebyll",
-          "link": "https://www.vg.no/nyheter/i/7P50b4/rederiene-betalte-en-milliard-mer-enn-vedtatt?utm_medium=rss",
-          "date": "2026-12-21T13:07:12.000Z"
-        },
-        {
-          "title": "Norsk artist tiltalt for grovt ran: «Jeg skyter deg i kneet»",
-          "link": "https://www.vg.no/nyheter/i/3B6Qmq/norsk-artist-tiltalt-for-grovt-ran-jeg-skyter-deg-i-kneet?utm_medium=rss",
-          "date": "2026-12-21T12:17:49.000Z"
-        },
-        {
-          "title": "Trondheim Spektrum varsler permittering av 33 ansatte",
-          "link": "https://www.vg.no/nyheter/i/qORXJ1/permitteringsvarsel-i-trondheim-spektrum?utm_medium=rss",
-          "date": "2026-12-21T11:35:29.000Z"
-        },
-        {
-          "title": "Skjult porno-reklame på TikTok: – Forsøk på å gjøre barn til noe som kan selges",
-          "link": "https://www.vg.no/nyheter/i/1vn9gB/tiktok-videoer-kan-romme-skjult-markedsfoering-av-seksuelt-innhold?utm_medium=rss",
-          "date": "2026-12-21T11:34:16.000Z"
         }
       ]
     },
@@ -218,104 +218,89 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "After XLE's Best Years, 8 Of 14 Lost Money",
-          "link": "https://www.trefis.com/stock/xle/articles/636998/xle-rose-40-in-a-year-after-14-such-years-8-lost-money-over-the-next-3/2026-12-21?.tsrc=rss",
-          "date": "2026-12-21T19:40:04.000Z"
+          "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
+          "link": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
+          "date": "2026-12-22T01:43:02.000Z"
         },
         {
-          "title": "Warren Buffett Wrote That Investors Unwilling to Own a Stock for 10 Years Shouldn't Own It for 10 Minutes. The Stock Market's History Says He Was Right.",
-          "link": "https://www.fool.com/investing/2026/12/21/warren-buffett-wrote-that-investors-unwilling-to-own-a-stock-for-10-years-shouldn-t-own-it-for-10-minutes-the-stock-market-s-history-says-he-was-right/?.tsrc=rss",
-          "date": "2026-12-21T19:33:02.000Z"
+          "title": "Why Roblox Stock Crushed the Market on Monday",
+          "link": "https://www.fool.com/investing/2026/12/21/why-roblox-stock-crushed-the-market-on-monday/?.tsrc=rss",
+          "date": "2026-12-22T01:36:22.000Z"
         },
         {
-          "title": "XLB: No Five-Year Win Over The Market Since 2009",
-          "link": "https://www.trefis.com/stock/xlb/articles/637002/keep-xlb-10-000-became-23-500-in-10-years-the-s-p-500-fund-37-700/2026-12-21?.tsrc=rss",
-          "date": "2026-12-21T19:30:11.000Z"
+          "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-003856886.html?.tsrc=rss",
+          "date": "2026-12-22T00:38:56.000Z"
         },
         {
-          "title": "Is Booking Holdings Stock's Drop A Chance To Buy?",
-          "link": "https://www.trefis.com/stock/bkng/articles/637091/is-booking-holdings-stock-s-drop-a-chance-to-buy/2026-12-21?.tsrc=rss",
-          "date": "2026-12-21T19:20:04.000Z"
+          "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+          "date": "2026-12-22T00:17:46.000Z"
         },
         {
-          "title": "When Congress Cut Defense, Lockheed Returned 92%",
-          "link": "https://www.trefis.com/stock/lmt/articles/636969/the-defense-bill-failed-after-65-years-when-congress-really-cut-lockheed-returned-92-in-a/2026-12-21?.tsrc=rss",
-          "date": "2026-12-21T19:10:18.000Z"
+          "title": "A 44-Year-Old Bought $10,000 of Gold the Day It Became as Easy to Buy as a Stock in 2004. Now 66, She Has About $76,400 and Saw It Rise in 2008 as Stocks Sank",
+          "link": "https://247wallst.com/personal-finance/2026/12/21/a-44-year-old-bought-10000-of-gold-the-day-it-became-as-easy-to-buy-as-a-stock-in-2004-now-66-she-has-about-76400-and-saw-it-rise-in-2008-as-stocks-sank/?.tsrc=rss",
+          "date": "2026-12-21T23:52:00.000Z"
         },
         {
-          "title": "S&P 500 Rallies Ahead of Christmas, But Could Still Face Historic Year-End Losing Streak",
-          "link": "https://firstformoney.com/sp-500-rallies-ahead-of-christmas-but-could-still-face-historic-year-end-losing-streak/?.tsrc=rss",
-          "date": "2026-12-21T19:09:47.000Z"
+          "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/?.tsrc=rss",
+          "date": "2026-12-21T23:05:19.000Z"
         },
         {
-          "title": "Why AST SpaceMobile Stock Is Skyrocketing Again Today",
-          "link": "https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/?.tsrc=rss",
-          "date": "2026-12-21T19:07:01.000Z"
+          "title": "BC-Select Stock Indices",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223014598.html?.tsrc=rss",
+          "date": "2026-12-21T22:30:14.000Z"
         },
         {
-          "title": "Sector Update: Energy Stocks Gain Monday Afternoon",
-          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-190404925.html?.tsrc=rss",
-          "date": "2026-12-21T19:04:04.000Z"
+          "title": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-stellantis-rises-as-it-focuses-on-core-business-and-may-raise-u-s-prices/?.tsrc=rss",
+          "date": "2026-12-21T22:29:36.000Z"
         },
         {
-          "title": "Have $10,000 to Invest? Here's How to Build Your Own Mini Berkshire Hathaway Portfolio Before 2027.",
-          "link": "https://www.fool.com/investing/2026/12/21/have-usd10-000-to-invest-here-s-how-to-build-your-own-mini-berkshire-hathaway-portfolio-before-2027/?.tsrc=rss",
-          "date": "2026-12-21T19:03:01.000Z"
+          "title": "Anthropic's Addition to the NASDAQ-100 Marred by a Stunning Fall From Grace. What Gives?",
+          "link": "https://www.fool.com/investing/2026/12/21/anthropic-s-addition-to-the-nasdaq-100-marred-by-a-stunning-fall-from-grace-what-gives/?.tsrc=rss",
+          "date": "2026-12-21T22:28:22.000Z"
         },
         {
-          "title": "Equal Weight Beat The S&P 500. Switch Now?",
-          "link": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss",
-          "date": "2026-12-21T19:00:09.000Z"
+          "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss",
+          "date": "2026-12-21T22:20:15.000Z"
         },
         {
-          "title": "Update: US Equity Indexes Extend Rally Despite AI Chip Export Curbs",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-extend-rally-185220435.html?.tsrc=rss",
-          "date": "2026-12-21T18:52:20.000Z"
+          "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+          "link": "https://www.fool.com/investing/2026/12/21/if-a-stock-market-crash-is-coming-warren-buffett-said-this-is-the-no-1-move-investors-should-make/?.tsrc=rss",
+          "date": "2026-12-21T22:20:01.000Z"
         },
         {
-          "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
-          "link": "https://www.fool.com/investing/2026/12/21/meet-the-3-healthcare-stocks-crushing-the-magnificent-seven-in-2026/?.tsrc=rss",
-          "date": "2026-12-21T18:43:02.000Z"
+          "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
+          "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj?.tsrc=rss",
+          "date": "2026-12-21T22:17:20.000Z"
         },
         {
-          "title": "Update: Equities Rise Intraday Even as Anthropic Declines",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-even-anthropic-184246159.html?.tsrc=rss",
-          "date": "2026-12-21T18:42:46.000Z"
+          "title": "Update: US Equity Indexes Advance as Communication Services Offsets Declines in Chipmakers While Treasury Yields Rise",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-220701803.html?.tsrc=rss",
+          "date": "2026-12-21T22:07:01.000Z"
         },
         {
-          "title": "Is The RDVI ETF Worth Holding After Its Slide?",
-          "link": "https://www.trefis.com/stock/rdvi/articles/637194/is-the-rdvi-dividend-etf-worth-holding-after-its-slide/2026-12-21?.tsrc=rss",
-          "date": "2026-12-21T18:40:47.000Z"
+          "title": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-ast-spacemobile-jumps-on-carrier-joint-venture-naming-it-direct-to-device-partner/?.tsrc=rss",
+          "date": "2026-12-21T22:05:09.000Z"
         },
         {
-          "title": "Was There Any Sign Palantir Stock Would Run?",
-          "link": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss",
-          "date": "2026-12-21T18:40:04.000Z"
+          "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
+          "link": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/?.tsrc=rss",
+          "date": "2026-12-21T21:51:48.000Z"
         },
         {
-          "title": "What Would Celestica's CEO Say Now?",
-          "link": "https://www.trefis.com/stock/cls/articles/636894/what-would-celestica-s-ceo-say-now/2026-12-21?.tsrc=rss",
-          "date": "2026-12-21T18:40:04.000Z"
+          "title": "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-stretches-rally-holiday-214512633.html?.tsrc=rss",
+          "date": "2026-12-21T21:45:12.000Z"
         },
         {
-          "title": "Forget the Magnificent Seven. These 3 Boring Stocks Could Be Magnificent Investments in 2027.",
-          "link": "https://www.fool.com/investing/2026/12/21/forget-the-magnificent-seven-these-3-boring-stocks-could-be-magnificent-investments-in-2027/?.tsrc=rss",
-          "date": "2026-12-21T18:39:01.000Z"
-        },
-        {
-          "title": "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year",
-          "link": "https://247wallst.com/investing/2026/12/21/a-decade-ago-1000-in-tjx-companies-would-have-become-more-than-4000-even-with-shares-down-more-than-7-this-year/?.tsrc=rss",
-          "date": "2026-12-21T18:35:52.000Z"
-        },
-        {
-          "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
-          "link": "https://www.fool.com/investing/2026/12/21/anthropic-is-plummeting-today-is-the-artificial-intelligence-ai-stock-a-buy-for-2027/?.tsrc=rss",
-          "date": "2026-12-21T18:30:02.000Z"
-        },
-        {
-          "title": "Update: US Equity Indexes Rise Amid Tighter AI Chip Export Rules",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-174844180.html?.tsrc=rss",
-          "date": "2026-12-21T17:48:44.000Z"
+          "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now",
+          "link": "https://www.fool.com/investing/2026/12/21/prediction-nvidia-stock-will-be-here-1-year-from-now/?.tsrc=rss",
+          "date": "2026-12-21T21:35:01.000Z"
         }
       ]
     },
@@ -323,6 +308,71 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
+          "link": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_markets_main",
+          "date": "2026-12-22T02:00:00.000Z"
+        },
+        {
+          "title": "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
+          "date": "2026-12-22T01:58:00.000Z"
+        },
+        {
+          "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
+          "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409?mod=rss_markets_main",
+          "date": "2026-12-22T01:01:00.000Z"
+        },
+        {
+          "title": "Nikkei Falls 0.3%, Dragged by Chip-Related Stocks",
+          "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main",
+          "date": "2026-12-22T00:56:00.000Z"
+        },
+        {
+          "title": "Yen Consolidates, But May Weaken Amid Risk-on Sentiment",
+          "link": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
+          "date": "2026-12-22T00:49:00.000Z"
+        },
+        {
+          "title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
+          "link": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f?mod=rss_markets_main",
+          "date": "2026-12-21T22:36:00.000Z"
+        },
+        {
+          "title": "U.S. Stocks Up as AI Rebound Resumes",
+          "link": "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a?mod=rss_markets_main",
+          "date": "2026-12-21T22:27:00.000Z"
+        },
+        {
+          "title": "Financial Services Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-69daf746?mod=rss_markets_main",
+          "date": "2026-12-21T22:06:00.000Z"
+        },
+        {
+          "title": "Tech, Media & Telecom Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-a689017a?mod=rss_markets_main",
+          "date": "2026-12-21T22:04:00.000Z"
+        },
+        {
+          "title": "Basic Materials Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-519c5117?mod=rss_markets_main",
+          "date": "2026-12-21T22:04:00.000Z"
+        },
+        {
+          "title": "Opinion | SPLC Gets a Taste of Its Own Medicine",
+          "link": "https://www.wsj.com/opinion/splc-gets-a-taste-of-its-own-medicine-334e5a9d?mod=rss_markets_main",
+          "date": "2026-12-21T22:00:00.000Z"
+        },
+        {
+          "title": "Stocks Climb but Tech Is Mixed",
+          "link": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+          "date": "2026-12-21T21:24:00.000Z"
+        },
+        {
+          "title": "Crude Futures Settle Higher in Choppy Trade",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
+          "date": "2026-12-21T20:37:00.000Z"
+        },
         {
           "title": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
           "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
@@ -332,16 +382,6 @@
           "title": "Gold Futures Settle Lower As Yields Rise",
           "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
           "date": "2026-12-21T19:32:00.000Z"
-        },
-        {
-          "title": "Basic Materials Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-519c5117?mod=rss_markets_main",
-          "date": "2026-12-21T17:26:00.000Z"
-        },
-        {
-          "title": "Financial Services Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-69daf746?mod=rss_markets_main",
-          "date": "2026-12-21T17:24:00.000Z"
         },
         {
           "title": "Euro Could Struggle Against Dollar Due to Strong U.S. Economy",
@@ -354,19 +394,9 @@
           "date": "2026-12-21T15:32:00.000Z"
         },
         {
-          "title": "Crude Futures Rise As Middle East Tensions Persist",
-          "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
-          "date": "2026-12-21T14:42:00.000Z"
-        },
-        {
           "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
           "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
           "date": "2026-12-21T14:01:00.000Z"
-        },
-        {
-          "title": "Tech, Media & Telecom Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-a689017a?mod=rss_markets_main",
-          "date": "2026-12-21T12:08:00.000Z"
         },
         {
           "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
@@ -377,51 +407,6 @@
           "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
           "link": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
           "date": "2026-12-21T12:01:00.000Z"
-        },
-        {
-          "title": "The Mighty Dollar Will Dent Corporate Profits",
-          "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
-          "date": "2026-12-21T11:41:00.000Z"
-        },
-        {
-          "title": "When Investors Try To Make Sense of the Unpredictable",
-          "link": "https://www.wsj.com/finance/investing/when-investors-try-to-make-sense-of-the-unpredictable-3f586f3a?mod=rss_markets_main",
-          "date": "2026-12-21T11:25:00.000Z"
-        },
-        {
-          "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
-          "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
-          "date": "2026-12-21T10:30:00.000Z"
-        },
-        {
-          "title": "America’s Drugmakers Can’t Quit China",
-          "link": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730?mod=rss_markets_main",
-          "date": "2026-12-21T10:30:00.000Z"
-        },
-        {
-          "title": "Stock Market Today: Stocks Extend Winning Streak, but AI Jitters Persist",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
-          "date": "2026-12-21T10:02:57.000Z"
-        },
-        {
-          "title": "European Indexes Start Shortened Holiday Week Mostly Higher",
-          "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
-          "date": "2026-12-21T08:51:00.000Z"
-        },
-        {
-          "title": "Asian Equities Rise Amid Improved AI Sentiment",
-          "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
-          "date": "2026-12-21T04:45:00.000Z"
-        },
-        {
-          "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-          "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
-          "date": "2026-12-21T02:21:00.000Z"
-        },
-        {
-          "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-          "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
-          "date": "2026-12-21T02:21:00.000Z"
         }
       ]
     }
