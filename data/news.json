@@ -1,10 +1,50 @@
 {
-  "updated": "2026-12-24T14:58:56.193Z",
+  "updated": "2026-12-24T20:30:19.920Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Vipps har problemer",
+          "link": "https://www.nrk.no/artikkel/vipps-har-problemer-1536924",
+          "date": "2026-12-24T20:18:36.000Z"
+        },
+        {
+          "title": "Nasa feirar jul med bilde av «juletreklynge»",
+          "link": "https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923",
+          "date": "2026-12-24T20:00:37.000Z"
+        },
+        {
+          "title": "Da Tor-Aanen (42) så i doskåla skjønte han at noe var galt",
+          "link": "https://www.nrk.no/artikkel/da-tor-aanen-42-sa-i-doskala-skjonte-han-at-noe-var-galt-1535224",
+          "date": "2026-12-24T18:24:10.000Z"
+        },
+        {
+          "title": "Her er de morsomste julesakene fra avisene",
+          "link": "https://www.nrk.no/artikkel/her-er-de-morsomste-julesakene-fra-avisene-1536623",
+          "date": "2026-12-24T17:36:37.000Z"
+        },
+        {
+          "title": "Opplysninger til NRK: Stort narkotyveri del av etterforskningen etter drapet på Betew",
+          "link": "https://www.nrk.no/artikkel/opplysninger-til-nrk-stort-narkotyveri-del-av-etterforskningen-etter-drapet-pa-betew-1536873",
+          "date": "2026-12-24T16:54:02.000Z"
+        },
+        {
+          "title": "Stoppa «julenisse» på E6",
+          "link": "https://www.nrk.no/nyheter/stoppa-__julenisse_-pa-e6-1.18098296",
+          "date": "2026-12-24T16:50:46.000Z"
+        },
+        {
+          "title": "Vil ha forlenga julefred i blodig krig",
+          "link": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913",
+          "date": "2026-12-24T16:37:41.000Z"
+        },
+        {
+          "title": "Her helsar Haakon på presten etter si første julegudsteneste som konge",
+          "link": "https://www.nrk.no/artikkel/her-helsar-haakon-pa-presten-etter-si-forste-julegudsteneste-som-konge-1536922",
+          "date": "2026-12-24T15:14:53.000Z"
+        },
         {
           "title": "Solbakken fikk knekk etter VM: «Hva er poenget?»",
           "link": "https://www.nrk.no/artikkel/solbakken-fikk-knekk-etter-vm-hva-er-poenget-1536059",
@@ -64,46 +104,6 @@
           "title": "Ti år med blålys og juleglede på sykehuset",
           "link": "https://www.nrk.no/artikkel/ti-ar-med-blalys-og-juleglede-pa-sykehuset-1536871",
           "date": "2026-12-23T21:47:58.000Z"
-        },
-        {
-          "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
-          "link": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
-          "date": "2026-12-23T21:11:51.000Z"
-        },
-        {
-          "title": "Mehl om ledervervet: – Jeg har lyst til å tenke mer, det er et stort spørsmål",
-          "link": "https://www.nrk.no/artikkel/mehl-om-ledervervet-jeg-har-lyst-til-a-tenke-mer-det-er-et-stort-sporsmal-1536830",
-          "date": "2026-12-23T20:43:50.000Z"
-        },
-        {
-          "title": "Mehl sier hun har behov for betenkningstid",
-          "link": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224",
-          "date": "2026-12-23T20:32:20.000Z"
-        },
-        {
-          "title": "USA sat henne på sanksjonslista – nå verkar verken kredittkort eller Google",
-          "link": "https://www.nrk.no/artikkel/usa-sat-henne-pa-sanksjonslista-na-verkar-verken-kredittkort-eller-google-1536748",
-          "date": "2026-12-23T20:14:00.000Z"
-        },
-        {
-          "title": "Haaland overrasket med julegaver: – Sjokk",
-          "link": "https://www.nrk.no/rogaland/haaland-overrasket-favorittrestauranter-med-julegaver-1.18098217",
-          "date": "2026-12-23T19:59:12.000Z"
-        },
-        {
-          "title": "Julerush hos dyrlegene: – Magen var full av ledninger",
-          "link": "https://www.nrk.no/rogaland/julerush-hos-dyrlegene_-_-magen-var-full-av-ledninger-1.18098198",
-          "date": "2026-12-23T19:55:28.000Z"
-        },
-        {
-          "title": "Fly måtte bråbremse under takeoff: – Hørte et stort «boom»",
-          "link": "https://www.nrk.no/artikkel/fly-matte-brabremse-under-takeoff-horte-et-stort-boom-1536874",
-          "date": "2026-12-23T19:45:27.000Z"
-        },
-        {
-          "title": "Vold mot lærer i skolen ble ikke fulgt opp: – Det er bekymringsfullt",
-          "link": "https://www.nrk.no/artikkel/vold-mot-larer-i-skolen-ble-ikke-fulgt-opp-det-er-bekymringsfullt-1536236",
-          "date": "2026-12-23T18:37:46.000Z"
         }
       ]
     },
@@ -111,6 +111,61 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Vipps-trøbbel: Flere får feilmelding",
+          "link": "https://www.vg.no/nyheter/i/kM3jRX/vipps-troebbel-flere-faar-feilmelding?utm_medium=rss",
+          "date": "2026-12-24T20:10:18.000Z"
+        },
+        {
+          "title": "Putin hevder våpen­hvilen holder: Ukraina melder om drepte",
+          "link": "https://www.vg.no/nyheter/i/xJ4vK8/putin-vaapenhvilen-holder-hundrevis-av-brudd-meldt?utm_medium=rss",
+          "date": "2026-12-24T20:01:06.000Z"
+        },
+        {
+          "title": "Melding om knivstikking på Oslo S – politiet søker etter gjerningsperson",
+          "link": "https://www.vg.no/nyheter/i/QrxkoA/melding-om-knivstikking-paa-oslo-s-politiet-soeker-etter-gjerningsperson?utm_medium=rss",
+          "date": "2026-12-24T19:40:09.000Z"
+        },
+        {
+          "title": "«Julenisse» stoppet på elektrisk rullestol på E6",
+          "link": "https://www.vg.no/nyheter/i/9BEdyr/julenisse-stoppet-paa-elektrisk-rullestol-paa-e6?utm_medium=rss",
+          "date": "2026-12-24T17:07:46.000Z"
+        },
+        {
+          "title": "Så mye tjente Casper Ruud i 2026 – se stor oversikt",
+          "link": "https://www.vg.no/sport/i/7P5Gbw/saa-mye-tjente-casper-ruud-i-2026-se-stor-oversikt?utm_medium=rss",
+          "date": "2026-12-24T16:47:02.000Z"
+        },
+        {
+          "title": "United-krisen: Må bryte marerittaktig julestatistikk",
+          "link": "https://www.vg.no/sport/i/4Ez8yg/united-krisen-maa-bryte-marerittaktig-julestatistikk?utm_medium=rss",
+          "date": "2026-12-24T16:46:44.000Z"
+        },
+        {
+          "title": "Italiensk mafiaboss er død",
+          "link": "https://www.vg.no/nyheter/i/PvyA76/italiensk-mafiaboss-giuseppe-pino-piromalli-er-doed?utm_medium=rss",
+          "date": "2026-12-24T16:28:31.000Z"
+        },
+        {
+          "title": "Forurensings­rekord i Kairo",
+          "link": "https://www.vg.no/nyheter/i/JnEyj8/forurensingsrekord-i-kairo?utm_medium=rss",
+          "date": "2026-12-24T16:22:55.000Z"
+        },
+        {
+          "title": "«Salsa Tequila»-Anders er blitt pappa",
+          "link": "https://www.vg.no/rampelys/i/xJ4vqn/salsa-tequila-artisten-har-blitt-pappa?utm_medium=rss",
+          "date": "2026-12-24T15:35:00.000Z"
+        },
+        {
+          "title": "Ønsker seg trygg is til jul",
+          "link": "https://www.vg.no/nyheter/i/j3zmAz/oensker-seg-trygg-is-til-jul?utm_medium=rss",
+          "date": "2026-12-24T15:29:58.000Z"
+        },
+        {
+          "title": "Nammo rammet av dataangrep mot underleverandør",
+          "link": "https://www.vg.no/nyheter/i/z0r1Pr/nammo-er-blant-de-beroerte-etter-dataangrep-mot-basware?utm_medium=rss",
+          "date": "2026-12-24T13:56:02.000Z"
+        },
         {
           "title": "Jul med Strömstads «Elvis»: – Mamma var norsk",
           "link": "https://www.vg.no/nyheter/i/oMAXO7/jul-med-stromstads-elvis-carl-axell-er-halvt-norsk?utm_medium=rss",
@@ -155,61 +210,6 @@
           "title": "Erik Solér er død: – Nysgjerrigheten på å utvikle sporten var helt enorm",
           "link": "https://www.vg.no/sport/i/kM3Obv/erik-soler-er-doed?utm_medium=rss",
           "date": "2026-12-24T09:44:18.000Z"
-        },
-        {
-          "title": "Tiger Woods utløste klausul for fortsatt tilgang til PGA-touren",
-          "link": "https://www.vg.no/sport/i/3B6Oov/tiger-woods-utloeste-klausul-for-fortsatt-tilgang-til-pga-touren?utm_medium=rss",
-          "date": "2026-12-24T09:00:31.000Z"
-        },
-        {
-          "title": "Mann frikjent etter dødsvold i Halden",
-          "link": "https://www.vg.no/nyheter/i/lMz5rL/mann-frikjent-etter-doedsvold-i-halden?utm_medium=rss",
-          "date": "2026-12-24T08:35:36.000Z"
-        },
-        {
-          "title": "Den største – også i 100-historien",
-          "link": "https://www.vg.no/sport/i/9BELmd/aarets-100-norske-idrettsstjerner-haaland-topp?utm_medium=rss",
-          "date": "2026-12-24T08:01:07.000Z"
-        },
-        {
-          "title": "LeBron James: Alt forblir uendret med Nike",
-          "link": "https://www.vg.no/sport/i/kM3O8B/lebron-james-alt-forblir-uendret-med-nike?utm_medium=rss",
-          "date": "2026-12-24T07:20:13.000Z"
-        },
-        {
-          "title": "SpaceX begrenset Starlink: Rammet Ukrainas droner",
-          "link": "https://www.vg.no/nyheter/i/1v7boW/spacex-bekrefter-aa-ha-begrenset-starlink-hastigheten-i-ukraina?utm_medium=rss",
-          "date": "2026-12-24T06:42:27.000Z"
-        },
-        {
-          "title": "Slaktegris ble heldiggris: Bruno overlever jula",
-          "link": "https://www.vg.no/nyheter/i/3B6p5e/bruno-er-en-slaktegris-som-ikke-skal-spises-til-jul?utm_medium=rss",
-          "date": "2026-12-24T06:41:42.000Z"
-        },
-        {
-          "title": "1300 kroner kiloen: – Det lukter turistfelle",
-          "link": "https://www.vg.no/nyheter/i/2v3l94/julemarked-i-tromsoe-faar-kritikk?utm_medium=rss",
-          "date": "2026-12-24T04:48:35.000Z"
-        },
-        {
-          "title": "Anklager Gwen Stefani for å ha stjålet en julelåt",
-          "link": "https://www.vg.no/rampelys/i/Qrx23W/gwen-stefani-anklages-for-aa-ha-rippet-av-the-waitresses?utm_medium=rss",
-          "date": "2026-12-24T03:02:58.000Z"
-        },
-        {
-          "title": "Trump forventer at våpenhvilen holder",
-          "link": "https://www.vg.no/nyheter/i/xJ4E1l/trump-forventer-at-begge-parter-overholder-vaapenhvilen-mellom-ukraina-og-russland?utm_medium=rss",
-          "date": "2026-12-24T01:10:30.000Z"
-        },
-        {
-          "title": "Ekspert om mistanken om russiske droner: – Et høyt spill",
-          "link": "https://www.vg.no/nyheter/i/7P5g63/ekspert-om-mistanken-om-russiske-droner-et-hoeyt-spill?utm_medium=rss",
-          "date": "2026-12-24T00:30:47.000Z"
-        },
-        {
-          "title": "Reagerer på kvinnevraking: – Herrene backer herrene",
-          "link": "https://www.vg.no/sport/i/6Pk0yW/reagerer-paa-kvinnevraking-til-idrettsgallaen-herrene-backer-herrene?utm_medium=rss",
-          "date": "2026-12-23T22:00:23.000Z"
         }
       ]
     },
@@ -218,104 +218,99 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "Space Exploration Technologies Corp. (SPCX) Detracted in Q3 Despite Strong Late Quarter Execution",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-corp-spcx-144859022.html?.tsrc=rss",
-          "date": "2026-12-24T14:48:59.000Z"
+          "title": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever",
+          "link": "https://www.fool.com/investing/2026/12/24/2-fantastic-dividend-stocks-to-buy-ahead-of-2027-and-hold-forever/?.tsrc=rss",
+          "date": "2026-12-24T20:20:02.000Z"
         },
         {
-          "title": "Timely Shift to Overweight Position in Micron Technology (MU) Captures Pre-Earnings Rebound",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/timely-shift-overweight-position-micron-144413104.html?.tsrc=rss",
-          "date": "2026-12-24T14:44:13.000Z"
+          "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare",
+          "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-s-3-biggest-risks-heading-into-2027-and-how-investors-can-prepare/?.tsrc=rss",
+          "date": "2026-12-24T20:10:01.000Z"
+        },
+        {
+          "title": "Is It Too Late To Buy Verizon Stock?",
+          "link": "https://www.trefis.com/stock/vz/articles/638396/is-it-too-late-to-buy-verizon-stock/2026-12-24?.tsrc=rss",
+          "date": "2026-12-24T20:05:05.000Z"
+        },
+        {
+          "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
+          "link": "https://247wallst.com/investing/2026/12/24/this-gas-station-pizza-chain-priced-richer-than-nvidia-caseys-stock-is-up-43/?.tsrc=rss",
+          "date": "2026-12-24T20:02:34.000Z"
+        },
+        {
+          "title": "Gabelli Funds’ Justin Bergner Thinks Santa Rally Came Earlier This Year, Forecasts Range-Bound S&P 500 In Early 2027",
+          "link": "https://stocktwits.com/news-articles/markets/equity/gabelli-funds-justin-bergner-thinks-santa-rally-came-earlier-this-year-forecasts-range-bound-s-and-p-500-in-early-2027/cNdlPb6RaJq?.tsrc=rss",
+          "date": "2026-12-24T19:41:47.000Z"
+        },
+        {
+          "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
+          "link": "https://www.fool.com/investing/2026/12/24/warren-buffett-wanted-90-of-his-wifes-inheritance-in-an-s-and-p-500-index-fund-heres-why/?.tsrc=rss",
+          "date": "2026-12-24T19:35:01.000Z"
+        },
+        {
+          "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-announces-mid-month-open-192200515.html?.tsrc=rss",
+          "date": "2026-12-24T19:22:00.000Z"
+        },
+        {
+          "title": "Investors feel holiday cheer, but how long will the good times last?",
+          "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/?.tsrc=rss",
+          "date": "2026-12-24T19:20:07.000Z"
+        },
+        {
+          "title": "Stocks Climb in Shortened Session as Markets Continue Year-End Rally",
+          "link": "https://www.ibtimes.com/us-stocks-rise-china-trade-truce-extension-3811286?.tsrc=rss",
+          "date": "2026-12-24T19:02:12.000Z"
+        },
+        {
+          "title": "QBTS vs. IONQ: Why D-Wave Quantum Could Outperform IonQ in 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/qbts-vs-ionq-why-d-190000796.html?.tsrc=rss",
+          "date": "2026-12-24T19:00:00.000Z"
+        },
+        {
+          "title": "Bragg Gaming Group Common Shares Begin Trading on OTCQB Following Voluntary Nasdaq Delisting",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-common-shares-190000212.html?.tsrc=rss",
+          "date": "2026-12-24T19:00:00.000Z"
+        },
+        {
+          "title": "Update: Equity Markets Score Back-to-Back Gains Ahead of Long Holiday Weekend",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-score-back-back-184848862.html?.tsrc=rss",
+          "date": "2026-12-24T18:48:48.000Z"
         },
         {
           "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
           "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss",
-          "date": "2026-12-24T14:42:10.000Z"
+          "date": "2026-12-24T18:47:52.000Z"
         },
         {
-          "title": "Rapid Consumer Adoption of Muse AI Assistant Eases Meta Platforms’ (META) Profitability Concerns",
-          "link": "https://finance.yahoo.com/technology/ai/articles/rapid-consumer-adoption-muse-ai-144006947.html?.tsrc=rss",
-          "date": "2026-12-24T14:40:06.000Z"
+          "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
+          "date": "2026-12-24T18:45:06.000Z"
         },
         {
-          "title": "Wow, it's the Dow back above 50K — what investors should glean from this rally",
-          "link": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html?.tsrc=rss",
-          "date": "2026-12-24T14:39:53.000Z"
+          "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
+          "date": "2026-12-24T18:35:13.000Z"
         },
         {
-          "title": "Every $1,000 Put Into Williams-Sonoma a Decade Ago Is Worth More Than $8,000, and That’s After a 30% Drop in Seven Weeks",
-          "link": "https://247wallst.com/investing/2026/12/24/every-1000-put-into-williams-sonoma-a-decade-ago-is-worth-more-than-8000-and-thats-after-a-30-drop-in-seven-weeks/?.tsrc=rss",
-          "date": "2026-12-24T14:38:11.000Z"
+          "title": "Five Years Ago, Royal Caribbean Was Losing Billions. $1,000 Invested Then Is Worth More Than $4,000 Now",
+          "link": "https://247wallst.com/investing/2026/12/24/five-years-ago-royal-caribbean-was-losing-billions-1000-invested-then-is-worth-more-than-4000-now/?.tsrc=rss",
+          "date": "2026-12-24T18:33:28.000Z"
         },
         {
-          "title": "Cintas Corporation (CTAS) Positioned to Benefit from In-House Uniform Management Market",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cintas-corporation-ctas-positioned-benefit-143646949.html?.tsrc=rss",
-          "date": "2026-12-24T14:36:46.000Z"
+          "title": "How major US stock indexes fared Thursday 12/24/2026",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html?.tsrc=rss",
+          "date": "2026-12-24T18:26:48.000Z"
         },
         {
-          "title": "What Next For Synopsys Stock After The Drop?",
-          "link": "https://www.trefis.com/stock/snps/articles/638049/what-next-for-synopsys-stock-after-the-drop/2026-12-24?.tsrc=rss",
-          "date": "2026-12-24T14:32:43.000Z"
+          "title": "With a year-end rally in sight, what's in store for markets this January?",
+          "link": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
+          "date": "2026-12-24T18:19:47.000Z"
         },
         {
-          "title": "Strong Earnings Growth and Reasonable Valuation Strengthen Taiwan Semiconductor Manufacturing Co (TSM)",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-growth-reasonable-valuation-142615205.html?.tsrc=rss",
-          "date": "2026-12-24T14:26:15.000Z"
-        },
-        {
-          "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
-          "link": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/?.tsrc=rss",
-          "date": "2026-12-24T14:25:38.000Z"
-        },
-        {
-          "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
-          "link": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/?.tsrc=rss",
-          "date": "2026-12-24T14:18:06.000Z"
-        },
-        {
-          "title": "The Dow Wiped Out Its 2026 Gains in December. Here's Why the Smartest Investors Aren't Worried.",
-          "link": "https://www.fool.com/investing/2026/12/24/the-dow-wiped-out-its-2026-gains-in-december-heres-why-the-smartest-investors-arent-worried/?.tsrc=rss",
-          "date": "2026-12-24T14:05:02.000Z"
-        },
-        {
-          "title": "Is General Motors Stock Paying You Enough For The Swings?",
-          "link": "https://www.trefis.com/stock/gm/articles/638262/is-general-motors-stock-paying-you-enough-for-the-swings/2026-12-24?.tsrc=rss",
-          "date": "2026-12-24T13:51:55.000Z"
-        },
-        {
-          "title": "Compass Pathways’ Depression Drug Approval Could ‘Come At Any Time,’ Says Canaccord — Analyst Sees Nearly 80% Upside In CMPS Stock",
-          "link": "https://stocktwits.com/news-articles/markets/equity/compass-pathways-depression-drug-approval-could-come-at-any-time-says-canaccord-analyst-sees-nearly-80-upside-in-cmps-stock/cNdkHF7RaJX?.tsrc=rss",
-          "date": "2026-12-24T13:50:14.000Z"
-        },
-        {
-          "title": "Update: US Equity Futures Higher Following US-China Trade Truce",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-higher-following-134829670.html?.tsrc=rss",
-          "date": "2026-12-24T13:48:29.000Z"
-        },
-        {
-          "title": "FIGS Stock Soars 70% in Three Months: Should You Stay Invested?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/figs-stock-soars-70-three-134000707.html?.tsrc=rss",
-          "date": "2026-12-24T13:40:00.000Z"
-        },
-        {
-          "title": "Will The Santa Claus Rally Save 2027?",
-          "link": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24?.tsrc=rss",
-          "date": "2026-12-24T13:36:04.000Z"
-        },
-        {
-          "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html?.tsrc=rss",
-          "date": "2026-12-24T13:26:45.000Z"
-        },
-        {
-          "title": "IBM on Track to Rejoin the Dogs of the Dow. Is Its Dividend Worth Buying For?",
-          "link": "https://247wallst.com/investing/2026/12/24/ibm-on-track-to-rejoin-the-dogs-of-the-dow-is-its-dividend-worth-buying-for/?.tsrc=rss",
-          "date": "2026-12-24T13:23:59.000Z"
-        },
-        {
-          "title": "4 Drug, Biotech Stocks Surging More Than 50% in 2026 With Room to Grow",
-          "link": "https://finance.yahoo.com/healthcare/articles/4-drug-biotech-stocks-surging-132100276.html?.tsrc=rss",
-          "date": "2026-12-24T13:21:00.000Z"
+          "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+          "link": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+          "date": "2026-12-24T18:11:50.000Z"
         }
       ]
     },
@@ -324,19 +319,44 @@
       "name": "WSJ",
       "items": [
         {
-          "title": "U.S. Natural Gas Futures Lower on Weather Outlook",
+          "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+          "date": "2026-12-24T19:17:00.000Z"
+        },
+        {
+          "title": "U.S. Natural Gas Futures Settle Lower on Weather Outlook",
           "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
-          "date": "2026-12-24T13:50:00.000Z"
+          "date": "2026-12-24T18:53:00.000Z"
         },
         {
-          "title": "Gold Futures Gain in Thin Pre-Christmas Trade",
+          "title": "U.S. Stocks Climb as Santa Rally Window Opens",
+          "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
+          "date": "2026-12-24T18:42:00.000Z"
+        },
+        {
+          "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
           "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
-          "date": "2026-12-24T13:46:00.000Z"
+          "date": "2026-12-24T18:37:00.000Z"
         },
         {
-          "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+          "title": "Trade Truce Helps Extend Stock Rally",
+          "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+          "date": "2026-12-24T18:21:00.000Z"
+        },
+        {
+          "title": "Basic Materials Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
+          "date": "2026-12-24T17:32:00.000Z"
+        },
+        {
+          "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
+          "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
+          "date": "2026-12-24T16:50:00.000Z"
+        },
+        {
+          "title": "Stocks Rise After U.S., China Extend Trade Truce",
           "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
-          "date": "2026-12-24T12:21:00.000Z"
+          "date": "2026-12-24T15:34:00.000Z"
         },
         {
           "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
@@ -359,7 +379,7 @@
           "date": "2026-12-24T10:44:00.000Z"
         },
         {
-          "title": "Why This Year’s Blockbuster IPOs Weren’t a Win for Public Markets",
+          "title": "A Year of Historic IPOs Masks a Shrinking Pool of Public Companies",
           "link": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
           "date": "2026-12-24T10:30:00.000Z"
         },
@@ -369,9 +389,9 @@
           "date": "2026-12-24T10:30:00.000Z"
         },
         {
-          "title": "Basic Materials Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
-          "date": "2026-12-24T10:18:00.000Z"
+          "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+          "link": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
+          "date": "2026-12-24T10:30:00.000Z"
         },
         {
           "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
@@ -379,19 +399,9 @@
           "date": "2026-12-24T05:29:00.000Z"
         },
         {
-          "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
-          "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
-          "date": "2026-12-24T01:58:00.000Z"
-        },
-        {
           "title": "Basic Materials Roundup: Market Talk",
           "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423?mod=rss_markets_main",
           "date": "2026-12-23T22:00:00.000Z"
-        },
-        {
-          "title": "U.S. Stocks Rise as AI Optimism Returns",
-          "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
-          "date": "2026-12-23T21:56:00.000Z"
         },
         {
           "title": "Chip Stocks Swing On Trump Question",
@@ -404,24 +414,9 @@
           "date": "2026-12-23T20:38:00.000Z"
         },
         {
-          "title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question",
-          "link": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
-          "date": "2026-12-23T19:40:00.000Z"
-        },
-        {
-          "title": "Auto & Transport Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-afb330de?mod=rss_markets_main",
-          "date": "2026-12-23T17:31:00.000Z"
-        },
-        {
-          "title": "Tech, Media & Telecom Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main",
-          "date": "2026-12-23T17:26:00.000Z"
-        },
-        {
-          "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
-          "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
-          "date": "2026-12-23T15:03:00.000Z"
+          "title": "U.S. Natural Gas Futures Settle Lower",
+          "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main",
+          "date": "2026-12-23T20:31:00.000Z"
         }
       ]
     }
