@@ -1,13 +1,28 @@
 {
-  "updated": "2026-12-24T01:02:03.175Z",
+  "updated": "2026-12-24T07:23:16.881Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
         {
-          "title": "Megaflis ramma av datainnbrot",
-          "link": "https://www.nrk.no/artikkel/megaflis-ramma-av-datainnbrot-1536879",
+          "title": "Kor ille er det at uvedkomande får tak i personopplysingane dine?",
+          "link": "https://www.nrk.no/artikkel/kor-ille-er-det-at-uvedkomande-far-tak-i-personopplysingane-dine-1536179",
+          "date": "2026-12-24T07:08:30.000Z"
+        },
+        {
+          "title": "Dødelig halsgrep på nachspiel: Frifunnet for straff",
+          "link": "https://www.nrk.no/artikkel/dodelig-halsgrep-pa-nachspiel-frifunnet-for-straff-1535997",
+          "date": "2026-12-24T06:59:35.000Z"
+        },
+        {
+          "title": "Første jul uten Ebba (11): – Alt som kunne gå galt, gikk galt",
+          "link": "https://www.nrk.no/nordland/sandra-torstensson-mistet-datteren-ebba-i-ulykken-i-nappstraumen-i-lofoten-1.18097356",
+          "date": "2026-12-24T06:56:55.000Z"
+        },
+        {
+          "title": "Coop og Megaflis ramma av datainnbrot",
+          "link": "https://www.nrk.no/artikkel/coop-og-megaflis-ramma-av-datainnbrot-1536879",
           "date": "2026-12-24T00:32:37.000Z"
         },
         {
@@ -89,21 +104,6 @@
           "title": "Mindreårig gutt siktet for å ha bestilt drap i Oslo",
           "link": "https://www.nrk.no/artikkel/mindrearig-gutt-siktet-for-a-ha-bestilt-drap-i-oslo-1536534",
           "date": "2026-12-23T15:51:38.000Z"
-        },
-        {
-          "title": "Youtube-stjerna fikk Carlsen til å gjøre noe han aldri har gjort før",
-          "link": "https://www.nrk.no/artikkel/youtube-stjerna-fikk-carlsen-til-a-gjore-noe-han-aldri-har-gjort-for-1536667",
-          "date": "2026-12-23T15:31:15.000Z"
-        },
-        {
-          "title": "Flere angrep mot Ukraina rett før våpenhvilen",
-          "link": "https://www.nrk.no/artikkel/flere-angrep-mot-ukraina-rett-for-vapenhvilen-1536826",
-          "date": "2026-12-23T15:24:44.000Z"
-        },
-        {
-          "title": "Ryanair kutter alle flygninger fra Oslo lufthavn fra neste vår",
-          "link": "https://www.nrk.no/nyheter/ryanair-kutter-alle-flygninger-fra-oslo-lufthavn-fra-neste-var-1.18098200",
-          "date": "2026-12-23T15:15:44.000Z"
         }
       ]
     },
@@ -211,12 +211,58 @@
           "link": "https://www.vg.no/nyheter/i/z0rylK/restauranteiere-doemt-til-fengsel-etter-loennstyveri?utm_medium=rss",
           "date": "2026-12-23T15:33:54.000Z"
         }
-      ]
+      ],
+      "error": "HTTP 429"
     },
     {
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends.",
+          "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-did-something-this-fall-that-only-8-other-years-out-of-76-can-match-history-says-how-december-usually-ends/?.tsrc=rss",
+          "date": "2026-12-24T06:01:02.000Z"
+        },
+        {
+          "title": "Ryan Detrick Says Don’t Bet Against Santa — But A Fourth Failed Rally Could Spell Trouble For Stocks In 2027",
+          "link": "https://stocktwits.com/news-articles/markets/equity/santa-claus-rally-ryan-detrick-sp500-2027-outlook/cNdkS89Ra7l?.tsrc=rss",
+          "date": "2026-12-24T05:43:55.000Z"
+        },
+        {
+          "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+          "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
+          "date": "2026-12-24T05:37:48.000Z"
+        },
+        {
+          "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
+          "link": "https://247wallst.com/personal-finance/2026/12/23/her-mother-bought-20-gold-coins-for-about-14250-as-stocks-crashed-in-2008-and-hid-them-in-the-freezer-her-67-year-old-daughter-found-them-worth-about-73000-and-the-gain-from-her-lifetime-will-ne/?.tsrc=rss",
+          "date": "2026-12-24T04:26:00.000Z"
+        },
+        {
+          "title": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-gain-u-china-033255628.html?.tsrc=rss",
+          "date": "2026-12-24T03:32:55.000Z"
+        },
+        {
+          "title": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+          "link": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/?.tsrc=rss",
+          "date": "2026-12-24T02:36:51.000Z"
+        },
+        {
+          "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss",
+          "date": "2026-12-24T02:20:51.000Z"
+        },
+        {
+          "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+          "link": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/?.tsrc=rss",
+          "date": "2026-12-24T02:13:02.000Z"
+        },
+        {
+          "title": "U.S. stock futures tick up after Wall St gains on trade truce extension",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html?.tsrc=rss",
+          "date": "2026-12-24T01:43:56.000Z"
+        },
         {
           "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks",
           "link": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group?.tsrc=rss",
@@ -271,46 +317,6 @@
           "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
           "link": "https://finance.yahoo.com/video/stocks-end-2027-significantly-morgan-221901173.html?.tsrc=rss",
           "date": "2026-12-23T22:19:01.000Z"
-        },
-        {
-          "title": "What Needs To Be True To Buy Bloom Energy Stock?",
-          "link": "https://www.trefis.com/stock/be/articles/637912/what-needs-to-be-true-to-buy-bloom-energy-stock/2026-12-23?.tsrc=rss",
-          "date": "2026-12-23T22:00:56.000Z"
-        },
-        {
-          "title": "DIS Stock Surges To Over Four-Year Highs: Why These Three Analysts Have Hiked Price Targets On Disney",
-          "link": "https://stocktwits.com/news-articles/markets/equity/dis-stock-surges-to-over-four-year-highs-why-these-three-analysts-have-hiked-price-targets-on-disney/cNdK6eBRa7T?.tsrc=rss",
-          "date": "2026-12-23T21:46:26.000Z"
-        },
-        {
-          "title": "Update: Wall Street Advances Following US-China Trade Truce Extension",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-following-us-214531400.html?.tsrc=rss",
-          "date": "2026-12-23T21:45:31.000Z"
-        },
-        {
-          "title": "How major US stock indexes fared Wednesday 12/23/2026",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html?.tsrc=rss",
-          "date": "2026-12-23T21:31:31.000Z"
-        },
-        {
-          "title": "Tech leads stocks higher as Trump weighs China trade risks",
-          "link": "https://finance.yahoo.com/video/tech-leads-stocks-higher-as-trump-weighs-china-trade-risks-211212249.html?.tsrc=rss",
-          "date": "2026-12-23T21:12:12.000Z"
-        },
-        {
-          "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
-          "link": "https://www.fool.com/investing/2026/12/23/nvidia-now-trades-at-15-times-earnings-below-the-s-and-p-500-is-it-a-no-brainer-buy/?.tsrc=rss",
-          "date": "2026-12-23T21:04:01.000Z"
-        },
-        {
-          "title": "Is Now a Good Time to Buy Amazon Stock?",
-          "link": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/?.tsrc=rss",
-          "date": "2026-12-23T21:04:01.000Z"
-        },
-        {
-          "title": "Sector Update: Energy Stocks Edge Higher Late Afternoon",
-          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-210324030.html?.tsrc=rss",
-          "date": "2026-12-23T21:03:24.000Z"
         }
       ]
     },
@@ -318,6 +324,26 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+          "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+          "date": "2026-12-24T05:29:00.000Z"
+        },
+        {
+          "title": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
+          "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+          "date": "2026-12-24T02:29:00.000Z"
+        },
+        {
+          "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+          "date": "2026-12-24T01:58:00.000Z"
+        },
+        {
+          "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+          "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+          "date": "2026-12-24T01:07:00.000Z"
+        },
         {
           "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
           "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
@@ -354,11 +380,6 @@
           "date": "2026-12-23T19:40:00.000Z"
         },
         {
-          "title": "Gold Futures Edge Up After PCE-Induced Dip",
-          "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
-          "date": "2026-12-23T19:06:00.000Z"
-        },
-        {
           "title": "Auto & Transport Roundup: Market Talk",
           "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-afb330de?mod=rss_markets_main",
           "date": "2026-12-23T17:31:00.000Z"
@@ -367,11 +388,6 @@
           "title": "Tech, Media & Telecom Roundup: Market Talk",
           "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main",
           "date": "2026-12-23T17:26:00.000Z"
-        },
-        {
-          "title": "U.S. Crude Oil Supplies Post Weekly Increase",
-          "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=rss_markets_main",
-          "date": "2026-12-23T16:18:00.000Z"
         },
         {
           "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
@@ -407,16 +423,6 @@
           "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
           "link": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_markets_main",
           "date": "2026-12-23T10:50:00.000Z"
-        },
-        {
-          "title": "European Defense Stocks Regain Momentum as Russia Threats Escalate",
-          "link": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main",
-          "date": "2026-12-23T10:30:00.000Z"
-        },
-        {
-          "title": "Europe’s Booze Makers Can Keep the Good Times Going",
-          "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
-          "date": "2026-12-23T10:29:00.000Z"
         }
       ]
     }
