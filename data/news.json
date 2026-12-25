@@ -1,18 +1,58 @@
 {
-  "updated": "2026-12-25T14:32:18.052Z",
+  "updated": "2026-12-25T20:07:03.752Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
         {
+          "title": "Sjekk! Det er 25 år mellom desse bileta",
+          "link": "https://www.nrk.no/artikkel/sjekk-det-er-25-ar-mellom-desse-bileta-1536943",
+          "date": "2026-12-25T19:50:32.000Z"
+        },
+        {
+          "title": "Venter at 2027 sprenger varmerekorder",
+          "link": "https://www.nrk.no/artikkel/venter-at-2027-sprenger-varmerekorder-1535972",
+          "date": "2026-12-25T19:27:58.000Z"
+        },
+        {
+          "title": "Brann i to biler ved politistasjon",
+          "link": "https://www.nrk.no/artikkel/brann-i-to-biler-ved-politistasjon-1536951",
+          "date": "2026-12-25T19:12:57.000Z"
+        },
+        {
+          "title": "Tenåringsgutt siktet for forsøk på terrorhandling",
+          "link": "https://www.nrk.no/artikkel/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1536944",
+          "date": "2026-12-25T17:47:25.000Z"
+        },
+        {
+          "title": "Pasientinfo kan være på avveie etter stort dataangrep",
+          "link": "https://www.nrk.no/artikkel/pasientinfo-kan-vare-pa-avveie-etter-stort-dataangrep-1536946",
+          "date": "2026-12-25T17:39:40.000Z"
+        },
+        {
+          "title": "Fremdeles 22 gaver uten kjente eiere",
+          "link": "https://www.nrk.no/artikkel/fremdeles-22-gaver-uten-kjente-eiere-1536910",
+          "date": "2026-12-25T15:51:34.000Z"
+        },
+        {
+          "title": "Nissen verden rundt",
+          "link": "https://www.nrk.no/artikkel/nissen-verden-rundt-1536939",
+          "date": "2026-12-25T15:21:54.000Z"
+        },
+        {
           "title": "Stusselig romjulsvær over hele landet",
           "link": "https://www.nrk.no/artikkel/stusselig-romjulsvar-over-hele-landet-1536935",
           "date": "2026-12-25T13:01:56.000Z"
         },
         {
-          "title": "Over 2000 uten strøm på Sjusjøen",
-          "link": "https://www.nrk.no/artikkel/over-2000-uten-strom-pa-sjusjoen-1536938",
+          "title": "Dukket opp midt under julemiddagen: – Veldig spesielt",
+          "link": "https://www.nrk.no/artikkel/dukket-opp-midt-under-julemiddagen-veldig-spesielt-1536937",
+          "date": "2026-12-25T12:46:15.000Z"
+        },
+        {
+          "title": "Over 2000 var uten strøm",
+          "link": "https://www.nrk.no/artikkel/over-2000-var-uten-strom-1536938",
           "date": "2026-12-25T12:27:56.000Z"
         },
         {
@@ -26,13 +66,13 @@
           "date": "2026-12-25T12:14:41.000Z"
         },
         {
-          "title": "Brutal julemorgen i Stavanger: 24 busskur knust",
+          "title": "Skader for 400.000: – Helt idiotisk",
           "link": "https://www.nrk.no/rogaland/24-busskur-utsatt-for-skadeverk-i-stavanger-1.18098328",
           "date": "2026-12-25T11:51:12.000Z"
         },
         {
-          "title": "Finland blei varsla av Russland om objekt",
-          "link": "https://www.nrk.no/artikkel/finland-blei-varsla-av-russland-om-objekt-1536934",
+          "title": "Her er objektet som blei skote ned",
+          "link": "https://www.nrk.no/artikkel/her-er-objektet-som-blei-skote-ned-1536934",
           "date": "2026-12-25T10:56:05.000Z"
         },
         {
@@ -64,46 +104,6 @@
           "title": "Melding om brann i flermannsbolig på Nesodden",
           "link": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306",
           "date": "2026-12-25T01:28:22.000Z"
-        },
-        {
-          "title": "Over 44 pluss i sør – snøstormer og tornadoer i nord",
-          "link": "https://www.nrk.no/artikkel/over-44-pluss-i-sor-snostormer-og-tornadoer-i-nord-1536920",
-          "date": "2026-12-24T20:34:20.000Z"
-        },
-        {
-          "title": "Vipps beklagar trøbbel på julaftan",
-          "link": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924",
-          "date": "2026-12-24T20:18:36.000Z"
-        },
-        {
-          "title": "Nasa feirar jul med bilde av «juletreklynge»",
-          "link": "https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923",
-          "date": "2026-12-24T20:00:37.000Z"
-        },
-        {
-          "title": "Da Tor-Aanen (42) så i doskåla skjønte han at noe var galt",
-          "link": "https://www.nrk.no/artikkel/da-tor-aanen-42-sa-i-doskala-skjonte-han-at-noe-var-galt-1535224",
-          "date": "2026-12-24T18:24:10.000Z"
-        },
-        {
-          "title": "Her er de morsomste julesakene fra avisene",
-          "link": "https://www.nrk.no/artikkel/her-er-de-morsomste-julesakene-fra-avisene-1536623",
-          "date": "2026-12-24T17:36:37.000Z"
-        },
-        {
-          "title": "Opplysninger til NRK: Stort narkotyveri del av etterforskningen etter drapet på Betew",
-          "link": "https://www.nrk.no/artikkel/opplysninger-til-nrk-stort-narkotyveri-del-av-etterforskningen-etter-drapet-pa-betew-1536873",
-          "date": "2026-12-24T16:54:02.000Z"
-        },
-        {
-          "title": "Stoppa «julenisse» på E6",
-          "link": "https://www.nrk.no/nyheter/stoppa-__julenisse_-pa-e6-1.18098296",
-          "date": "2026-12-24T16:50:46.000Z"
-        },
-        {
-          "title": "Vil ha forlenga julefred i blodig krig",
-          "link": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913",
-          "date": "2026-12-24T16:37:41.000Z"
         }
       ]
     },
@@ -111,6 +111,76 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Nord-Kypros får regjering som støtter gjenforening",
+          "link": "https://www.vg.no/nyheter/i/2v3xnB/nord-kypros-faar-regjering-som-stoetter-gjenforening?utm_medium=rss",
+          "date": "2026-12-25T20:02:18.000Z"
+        },
+        {
+          "title": "Forsvarer brutal barnedraps­scene",
+          "link": "https://www.vg.no/rampelys/i/GPaOkJ/forsvarer-brutal-barnedrapsscene-i-the-further-mis-adventures-of-cliff-booth?utm_medium=rss",
+          "date": "2026-12-25T19:15:36.000Z"
+        },
+        {
+          "title": "«Året med kongefamilien»: – Som å se «Grevinnen og hovmesteren»",
+          "link": "https://www.vg.no/rampelys/i/dJm9KB/kongehusekspertene-om-aaret-med-kongefamilien-same-procedure?utm_medium=rss",
+          "date": "2026-12-25T19:12:59.000Z"
+        },
+        {
+          "title": "United-slakt: - Har det noen gang eksistert et dårligere fotballag?",
+          "link": "https://www.vg.no/sport/i/Vx1w03/manchester-united-i-krise-verdens-femte-dyreste-spillerstall-ligger-sist-i-premier-league?utm_medium=rss",
+          "date": "2026-12-25T18:55:14.000Z"
+        },
+        {
+          "title": "Kong Charles med klar KI-advarsel i juletalen",
+          "link": "https://www.vg.no/nyheter/i/Xo6QPm/kong-charles-advarer-mot-kunstig-intelligens?utm_medium=rss",
+          "date": "2026-12-25T18:21:15.000Z"
+        },
+        {
+          "title": "AFP: Al Jazeera kastes ut av Pakistan",
+          "link": "https://www.vg.no/nyheter/i/6PkAxQ/afp-al-jazeera-kastes-ut-av-pakistan?utm_medium=rss",
+          "date": "2026-12-25T18:16:01.000Z"
+        },
+        {
+          "title": "Tenåring siktet for forsøk på terrorhandling",
+          "link": "https://www.vg.no/nyheter/i/wd8jwd/tenaaring-siktet-for-forsoek-paa-terrorhandling?utm_medium=rss",
+          "date": "2026-12-25T18:02:56.000Z"
+        },
+        {
+          "title": "Landet som forsvant",
+          "link": "https://www.vg.no/rampelys/i/R1yo42/anmeldelse-fatherland?utm_medium=rss",
+          "date": "2026-12-25T17:51:13.000Z"
+        },
+        {
+          "title": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
+          "link": "https://www.vg.no/nyheter/i/9BEAPq/dataangrep-hos-helsenorge-leverandoer-pasientinfo-kan-vaere-paa-avveie?utm_medium=rss",
+          "date": "2026-12-25T17:35:05.000Z"
+        },
+        {
+          "title": "Avslører Trumps «Hjemme alene»-krav",
+          "link": "https://www.vg.no/rampelys/i/1v7pEB/culkin-avsloerer-trumps-hjemme-alene-krav?utm_medium=rss",
+          "date": "2026-12-25T17:13:16.000Z"
+        },
+        {
+          "title": "Tallknusere: Viking-kapteinen skaper mest i Europa",
+          "link": "https://www.vg.no/sport/i/aGWE6E/tallknusere-viking-kapteinen-skaper-mest-i-europa?utm_medium=rss",
+          "date": "2026-12-25T17:11:22.000Z"
+        },
+        {
+          "title": "Eirik Jensen: - Det er ting som ikke er kommet frem",
+          "link": "https://www.vg.no/nyheter/i/z0rjmv/eirik-jensen-om-straffesaken-ting-har-ikke-kommet-fram?utm_medium=rss",
+          "date": "2026-12-25T17:07:53.000Z"
+        },
+        {
+          "title": "Kjemper for sine drepte barns leker: – Politiet bør rydde opp",
+          "link": "https://www.vg.no/nyheter/i/qOA59L/kjemper-for-sine-drepte-barns-leker-politiet-boer-rydde-opp?utm_medium=rss",
+          "date": "2026-12-25T15:30:09.000Z"
+        },
+        {
+          "title": "Tour de Ski 2026/27: Program og sendeskjema",
+          "link": "https://www.vg.no/sport/i/3B6Qp0/tour-de-ski-2026-2027-program?utm_medium=rss",
+          "date": "2026-12-25T15:30:00.000Z"
+        },
         {
           "title": "Tilbake i toppen etter marerittsesong: – Driter i det",
           "link": "https://www.vg.no/sport/i/8PB16x/tilbake-i-toppen-etter-marerittsesong-driter-i-det?utm_medium=rss",
@@ -127,7 +197,7 @@
           "date": "2026-12-25T11:43:38.000Z"
         },
         {
-          "title": "Stubb: Trolig russisk missil som ble skutt ned over Finland",
+          "title": "Russland advarte Finland om missil som ble skutt ned 3 mil fra våpenlager",
           "link": "https://www.vg.no/nyheter/i/2v3AwR/stubb-dronen-som-ble-skutt-ned-over-finland-var-russisk?utm_medium=rss",
           "date": "2026-12-25T10:49:57.000Z"
         },
@@ -140,76 +210,6 @@
           "title": "Busskur-desperado løs i Stavanger – 24 skur knust i natt",
           "link": "https://www.vg.no/nyheter/i/9BEAer/24-busskur-knust-i-stavanger?utm_medium=rss",
           "date": "2026-12-25T10:22:40.000Z"
-        },
-        {
-          "title": "– Et mirakel at det skulle skje",
-          "link": "https://www.vg.no/sport/i/pMA7OE/silje-opseth-og-mathias-harstad-om-graviditet-og-tidlig-overgangsalder-et-mirakel?utm_medium=rss",
-          "date": "2026-12-25T10:02:00.000Z"
-        },
-        {
-          "title": "Flere israelske angrep mot Gaza på julaften",
-          "link": "https://www.vg.no/nyheter/i/7P5A4w/israelske-angrep-paa-gazastripen-julaften-minst-tre-palestinere-drept?utm_medium=rss",
-          "date": "2026-12-25T09:06:03.000Z"
-        },
-        {
-          "title": "Det er hans oppskrift på et rikt liv",
-          "link": "https://www.vg.no/helse/i/nLa4pQ/tor-bjoervik-83-sykler-to-mil-hver-tirsdag-for-aa-besoeke-eldre?utm_medium=rss",
-          "date": "2026-12-25T07:56:09.000Z"
-        },
-        {
-          "title": "Av kurv er han kommet …",
-          "link": "https://www.vg.no/rampelys/i/JnEvG4/anmeldelse-wicker?utm_medium=rss",
-          "date": "2026-12-25T07:47:29.000Z"
-        },
-        {
-          "title": "Warholm dropper mesterskap: – Må prioritere hardere",
-          "link": "https://www.vg.no/sport/i/qORwqw/warholm-dropper-innendoerssesongen-maa-prioritere-hardere?utm_medium=rss",
-          "date": "2026-12-25T07:38:08.000Z"
-        },
-        {
-          "title": "«Det er bare tull»",
-          "link": "https://www.vg.no/nyheter/i/Pvyyzb/listhaug-om-hvorfor-frp-er-stoerst?utm_medium=rss",
-          "date": "2026-12-25T04:56:32.000Z"
-        },
-        {
-          "title": "Tre til legevakt etter brann på Fagerstrand",
-          "link": "https://www.vg.no/nyheter/i/Br3Xrl/brann-i-seksmannsbolig-paa-fagerstrand?utm_medium=rss",
-          "date": "2026-12-25T01:29:14.000Z"
-        },
-        {
-          "title": "Trump: Vi får snart vite årsaken til Serbia-eksplosjonen",
-          "link": "https://www.vg.no/nyheter/i/3B631L/trump-vi-faar-snart-vite-aarsaken-til-serbia-eksplosjonen?utm_medium=rss",
-          "date": "2026-12-25T01:20:24.000Z"
-        },
-        {
-          "title": "Frykter kvante-hacking: Ber myndighetene ta grep",
-          "link": "https://www.vg.no/nyheter/i/r8AMgw/frykter-kvante-hacking-ber-myndighetene-ta-grep?utm_medium=rss",
-          "date": "2026-12-25T00:57:05.000Z"
-        },
-        {
-          "title": "Jake Paul slått ut av Cédric Doumbé",
-          "link": "https://www.vg.no/sport/i/oM6aKR/jake-paul-slaatt-ut-av-cedric-doumbe?utm_medium=rss",
-          "date": "2026-12-25T00:30:12.000Z"
-        },
-        {
-          "title": "Reuters: 115 har omkommet i flom i Kongos hovedstad Kinshasa denne uken",
-          "link": "https://www.vg.no/nyheter/i/Br3Xje/reuters-115-har-omkommet-i-flom-i-kongos-hovedstad-kinshasa-denne-uken?utm_medium=rss",
-          "date": "2026-12-24T21:36:21.000Z"
-        },
-        {
-          "title": "Trump vurderer militærmakt mot Cuba",
-          "link": "https://www.vg.no/nyheter/i/GPQAa9/trump-sier-han-vil-ta-cuba-avgjoerelse-i-loepet-av-noen-uker?utm_medium=rss",
-          "date": "2026-12-24T21:30:58.000Z"
-        },
-        {
-          "title": "Vipps fungerer igjen etter juletrøbbel",
-          "link": "https://www.vg.no/nyheter/i/kM3jRX/vipps-troebbel-flere-faar-feilmelding?utm_medium=rss",
-          "date": "2026-12-24T20:10:18.000Z"
-        },
-        {
-          "title": "Putin hevder våpen­hvilen holder: Ukraina melder om drepte",
-          "link": "https://www.vg.no/nyheter/i/xJ4vK8/putin-vaapenhvilen-holder-hundrevis-av-brudd-meldt?utm_medium=rss",
-          "date": "2026-12-24T20:01:06.000Z"
         }
       ]
     },
@@ -218,104 +218,104 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "AstraZeneca’s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
-          "link": "https://finance.yahoo.com/healthcare/articles/astrazeneca-azn-broad-r-d-142024199.html?.tsrc=rss",
-          "date": "2026-12-25T14:20:24.000Z"
+          "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+          "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
+          "date": "2026-12-25T19:50:02.000Z"
         },
         {
-          "title": "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027",
-          "link": "https://www.ccn.com/news/crypto/crypto-christmas-wishlist-2027-market-recovery/?.tsrc=rss",
-          "date": "2026-12-25T13:07:16.000Z"
+          "title": "Why Cleveland-Cliffs Stock Surged This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/?.tsrc=rss",
+          "date": "2026-12-25T18:40:29.000Z"
         },
         {
-          "title": "Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-inc-brk-b-130006042.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:06.000Z"
+          "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+          "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
+          "date": "2026-12-25T18:32:33.000Z"
         },
         {
-          "title": "AbbVie Inc. (ABBV) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-inc-abbv-attracting-investor-130006980.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:06.000Z"
+          "title": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
+          "link": "https://247wallst.com/investing/2026/12/25/the-bulk-power-overhang-is-over-why-generac-stock-keeps-surging/?.tsrc=rss",
+          "date": "2026-12-25T18:02:49.000Z"
         },
         {
-          "title": "Investors Heavily Search The Boeing Company (BA): Here is What You Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-boeing-company-130006057.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:06.000Z"
+          "title": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+          "link": "https://247wallst.com/investing/etf/2026/12/25/vig-pays-quarterly-wisdomtrees-16-billion-dividend-growth-etf-pays-every-month-and-has-averaged-about-12-5-a-year-since-2013/?.tsrc=rss",
+          "date": "2026-12-25T17:33:18.000Z"
         },
         {
-          "title": "Investors Heavily Search Vistra Corp. (VST): Here is What You Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-vistra-corp-130006974.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:06.000Z"
+          "title": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.",
+          "link": "https://www.fool.com/investing/2026/12/25/did-the-santa-rally-come-early-the-s-and-p-500-is-up-6-6-since-dec-15/?.tsrc=rss",
+          "date": "2026-12-25T17:20:02.000Z"
         },
         {
-          "title": "Investors Heavily Search GE Aerospace (GE): Here is What You Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-ge-aerospace-130006475.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:06.000Z"
+          "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
+          "link": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/?.tsrc=rss",
+          "date": "2026-12-25T17:05:18.000Z"
         },
         {
-          "title": "Realty Income Corporation (O) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/realty-income-corporation-o-attracting-130005559.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:05.000Z"
+          "title": "Prediction: This Stock Could Double by the End of 2027",
+          "link": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/?.tsrc=rss",
+          "date": "2026-12-25T17:04:15.000Z"
         },
         {
-          "title": "Wells Fargo & Company (WFC) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-company-wfc-attracting-130005223.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:05.000Z"
+          "title": "Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?",
+          "link": "https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-a-week-what-will-it-take-to-get-aaoi-stock-back-to-37?ref=yahoofinance&tlnk=yf-261225-2jpv2347&.tsrc=rss",
+          "date": "2026-12-25T16:51:12.000Z"
         },
         {
-          "title": "McKesson Corporation (MCK) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mckesson-corporation-mck-attracting-investor-130005580.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:05.000Z"
+          "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+          "link": "https://www.fool.com/investing/2026/12/25/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/?.tsrc=rss",
+          "date": "2026-12-25T16:50:02.000Z"
         },
         {
-          "title": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:05.000Z"
+          "title": "5 Stocks That Historically Rally After Christmas",
+          "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2026-12-25T16:32:57.000Z"
         },
         {
-          "title": "Amkor Technology, Inc. (AMKR) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amkor-technology-inc-amkr-attracting-130005227.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:05.000Z"
+          "title": "Deere (DE) Up 0% Since Last Earnings Report: Can It Continue?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/deere-0-since-last-earnings-153002508.html?.tsrc=rss",
+          "date": "2026-12-25T15:30:02.000Z"
         },
         {
-          "title": "Here is What to Know Beyond Why Vertex Pharmaceuticals Incorporated (VRTX) is a Trending Stock",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-vertex-pharmaceuticals-130005950.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:05.000Z"
+          "title": "This 1 Stock Hasn’t Had a Down Year Since 2008",
+          "link": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/?.tsrc=rss",
+          "date": "2026-12-25T15:23:12.000Z"
         },
         {
-          "title": "Is Trending Stock NextEra Energy, Inc. (NEE) a Buy Now?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-nextera-energy-inc-130004577.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:04.000Z"
+          "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html?.tsrc=rss",
+          "date": "2026-12-25T15:04:08.000Z"
         },
         {
-          "title": "Texas Instruments Incorporated (TXN) Is a Trending Stock: Facts to Know Before Betting on It",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-incorporated-txn-trending-130004569.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:04.000Z"
+          "title": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
+          "link": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/?.tsrc=rss",
+          "date": "2026-12-25T15:03:41.000Z"
         },
         {
-          "title": "The Trade Desk (TTD) Is a Trending Stock: Facts to Know Before Betting on It",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/trade-desk-ttd-trending-stock-130004612.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:04.000Z"
+          "title": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html?.tsrc=rss",
+          "date": "2026-12-25T15:01:26.000Z"
         },
         {
-          "title": "Lowe's Companies, Inc. (LOW) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-companies-inc-low-attracting-130004203.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:04.000Z"
+          "title": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-execution-market-share-expansion-145848996.html?.tsrc=rss",
+          "date": "2026-12-25T14:58:48.000Z"
         },
         {
-          "title": "Here is What to Know Beyond Why Wix.com Ltd. (WIX) is a Trending Stock",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-wix-com-130004445.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:04.000Z"
+          "title": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-parnassus-see-waste-145202846.html?.tsrc=rss",
+          "date": "2026-12-25T14:52:02.000Z"
         },
         {
-          "title": "ServiceNow, Inc. (NOW) Is a Trending Stock: Facts to Know Before Betting on It",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-inc-now-trending-stock-130003999.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:03.000Z"
+          "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html?.tsrc=rss",
+          "date": "2026-12-25T14:50:45.000Z"
         },
         {
-          "title": "Investors Heavily Search Diebold Nixdorf, Incorporated (DBD): Here is What You Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-diebold-nixdorf-130003079.html?.tsrc=rss",
-          "date": "2026-12-25T13:00:03.000Z"
+          "title": "Here’s What Supports Intercontinental Exchange (ICE) in Q3",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/supports-intercontinental-exchange-ice-q3-142815250.html?.tsrc=rss",
+          "date": "2026-12-25T14:28:15.000Z"
         }
       ]
     },
@@ -324,7 +324,17 @@
       "name": "WSJ",
       "items": [
         {
-          "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+          "title": "Opinion | The Benefit of High Credit-Card Interest",
+          "link": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
+          "date": "2026-12-25T20:00:00.000Z"
+        },
+        {
+          "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+          "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+          "date": "2026-12-25T15:19:00.000Z"
+        },
+        {
+          "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
           "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
           "date": "2026-12-25T10:30:00.000Z"
         },
@@ -412,16 +422,6 @@
           "title": "Basic Materials Roundup: Market Talk",
           "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423?mod=rss_markets_main",
           "date": "2026-12-23T22:00:00.000Z"
-        },
-        {
-          "title": "Chip Stocks Swing On Trump Question",
-          "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-          "date": "2026-12-23T21:26:00.000Z"
-        },
-        {
-          "title": "Oil Futures Retreat on Trump Comments, U.S. Stock Build",
-          "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
-          "date": "2026-12-23T20:38:00.000Z"
         }
       ]
     }
