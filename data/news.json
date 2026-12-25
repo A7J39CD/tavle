@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-25T00:35:52.734Z",
+  "updated": "2026-12-25T06:57:48.719Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Trump varslar svar om Serbia-eksplosjonen",
+          "link": "https://www.nrk.no/artikkel/trump-varslar-svar-om-serbia-eksplosjonen-1536925",
+          "date": "2026-12-25T04:25:38.000Z"
+        },
+        {
+          "title": "Bilist kjørte mot kjøreretningen på E18",
+          "link": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308",
+          "date": "2026-12-25T01:44:47.000Z"
+        },
+        {
+          "title": "Melding om brann i flermannsbolig på Nesodden",
+          "link": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306",
+          "date": "2026-12-25T01:28:22.000Z"
+        },
         {
           "title": "Over 44 pluss i sør – snøstormer og tornadoer i nord",
           "link": "https://www.nrk.no/artikkel/over-44-pluss-i-sor-snostormer-og-tornadoer-i-nord-1536920",
@@ -89,21 +104,6 @@
           "title": "Dødelig halsgrep på nachspiel: Frifunnet for straff",
           "link": "https://www.nrk.no/artikkel/dodelig-halsgrep-pa-nachspiel-frifunnet-for-straff-1535997",
           "date": "2026-12-24T06:59:35.000Z"
-        },
-        {
-          "title": "Første jul uten Ebba (11): – Alt som kunne gå galt, gikk galt",
-          "link": "https://www.nrk.no/nordland/sandra-torstensson-mistet-datteren-ebba-i-ulykken-i-nappstraumen-i-lofoten-1.18097356",
-          "date": "2026-12-24T06:56:55.000Z"
-        },
-        {
-          "title": "Lege advarer: – Vurder å utsette hytteturen",
-          "link": "https://www.nrk.no/artikkel/lege-advarer-vurder-a-utsette-hytteturen-1536777",
-          "date": "2026-12-24T06:48:07.000Z"
-        },
-        {
-          "title": "Coop og Megaflis ramma av datainnbrot",
-          "link": "https://www.nrk.no/artikkel/coop-og-megaflis-ramma-av-datainnbrot-1536879",
-          "date": "2026-12-24T00:32:37.000Z"
         }
       ]
     },
@@ -111,6 +111,26 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "«Det er bare tull»",
+          "link": "https://www.vg.no/nyheter/i/Pvyyzb/listhaug-om-hvorfor-frp-er-stoerst?utm_medium=rss",
+          "date": "2026-12-25T04:56:32.000Z"
+        },
+        {
+          "title": "Tre til legevakt etter brann på Fagerstrand",
+          "link": "https://www.vg.no/nyheter/i/Br3Xrl/brann-i-seksmannsbolig-paa-fagerstrand?utm_medium=rss",
+          "date": "2026-12-25T01:29:14.000Z"
+        },
+        {
+          "title": "Trump: Vi får snart vite årsaken til Serbia-eksplosjonen",
+          "link": "https://www.vg.no/nyheter/i/3B631L/trump-vi-faar-snart-vite-aarsaken-til-serbia-eksplosjonen?utm_medium=rss",
+          "date": "2026-12-25T01:20:24.000Z"
+        },
+        {
+          "title": "Frykter kvante-hacking: Ber myndighetene ta grep",
+          "link": "https://www.vg.no/nyheter/i/r8AMgw/frykter-kvante-hacking-ber-myndighetene-ta-grep?utm_medium=rss",
+          "date": "2026-12-25T00:57:05.000Z"
+        },
         {
           "title": "Jake Paul slått ut av Cédric Doumbé",
           "link": "https://www.vg.no/sport/i/oM6aKR/jake-paul-slaatt-ut-av-cedric-doumbe?utm_medium=rss",
@@ -190,26 +210,6 @@
           "title": "Jul med Strömstads «Elvis»: – Mamma var norsk",
           "link": "https://www.vg.no/nyheter/i/oMAXO7/jul-med-stromstads-elvis-carl-axell-er-halvt-norsk?utm_medium=rss",
           "date": "2026-12-24T12:55:07.000Z"
-        },
-        {
-          "title": "Meta må stanse salget av smart­briller i Nederland",
-          "link": "https://www.vg.no/nyheter/i/Oy3A9q/meta-maa-stanse-salget-av-smartbriller-i-nederland?utm_medium=rss",
-          "date": "2026-12-24T12:31:41.000Z"
-        },
-        {
-          "title": "Tottenham-stjerne kom på kant med ledelsen – solgt til Tyrkia",
-          "link": "https://www.vg.no/sport/i/Br31Kw/tottenham-stjerne-kom-paa-kant-med-ledelsen-solgt-til-tyrkia?utm_medium=rss",
-          "date": "2026-12-24T12:27:36.000Z"
-        },
-        {
-          "title": "Downdetector: Spotify hadde problemer",
-          "link": "https://www.vg.no/nyheter/i/EbwnnA/downdetector-problemer-med-spotify?utm_medium=rss",
-          "date": "2026-12-24T12:01:18.000Z"
-        },
-        {
-          "title": "Fifa-bråket: Uavhengig aktør varsler gransking – starter på nyåret",
-          "link": "https://www.vg.no/sport/i/4Ez88E/fifa-braaket-uavhengig-aktoer-varsler-gransking-starter-paa-nyaaret?utm_medium=rss",
-          "date": "2026-12-24T11:45:59.000Z"
         }
       ]
     },
@@ -217,6 +217,46 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html?.tsrc=rss",
+          "date": "2026-12-25T03:47:22.000Z"
+        },
+        {
+          "title": "Dutch Bros’ 250-Shop Expansion Plan Comes With a Risk Jim Cramer Has Flagged",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-250-shop-expansion-034713856.html?.tsrc=rss",
+          "date": "2026-12-25T03:47:13.000Z"
+        },
+        {
+          "title": "Jim Cramer Favored Two Restaurant Rivals Despite Shake Shack’s Growth",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-favored-two-restaurant-034704016.html?.tsrc=rss",
+          "date": "2026-12-25T03:47:04.000Z"
+        },
+        {
+          "title": "Rockwell Automation’s Improving Earnings Tell Only Half the Story for Jim Cramer",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-improving-earnings-tell-034648208.html?.tsrc=rss",
+          "date": "2026-12-25T03:46:48.000Z"
+        },
+        {
+          "title": "SiTime’s 257% Revenue Surge Offers Another Perspective on Jim Cramer’s Valuation Concerns",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sitime-257-revenue-surge-offers-034636643.html?.tsrc=rss",
+          "date": "2026-12-25T03:46:36.000Z"
+        },
+        {
+          "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+          "link": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/?.tsrc=rss",
+          "date": "2026-12-25T02:11:02.000Z"
+        },
+        {
+          "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+          "link": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/?.tsrc=rss",
+          "date": "2026-12-25T01:05:02.000Z"
+        },
+        {
+          "title": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates",
+          "link": "https://www.fool.com/investing/2026/12/24/lazard-s-2027-outlook-sees-lower-expectations-for-ai-boom-higher-interest-rates/?.tsrc=rss",
+          "date": "2026-12-25T00:50:02.000Z"
+        },
         {
           "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
           "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
@@ -276,46 +316,6 @@
           "title": "Equinix (EQIX) Laps the Stock Market: Here's Why",
           "link": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-laps-stock-market-221503810.html?.tsrc=rss",
           "date": "2026-12-24T22:15:03.000Z"
-        },
-        {
-          "title": "Pacific Biosciences of California (PACB) Laps the Stock Market: Here's Why",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/pacific-biosciences-california-pacb-laps-221502293.html?.tsrc=rss",
-          "date": "2026-12-24T22:15:02.000Z"
-        },
-        {
-          "title": "Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-solaredge-technologies-sedg-outpaced-221502631.html?.tsrc=rss",
-          "date": "2026-12-24T22:15:02.000Z"
-        },
-        {
-          "title": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-astrazeneca-azn-outpaced-stock-221502222.html?.tsrc=rss",
-          "date": "2026-12-24T22:15:02.000Z"
-        },
-        {
-          "title": "T. Rowe Price (TROW) Outperforms Broader Market: What You Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-trow-outperforms-221502777.html?.tsrc=rss",
-          "date": "2026-12-24T22:15:02.000Z"
-        },
-        {
-          "title": "Waste Management (WM) Laps the Stock Market: Here's Why",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-laps-stock-221502415.html?.tsrc=rss",
-          "date": "2026-12-24T22:15:02.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss",
-          "date": "2026-12-24T22:08:42.000Z"
-        },
-        {
-          "title": "United Parcel Service (UPS) Exceeds Market Returns: Some Facts to Consider",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-exceeds-market-220003055.html?.tsrc=rss",
-          "date": "2026-12-24T22:00:03.000Z"
-        },
-        {
-          "title": "Wingstop (WING) Laps the Stock Market: Here's Why",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wingstop-wing-laps-stock-market-220003098.html?.tsrc=rss",
-          "date": "2026-12-24T22:00:03.000Z"
         }
       ]
     },
