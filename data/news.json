@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-25T20:07:03.752Z",
+  "updated": "2026-12-25T23:56:31.770Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
+          "link": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
+          "date": "2026-12-25T22:27:04.000Z"
+        },
+        {
+          "title": "Ukraina-flyktningen skal spille VM for Norge",
+          "link": "https://www.nrk.no/artikkel/ukraina-flyktningen-skal-spille-vm-for-norge-1536491",
+          "date": "2026-12-25T21:24:35.000Z"
+        },
+        {
+          "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
+          "link": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
+          "date": "2026-12-25T20:35:24.000Z"
+        },
         {
           "title": "Sjekk! Det er 25 år mellom desse bileta",
           "link": "https://www.nrk.no/artikkel/sjekk-det-er-25-ar-mellom-desse-bileta-1536943",
@@ -26,8 +41,8 @@
           "date": "2026-12-25T17:47:25.000Z"
         },
         {
-          "title": "Pasientinfo kan være på avveie etter stort dataangrep",
-          "link": "https://www.nrk.no/artikkel/pasientinfo-kan-vare-pa-avveie-etter-stort-dataangrep-1536946",
+          "title": "«Cecilie» (20) ble forsøkt svindlet etter sykehustime",
+          "link": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946",
           "date": "2026-12-25T17:39:40.000Z"
         },
         {
@@ -71,8 +86,8 @@
           "date": "2026-12-25T11:51:12.000Z"
         },
         {
-          "title": "Her er objektet som blei skote ned",
-          "link": "https://www.nrk.no/artikkel/her-er-objektet-som-blei-skote-ned-1536934",
+          "title": "Mistenker at russisk fly krenka grensa til Finland",
+          "link": "https://www.nrk.no/artikkel/mistenker-at-russisk-fly-krenka-grensa-til-finland-1536934",
           "date": "2026-12-25T10:56:05.000Z"
         },
         {
@@ -89,21 +104,6 @@
           "title": "Da Thailands eksstatsminister skulle knuse United",
           "link": "https://www.nrk.no/artikkel/da-thailands-eksstatsminister-skulle-knuse-united-1536452",
           "date": "2026-12-25T07:36:26.000Z"
-        },
-        {
-          "title": "Trump varslar svar om Serbia-eksplosjonen",
-          "link": "https://www.nrk.no/artikkel/trump-varslar-svar-om-serbia-eksplosjonen-1536925",
-          "date": "2026-12-25T04:25:38.000Z"
-        },
-        {
-          "title": "Bilist kjørte mot kjøreretningen på E18",
-          "link": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308",
-          "date": "2026-12-25T01:44:47.000Z"
-        },
-        {
-          "title": "Melding om brann i flermannsbolig på Nesodden",
-          "link": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306",
-          "date": "2026-12-25T01:28:22.000Z"
         }
       ]
     },
@@ -111,6 +111,21 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Våpenhvilen er over – nytt angrep mot Kyiv",
+          "link": "https://www.vg.no/nyheter/i/8PB862/vaapenhvilen-er-over-nytt-angrep-mot-kyiv?utm_medium=rss",
+          "date": "2026-12-25T22:41:34.000Z"
+        },
+        {
+          "title": "Skjøv mammas bil til verdens­toppen: – Helt utrolig",
+          "link": "https://www.vg.no/sport/i/3BJ1z9/henriette-jaeger-skjoev-mammas-bil-til-verdenstoppen-helt-utrolig?utm_medium=rss",
+          "date": "2026-12-25T21:38:36.000Z"
+        },
+        {
+          "title": "Mistenker russisk krenkelse av finsk luftrom",
+          "link": "https://www.vg.no/nyheter/i/6PkRno/mistenker-russisk-krenkelse-av-finsk-luftrom?utm_medium=rss",
+          "date": "2026-12-25T20:37:28.000Z"
+        },
         {
           "title": "Nord-Kypros får regjering som støtter gjenforening",
           "link": "https://www.vg.no/nyheter/i/2v3xnB/nord-kypros-faar-regjering-som-stoetter-gjenforening?utm_medium=rss",
@@ -195,21 +210,6 @@
           "title": "Over 2000 var uten strøm i Trysil",
           "link": "https://www.vg.no/nyheter/i/dJm9Bz/stroembrudd-i-trysil-1-juledag-uten-stroem?utm_medium=rss",
           "date": "2026-12-25T11:43:38.000Z"
-        },
-        {
-          "title": "Russland advarte Finland om missil som ble skutt ned 3 mil fra våpenlager",
-          "link": "https://www.vg.no/nyheter/i/2v3AwR/stubb-dronen-som-ble-skutt-ned-over-finland-var-russisk?utm_medium=rss",
-          "date": "2026-12-25T10:49:57.000Z"
-        },
-        {
-          "title": "Medier: Ekstremister planla angrep under innsettelsen av Lula i Brasil",
-          "link": "https://www.vg.no/nyheter/i/QrxkW8/ekstremistgruppe-planla-angrep-i-brasil?utm_medium=rss",
-          "date": "2026-12-25T10:36:04.000Z"
-        },
-        {
-          "title": "Busskur-desperado løs i Stavanger – 24 skur knust i natt",
-          "link": "https://www.vg.no/nyheter/i/9BEAer/24-busskur-knust-i-stavanger?utm_medium=rss",
-          "date": "2026-12-25T10:22:40.000Z"
         }
       ]
     },
@@ -217,6 +217,36 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+          "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+          "date": "2026-12-25T22:25:01.000Z"
+        },
+        {
+          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+          "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+          "date": "2026-12-25T21:02:45.000Z"
+        },
+        {
+          "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+          "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
+          "date": "2026-12-25T20:32:44.000Z"
+        },
+        {
+          "title": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
+          "link": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/?.tsrc=rss",
+          "date": "2026-12-25T20:17:00.000Z"
+        },
+        {
+          "title": "Nobody Brags About Owning a Trash Company, but Waste Management Turned $1,000 Into More Than $3,500 in a Decade",
+          "link": "https://247wallst.com/investing/2026/12/25/nobody-brags-about-owning-a-trash-company-but-waste-management-turned-1000-into-more-than-3500-in-a-decade/?.tsrc=rss",
+          "date": "2026-12-25T20:05:30.000Z"
+        },
+        {
+          "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
+          "link": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/?.tsrc=rss",
+          "date": "2026-12-25T20:02:34.000Z"
+        },
         {
           "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
           "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
@@ -243,11 +273,6 @@
           "date": "2026-12-25T17:33:18.000Z"
         },
         {
-          "title": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.",
-          "link": "https://www.fool.com/investing/2026/12/25/did-the-santa-rally-come-early-the-s-and-p-500-is-up-6-6-since-dec-15/?.tsrc=rss",
-          "date": "2026-12-25T17:20:02.000Z"
-        },
-        {
           "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
           "link": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/?.tsrc=rss",
           "date": "2026-12-25T17:05:18.000Z"
@@ -258,16 +283,6 @@
           "date": "2026-12-25T17:04:15.000Z"
         },
         {
-          "title": "Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?",
-          "link": "https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-a-week-what-will-it-take-to-get-aaoi-stock-back-to-37?ref=yahoofinance&tlnk=yf-261225-2jpv2347&.tsrc=rss",
-          "date": "2026-12-25T16:51:12.000Z"
-        },
-        {
-          "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
-          "link": "https://www.fool.com/investing/2026/12/25/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/?.tsrc=rss",
-          "date": "2026-12-25T16:50:02.000Z"
-        },
-        {
           "title": "5 Stocks That Historically Rally After Christmas",
           "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
           "date": "2026-12-25T16:32:57.000Z"
@@ -276,46 +291,6 @@
           "title": "Deere (DE) Up 0% Since Last Earnings Report: Can It Continue?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/deere-0-since-last-earnings-153002508.html?.tsrc=rss",
           "date": "2026-12-25T15:30:02.000Z"
-        },
-        {
-          "title": "This 1 Stock Hasn’t Had a Down Year Since 2008",
-          "link": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/?.tsrc=rss",
-          "date": "2026-12-25T15:23:12.000Z"
-        },
-        {
-          "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html?.tsrc=rss",
-          "date": "2026-12-25T15:04:08.000Z"
-        },
-        {
-          "title": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
-          "link": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/?.tsrc=rss",
-          "date": "2026-12-25T15:03:41.000Z"
-        },
-        {
-          "title": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html?.tsrc=rss",
-          "date": "2026-12-25T15:01:26.000Z"
-        },
-        {
-          "title": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-execution-market-share-expansion-145848996.html?.tsrc=rss",
-          "date": "2026-12-25T14:58:48.000Z"
-        },
-        {
-          "title": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-parnassus-see-waste-145202846.html?.tsrc=rss",
-          "date": "2026-12-25T14:52:02.000Z"
-        },
-        {
-          "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html?.tsrc=rss",
-          "date": "2026-12-25T14:50:45.000Z"
-        },
-        {
-          "title": "Here’s What Supports Intercontinental Exchange (ICE) in Q3",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/supports-intercontinental-exchange-ice-q3-142815250.html?.tsrc=rss",
-          "date": "2026-12-25T14:28:15.000Z"
         }
       ]
     },
