@@ -1,13 +1,18 @@
 {
-  "updated": "2026-12-24T20:30:19.920Z",
+  "updated": "2026-12-25T00:35:52.734Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
         {
-          "title": "Vipps har problemer",
-          "link": "https://www.nrk.no/artikkel/vipps-har-problemer-1536924",
+          "title": "Over 44 pluss i sør – snøstormer og tornadoer i nord",
+          "link": "https://www.nrk.no/artikkel/over-44-pluss-i-sor-snostormer-og-tornadoer-i-nord-1536920",
+          "date": "2026-12-24T20:34:20.000Z"
+        },
+        {
+          "title": "Vipps beklagar trøbbel på julaftan",
+          "link": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924",
           "date": "2026-12-24T20:18:36.000Z"
         },
         {
@@ -99,11 +104,6 @@
           "title": "Coop og Megaflis ramma av datainnbrot",
           "link": "https://www.nrk.no/artikkel/coop-og-megaflis-ramma-av-datainnbrot-1536879",
           "date": "2026-12-24T00:32:37.000Z"
-        },
-        {
-          "title": "Ti år med blålys og juleglede på sykehuset",
-          "link": "https://www.nrk.no/artikkel/ti-ar-med-blalys-og-juleglede-pa-sykehuset-1536871",
-          "date": "2026-12-23T21:47:58.000Z"
         }
       ]
     },
@@ -112,7 +112,27 @@
       "name": "VG",
       "items": [
         {
-          "title": "Vipps-trøbbel: Flere får feilmelding",
+          "title": "Jake Paul slått ut av Cédric Doumbé",
+          "link": "https://www.vg.no/sport/i/oM6aKR/jake-paul-slaatt-ut-av-cedric-doumbe?utm_medium=rss",
+          "date": "2026-12-25T00:30:12.000Z"
+        },
+        {
+          "title": "Kjendiser lokker med helseeffekt: – Direkte feil",
+          "link": "https://www.vg.no/forbruker/i/4Ona0G/test-av-effekt-vellafit-stanser-vibrasjonsplate-annonser?utm_medium=rss",
+          "date": "2026-12-24T21:53:33.000Z"
+        },
+        {
+          "title": "Reuters: 115 har omkommet i flom i Kongos hovedstad Kinshasa denne uken",
+          "link": "https://www.vg.no/nyheter/i/Br3Xje/reuters-115-har-omkommet-i-flom-i-kongos-hovedstad-kinshasa-denne-uken?utm_medium=rss",
+          "date": "2026-12-24T21:36:21.000Z"
+        },
+        {
+          "title": "Trump vurderer militærmakt mot Cuba",
+          "link": "https://www.vg.no/nyheter/i/GPQAa9/trump-sier-han-vil-ta-cuba-avgjoerelse-i-loepet-av-noen-uker?utm_medium=rss",
+          "date": "2026-12-24T21:30:58.000Z"
+        },
+        {
+          "title": "Vipps fungerer igjen etter juletrøbbel",
           "link": "https://www.vg.no/nyheter/i/kM3jRX/vipps-troebbel-flere-faar-feilmelding?utm_medium=rss",
           "date": "2026-12-24T20:10:18.000Z"
         },
@@ -190,26 +210,6 @@
           "title": "Fifa-bråket: Uavhengig aktør varsler gransking – starter på nyåret",
           "link": "https://www.vg.no/sport/i/4Ez88E/fifa-braaket-uavhengig-aktoer-varsler-gransking-starter-paa-nyaaret?utm_medium=rss",
           "date": "2026-12-24T11:45:59.000Z"
-        },
-        {
-          "title": "Han startet Sp-opprøret: – Helt nødvendig at Vedum trakk seg",
-          "link": "https://www.vg.no/nyheter/i/PvyXGe/han-startet-sp-opproeret-var-helt-noedvendig-at-vedum-trakk-seg?utm_medium=rss",
-          "date": "2026-12-24T11:43:52.000Z"
-        },
-        {
-          "title": "Slovenia dropper neste års Eurovision",
-          "link": "https://www.vg.no/nyheter/i/Xo6ALx/eurovision-song-contest-2027-slovenia-uteblir?utm_medium=rss",
-          "date": "2026-12-24T11:39:37.000Z"
-        },
-        {
-          "title": "«Skimmer»-flørten engasjerer: – Vi var veldig spente",
-          "link": "https://www.vg.no/rampelys/i/nLw02B/skimmer-floerten-engasjerer-forteller-filip-lubbock-myrseth-18-og-yousef-ali-ismail-18-vi-var-veldig-spente?utm_medium=rss",
-          "date": "2026-12-24T10:08:22.000Z"
-        },
-        {
-          "title": "Erik Solér er død: – Nysgjerrigheten på å utvikle sporten var helt enorm",
-          "link": "https://www.vg.no/sport/i/kM3Obv/erik-soler-er-doed?utm_medium=rss",
-          "date": "2026-12-24T09:44:18.000Z"
         }
       ]
     },
@@ -218,99 +218,104 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever",
-          "link": "https://www.fool.com/investing/2026/12/24/2-fantastic-dividend-stocks-to-buy-ahead-of-2027-and-hold-forever/?.tsrc=rss",
-          "date": "2026-12-24T20:20:02.000Z"
+          "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+          "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+          "date": "2026-12-25T00:22:28.000Z"
         },
         {
-          "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare",
-          "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-s-3-biggest-risks-heading-into-2027-and-how-investors-can-prepare/?.tsrc=rss",
-          "date": "2026-12-24T20:10:01.000Z"
+          "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+          "date": "2026-12-24T23:48:01.000Z"
         },
         {
-          "title": "Is It Too Late To Buy Verizon Stock?",
-          "link": "https://www.trefis.com/stock/vz/articles/638396/is-it-too-late-to-buy-verizon-stock/2026-12-24?.tsrc=rss",
-          "date": "2026-12-24T20:05:05.000Z"
+          "title": "BC-Select Stock Indices",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013167.html?.tsrc=rss",
+          "date": "2026-12-24T22:30:13.000Z"
         },
         {
-          "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
-          "link": "https://247wallst.com/investing/2026/12/24/this-gas-station-pizza-chain-priced-richer-than-nvidia-caseys-stock-is-up-43/?.tsrc=rss",
-          "date": "2026-12-24T20:02:34.000Z"
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+          "date": "2026-12-24T22:24:47.000Z"
         },
         {
-          "title": "Gabelli Funds’ Justin Bergner Thinks Santa Rally Came Earlier This Year, Forecasts Range-Bound S&P 500 In Early 2027",
-          "link": "https://stocktwits.com/news-articles/markets/equity/gabelli-funds-justin-bergner-thinks-santa-rally-came-earlier-this-year-forecasts-range-bound-s-and-p-500-in-early-2027/cNdlPb6RaJq?.tsrc=rss",
-          "date": "2026-12-24T19:41:47.000Z"
+          "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-usa-rare-earth-rises-as-u-s-china-trade-remains-in-focus/?.tsrc=rss",
+          "date": "2026-12-24T22:18:29.000Z"
         },
         {
-          "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
-          "link": "https://www.fool.com/investing/2026/12/24/warren-buffett-wanted-90-of-his-wifes-inheritance-in-an-s-and-p-500-index-fund-heres-why/?.tsrc=rss",
-          "date": "2026-12-24T19:35:01.000Z"
+          "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:04.000Z"
         },
         {
-          "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-announces-mid-month-open-192200515.html?.tsrc=rss",
-          "date": "2026-12-24T19:22:00.000Z"
+          "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:04.000Z"
         },
         {
-          "title": "Investors feel holiday cheer, but how long will the good times last?",
-          "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/?.tsrc=rss",
-          "date": "2026-12-24T19:20:07.000Z"
+          "title": "BlackRock (BLK) Outperforms Broader Market: What You Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-outperforms-broader-market-221503310.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:03.000Z"
         },
         {
-          "title": "Stocks Climb in Shortened Session as Markets Continue Year-End Rally",
-          "link": "https://www.ibtimes.com/us-stocks-rise-china-trade-truce-extension-3811286?.tsrc=rss",
-          "date": "2026-12-24T19:02:12.000Z"
+          "title": "Garmin (GRMN) Laps the Stock Market: Here's Why",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/garmin-grmn-laps-stock-market-221503715.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:03.000Z"
         },
         {
-          "title": "QBTS vs. IONQ: Why D-Wave Quantum Could Outperform IonQ in 2027",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/qbts-vs-ionq-why-d-190000796.html?.tsrc=rss",
-          "date": "2026-12-24T19:00:00.000Z"
+          "title": "Halliburton (HAL) Outperforms Broader Market: What You Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-outperforms-broader-market-221503105.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:03.000Z"
         },
         {
-          "title": "Bragg Gaming Group Common Shares Begin Trading on OTCQB Following Voluntary Nasdaq Delisting",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-common-shares-190000212.html?.tsrc=rss",
-          "date": "2026-12-24T19:00:00.000Z"
+          "title": "Dow Inc. (DOW) Laps the Stock Market: Here's Why",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dow-inc-dow-laps-stock-221503815.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:03.000Z"
         },
         {
-          "title": "Update: Equity Markets Score Back-to-Back Gains Ahead of Long Holiday Weekend",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-score-back-back-184848862.html?.tsrc=rss",
-          "date": "2026-12-24T18:48:48.000Z"
+          "title": "Equinix (EQIX) Laps the Stock Market: Here's Why",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-laps-stock-market-221503810.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:03.000Z"
         },
         {
-          "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss",
-          "date": "2026-12-24T18:47:52.000Z"
+          "title": "Pacific Biosciences of California (PACB) Laps the Stock Market: Here's Why",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pacific-biosciences-california-pacb-laps-221502293.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:02.000Z"
         },
         {
-          "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
-          "date": "2026-12-24T18:45:06.000Z"
+          "title": "Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-solaredge-technologies-sedg-outpaced-221502631.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:02.000Z"
         },
         {
-          "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
-          "date": "2026-12-24T18:35:13.000Z"
+          "title": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-astrazeneca-azn-outpaced-stock-221502222.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:02.000Z"
         },
         {
-          "title": "Five Years Ago, Royal Caribbean Was Losing Billions. $1,000 Invested Then Is Worth More Than $4,000 Now",
-          "link": "https://247wallst.com/investing/2026/12/24/five-years-ago-royal-caribbean-was-losing-billions-1000-invested-then-is-worth-more-than-4000-now/?.tsrc=rss",
-          "date": "2026-12-24T18:33:28.000Z"
+          "title": "T. Rowe Price (TROW) Outperforms Broader Market: What You Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-trow-outperforms-221502777.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:02.000Z"
         },
         {
-          "title": "How major US stock indexes fared Thursday 12/24/2026",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html?.tsrc=rss",
-          "date": "2026-12-24T18:26:48.000Z"
+          "title": "Waste Management (WM) Laps the Stock Market: Here's Why",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-laps-stock-221502415.html?.tsrc=rss",
+          "date": "2026-12-24T22:15:02.000Z"
         },
         {
-          "title": "With a year-end rally in sight, what's in store for markets this January?",
-          "link": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
-          "date": "2026-12-24T18:19:47.000Z"
+          "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss",
+          "date": "2026-12-24T22:08:42.000Z"
         },
         {
-          "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
-          "link": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-          "date": "2026-12-24T18:11:50.000Z"
+          "title": "United Parcel Service (UPS) Exceeds Market Returns: Some Facts to Consider",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-exceeds-market-220003055.html?.tsrc=rss",
+          "date": "2026-12-24T22:00:03.000Z"
+        },
+        {
+          "title": "Wingstop (WING) Laps the Stock Market: Here's Why",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wingstop-wing-laps-stock-market-220003098.html?.tsrc=rss",
+          "date": "2026-12-24T22:00:03.000Z"
         }
       ]
     },
@@ -318,6 +323,16 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Basic Materials Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
+          "date": "2026-12-24T22:32:00.000Z"
+        },
+        {
+          "title": "U.S. Dollar Little Changed",
+          "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+          "date": "2026-12-24T20:36:00.000Z"
+        },
         {
           "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
           "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
@@ -344,11 +359,6 @@
           "date": "2026-12-24T18:21:00.000Z"
         },
         {
-          "title": "Basic Materials Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
-          "date": "2026-12-24T17:32:00.000Z"
-        },
-        {
           "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
           "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
           "date": "2026-12-24T16:50:00.000Z"
@@ -357,11 +367,6 @@
           "title": "Stocks Rise After U.S., China Extend Trade Truce",
           "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
           "date": "2026-12-24T15:34:00.000Z"
-        },
-        {
-          "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
-          "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-          "date": "2026-12-24T11:22:00.000Z"
         },
         {
           "title": "Four Charts That Defined Investing This Year",
@@ -414,9 +419,9 @@
           "date": "2026-12-23T20:38:00.000Z"
         },
         {
-          "title": "U.S. Natural Gas Futures Settle Lower",
-          "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main",
-          "date": "2026-12-23T20:31:00.000Z"
+          "title": "Auto & Transport Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-afb330de?mod=rss_markets_main",
+          "date": "2026-12-23T17:31:00.000Z"
         }
       ]
     }
