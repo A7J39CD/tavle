@@ -1,10 +1,40 @@
 {
-  "updated": "2026-12-26T16:51:09.074Z",
+  "updated": "2026-12-26T20:36:15.348Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
+          "link": "https://www.nrk.no/artikkel/kong-haakon-om-kronprinsesse-ingrid-alexandra-stolt-av-henne-1536069",
+          "date": "2026-12-26T20:06:21.000Z"
+        },
+        {
+          "title": "«Sesongens bom» i Liverpool-nedtur: – Skal ikke være mulig",
+          "link": "https://www.nrk.no/artikkel/sesongens-bom-i-liverpool-nedtur-skal-ikke-vare-mulig-1536985",
+          "date": "2026-12-26T19:24:05.000Z"
+        },
+        {
+          "title": "Karateroboten gjekk verda rundt",
+          "link": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987",
+          "date": "2026-12-26T19:09:44.000Z"
+        },
+        {
+          "title": "E-sjefen: – Russland blir farligere",
+          "link": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834",
+          "date": "2026-12-26T18:40:42.000Z"
+        },
+        {
+          "title": "Reagerte sterkt på drone i VM: – Dummaste eg har vore med på",
+          "link": "https://www.nrk.no/artikkel/reagerte-sterkt-pa-drone-i-vm-dummaste-eg-har-vore-med-pa-1536983",
+          "date": "2026-12-26T17:51:17.000Z"
+        },
+        {
+          "title": "– Vi ser teikn på at Russland har rota det til",
+          "link": "https://www.nrk.no/artikkel/vi-ser-teikn-pa-at-russland-har-rota-det-til-1536982",
+          "date": "2026-12-26T16:48:21.000Z"
+        },
         {
           "title": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
           "link": "https://www.nrk.no/artikkel/politiet-banket-pa-doren-med-julegave-fikk-20000-kroner-i-bot-1536950",
@@ -36,7 +66,7 @@
           "date": "2026-12-26T11:47:30.000Z"
         },
         {
-          "title": "Taus Niemann etter Carlsen-møte: Droppet intervju med NRK",
+          "title": "Dette får NRK-eksperten til å frese: – Patetisk og pinlig",
           "link": "https://www.nrk.no/sport/innrommer-sykdomstrobbel-tross-drommestart_-_-jeg-har-vaert-sliten-1.18098398",
           "date": "2026-12-26T11:39:10.000Z"
         },
@@ -74,36 +104,6 @@
           "title": "Ukraina-flyktningen skal spille VM for Norge",
           "link": "https://www.nrk.no/artikkel/ukraina-flyktningen-skal-spille-vm-for-norge-1536491",
           "date": "2026-12-25T21:24:35.000Z"
-        },
-        {
-          "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
-          "link": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
-          "date": "2026-12-25T20:35:24.000Z"
-        },
-        {
-          "title": "Sjekk! Det er 25 år mellom desse bileta",
-          "link": "https://www.nrk.no/artikkel/sjekk-det-er-25-ar-mellom-desse-bileta-1536943",
-          "date": "2026-12-25T19:50:32.000Z"
-        },
-        {
-          "title": "Venter at 2027 sprenger varmerekorder",
-          "link": "https://www.nrk.no/artikkel/venter-at-2027-sprenger-varmerekorder-1535972",
-          "date": "2026-12-25T19:27:58.000Z"
-        },
-        {
-          "title": "Brann i to biler ved politistasjon",
-          "link": "https://www.nrk.no/artikkel/brann-i-to-biler-ved-politistasjon-1536951",
-          "date": "2026-12-25T19:12:57.000Z"
-        },
-        {
-          "title": "Tenåringsgutt siktet for forsøk på terrorhandling",
-          "link": "https://www.nrk.no/artikkel/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1536944",
-          "date": "2026-12-25T17:47:25.000Z"
-        },
-        {
-          "title": "«Cecilie» (20) ble forsøkt svindlet etter sykehustime",
-          "link": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946",
-          "date": "2026-12-25T17:39:40.000Z"
         }
       ]
     },
@@ -112,9 +112,49 @@
       "name": "VG",
       "items": [
         {
-          "title": "Finland krever svar etter russisk missil",
-          "link": "https://www.vg.no/nyheter/i/nLwxzm/finland-krever-svar-etter-russisk-raketthendelse?utm_medium=rss",
-          "date": "2026-12-26T16:18:47.000Z"
+          "title": "Maratonhåpet løper igjen: – Veldig redd for å få vondt",
+          "link": "https://www.vg.no/forbruker/i/R19k7r/marte-maehlum-johansen-loeper-igjen-etter-kneproblemene?utm_medium=rss",
+          "date": "2026-12-26T19:47:18.000Z"
+        },
+        {
+          "title": "Ella Marie Hætta Isaksen har blitt mamma",
+          "link": "https://www.vg.no/rampelys/i/QrxzlR/ella-marie-haetta-isaksen-har-faatt-sitt-foerste-barn?utm_medium=rss",
+          "date": "2026-12-26T19:31:11.000Z"
+        },
+        {
+          "title": "Liverpool-raseri: – Fullstendig latterlig",
+          "link": "https://www.vg.no/sport/i/qORg21/liverpool-hull-se-alexis-mac-allister-scoret?utm_medium=rss",
+          "date": "2026-12-26T19:23:53.000Z"
+        },
+        {
+          "title": "Norge blir trolig formannskapsland i OSSE",
+          "link": "https://www.vg.no/nyheter/i/7P5vn8/norge-blir-trolig-formannskapsland-i-osse?utm_medium=rss",
+          "date": "2026-12-26T19:19:40.000Z"
+        },
+        {
+          "title": "Frank Løkes datter ble alvorlig syk: – Livet er urettferdig",
+          "link": "https://www.vg.no/sport/i/nLwxpJ/frank-loekes-datter-ada-20-ble-alvorlig-syk-livet-er-urettferdig?utm_medium=rss",
+          "date": "2026-12-26T19:03:35.000Z"
+        },
+        {
+          "title": "Carlsen i tetsjiktet i hurtigsjakk-VM",
+          "link": "https://www.vg.no/sport/i/1v79gl/magnus-carlsen-i-tetsjiktet-i-hurtigsjakk-vm?utm_medium=rss",
+          "date": "2026-12-26T18:28:49.000Z"
+        },
+        {
+          "title": "Missilekspert: Kan ha vært bevisst",
+          "link": "https://www.vg.no/nyheter/i/dJm1yq/missil-skutt-ned-i-finland-ekspertene-uenige?utm_medium=rss",
+          "date": "2026-12-26T17:41:44.000Z"
+        },
+        {
+          "title": "Tottenham med etterlengtet seier – Berges Fulham med stortap",
+          "link": "https://www.vg.no/sport/i/g30no1/tottenham-med-etterlengtet-seier-slo-formsvakt-bournemouth?utm_medium=rss",
+          "date": "2026-12-26T16:54:32.000Z"
+        },
+        {
+          "title": "Derfor kan verden gå tom for røkelse",
+          "link": "https://www.vg.no/nyheter/i/1v79aQ/derfor-kan-verden-gaa-tom-for-roekelse?utm_medium=rss",
+          "date": "2026-12-26T16:52:11.000Z"
         },
         {
           "title": "Simon Jeppsson forlater Kolstad – vender hjem",
@@ -122,7 +162,7 @@
           "date": "2026-12-26T16:04:53.000Z"
         },
         {
-          "title": "Båt kantret ved Vinjeøra – fire personer havnet i vannet",
+          "title": "Fire hoppet i sjøen da båten tok inn vann",
           "link": "https://www.vg.no/nyheter/i/M51ryM/fritidsbaat-kantret-ved-vinjeoera-alle-fire-personene-om-bord-reddet?utm_medium=rss",
           "date": "2026-12-26T15:54:05.000Z"
         },
@@ -140,11 +180,6 @@
           "title": "Vil forlenge forvaringen til Baneheia-dømte Jan Helge Andersen",
           "link": "https://www.vg.no/nyheter/i/JnE5qj/jan-helge-andersen-doemt-til-forvaring-naa-vil-paatalemyndigheten-at-han-skal-bli-sittende-i-fengsel-i-to-aar-til?utm_medium=rss",
           "date": "2026-12-26T15:02:56.000Z"
-        },
-        {
-          "title": "Alvorlig frontkollisjon – kvinne kjørt til sykehus",
-          "link": "https://www.vg.no/nyheter/i/8PB8dx/alvorlig-frontkollisjon-en-person-fastklemt?utm_medium=rss",
-          "date": "2026-12-26T14:55:20.000Z"
         },
         {
           "title": "Tidligere stortalent til Allsvenskan-toeren",
@@ -175,41 +210,6 @@
           "title": "Milits truer USAs ambassade i Irak – regjeringen lover å svare med «jernhånd»",
           "link": "https://www.vg.no/nyheter/i/4Eze89/milits-truer-usas-ambassade-i-irak-regjeringen-lover-aa-svare-med-jernhaand?utm_medium=rss",
           "date": "2026-12-26T13:36:26.000Z"
-        },
-        {
-          "title": "Russisk skistjerne fratas nøytral-statusen",
-          "link": "https://www.vg.no/sport/i/nLwxP5/russisk-skistjerne-fratas-noeytral-statusen?utm_medium=rss",
-          "date": "2026-12-26T12:53:11.000Z"
-        },
-        {
-          "title": "Vendela Kirsebom: – Det føles vanvittig vondt",
-          "link": "https://www.vg.no/rampelys/i/z0rJx9/vendela-kirsebom-bodde-hos-epstein-tilknyttet-modellagent?utm_medium=rss",
-          "date": "2026-12-26T12:31:17.000Z"
-        },
-        {
-          "title": "Kaldere vær i vente – kan bli snø på nyttårsaften",
-          "link": "https://www.vg.no/nyheter/i/R1yenJ/kaldere-vaer-i-vente-kan-bli-snoe-paa-nyttaarsaften?utm_medium=rss",
-          "date": "2026-12-26T12:07:46.000Z"
-        },
-        {
-          "title": "To siktet for bunadstyveri",
-          "link": "https://www.vg.no/nyheter/i/qORgbg/denne-bunaden-er-politiet-paa-jakt-etter?utm_medium=rss",
-          "date": "2026-12-26T10:39:19.000Z"
-        },
-        {
-          "title": "Følg VM i lyn- og hurtigsjakk 2026",
-          "link": "https://www.vg.no/i/vg_619?utm_medium=rss",
-          "date": "2026-12-26T10:30:11.000Z"
-        },
-        {
-          "title": "Ida Fladen: Brakk ryggen etter danse-stunt på julebord",
-          "link": "https://www.vg.no/nyheter/i/AR3wqq/ida-fladen-brakk-ryggen-etter-danse-stunt-paa-julebord?utm_medium=rss",
-          "date": "2026-12-26T10:29:09.000Z"
-        },
-        {
-          "title": "Riiber om prisen for suksessen: – Her ofret man litt vel mye",
-          "link": "https://www.vg.no/sport/i/Xo8KJr/jarl-magnus-riiber-om-livet-etter-karrieren?utm_medium=rss",
-          "date": "2026-12-26T10:27:51.000Z"
         }
       ]
     },
@@ -217,6 +217,41 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
+          "link": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss",
+          "date": "2026-12-26T20:05:02.000Z"
+        },
+        {
+          "title": "Why USA Rare Earth Stock Surged 19.7% This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2026/12/26/why-usa-rare-earth-stock-surged-19-7-this-week/?.tsrc=rss",
+          "date": "2026-12-26T19:28:39.000Z"
+        },
+        {
+          "title": "Oracle's tempting stock price hides $5 billion question",
+          "link": "https://www.thestreet.com/investing/stocks/oracles-tempting-stock-price-hides-5-billion-question?.tsrc=rss",
+          "date": "2026-12-26T19:09:13.000Z"
+        },
+        {
+          "title": "Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Says Every Investor Should Do Now.",
+          "link": "https://www.fool.com/investing/2026/12/26/prediction-a-bear-market-is-coming-heres-what-100-years-of-market-history-says-every-investor-should-do-now/?.tsrc=rss",
+          "date": "2026-12-26T18:05:02.000Z"
+        },
+        {
+          "title": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/26/donald-trump-is-about-to-face-a-divided-washington-here-s-what-history-says-could-happen-to-the-s-and-p-500-in-2027/?.tsrc=rss",
+          "date": "2026-12-26T17:50:02.000Z"
+        },
+        {
+          "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
+          "link": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/?.tsrc=rss",
+          "date": "2026-12-26T17:43:36.000Z"
+        },
+        {
+          "title": "Americans Are Driving the Oldest Cars on Record, and O’Reilly Turned $1,000 Into More Than $4,000 in a Decade",
+          "link": "https://247wallst.com/investing/2026/12/26/americans-are-driving-the-oldest-cars-on-record-and-oreilly-turned-1000-into-more-than-4000-in-a-decade/?.tsrc=rss",
+          "date": "2026-12-26T17:31:16.000Z"
+        },
         {
           "title": "Is Wall Street too bullish for 2027?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-too-bullish-2027-162121059.html?.tsrc=rss",
@@ -281,36 +316,6 @@
           "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
           "link": "https://www.fool.com/investing/2026/12/26/stock-market-warning-from-federal-reserve-this-next-2027/?.tsrc=rss",
           "date": "2026-12-26T09:32:02.000Z"
-        },
-        {
-          "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
-          "link": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/?.tsrc=rss",
-          "date": "2026-12-26T09:26:01.000Z"
-        },
-        {
-          "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
-          "link": "https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "date": "2026-12-26T09:23:01.000Z"
-        },
-        {
-          "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
-          "link": "https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/?.tsrc=rss",
-          "date": "2026-12-26T09:22:02.000Z"
-        },
-        {
-          "title": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
-          "link": "https://www.fool.com/investing/2026/12/26/the-4-best-stocks-to-hold-if-the-market-gets-rough-in-2027/?.tsrc=rss",
-          "date": "2026-12-26T07:46:02.000Z"
-        },
-        {
-          "title": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
-          "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-has-staged-a-comeback-seen-only-4-other-times-in-decades-history-says-how-the-next-12-months-tend-to-go/?.tsrc=rss",
-          "date": "2026-12-26T06:22:02.000Z"
-        },
-        {
-          "title": "Serapha Bio (AATD), What Is Behind The Fresh Attention?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/serapha-bio-aatd-behind-fresh-050850045.html?.tsrc=rss",
-          "date": "2026-12-26T05:08:50.000Z"
         }
       ]
     },
