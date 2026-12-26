@@ -1,10 +1,45 @@
 {
-  "updated": "2026-12-26T11:11:32.805Z",
+  "updated": "2026-12-26T16:51:09.074Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
+          "link": "https://www.nrk.no/artikkel/politiet-banket-pa-doren-med-julegave-fikk-20000-kroner-i-bot-1536950",
+          "date": "2026-12-26T16:08:47.000Z"
+        },
+        {
+          "title": "Båt med fire personer om bord kantret i Trøndelag",
+          "link": "https://www.nrk.no/artikkel/bat-med-fire-personer-om-bord-kantret-i-trondelag-1536978",
+          "date": "2026-12-26T15:29:48.000Z"
+        },
+        {
+          "title": "En person frigjort etter frontkollisjon",
+          "link": "https://www.nrk.no/artikkel/en-person-frigjort-etter-frontkollisjon-1536977",
+          "date": "2026-12-26T14:55:35.000Z"
+        },
+        {
+          "title": "Fant hestehov på årets mørkeste dag: – Det her er jo helt feil",
+          "link": "https://www.nrk.no/artikkel/fant-hestehov-pa-arets-morkeste-dag-det-her-er-jo-helt-feil-1536933",
+          "date": "2026-12-26T14:21:27.000Z"
+        },
+        {
+          "title": "Nytt bunadsbrekk på Gjøvik",
+          "link": "https://www.nrk.no/artikkel/nytt-bunadsbrekk-pa-gjovik-1536969",
+          "date": "2026-12-26T11:58:49.000Z"
+        },
+        {
+          "title": "Brøytebil av veien – politiet advarer",
+          "link": "https://www.nrk.no/artikkel/broytebil-av-veien-politiet-advarer-1536973",
+          "date": "2026-12-26T11:47:30.000Z"
+        },
+        {
+          "title": "Taus Niemann etter Carlsen-møte: Droppet intervju med NRK",
+          "link": "https://www.nrk.no/sport/innrommer-sykdomstrobbel-tross-drommestart_-_-jeg-har-vaert-sliten-1.18098398",
+          "date": "2026-12-26T11:39:10.000Z"
+        },
         {
           "title": "Kvinneleg matbod greip inn og stoppa mogleg partnarvald",
           "link": "https://www.nrk.no/artikkel/kvinneleg-matbod-greip-inn-og-stoppa-mogleg-partnarvald-1536963",
@@ -69,41 +104,6 @@
           "title": "«Cecilie» (20) ble forsøkt svindlet etter sykehustime",
           "link": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946",
           "date": "2026-12-25T17:39:40.000Z"
-        },
-        {
-          "title": "Fremdeles 22 gaver uten kjente eiere",
-          "link": "https://www.nrk.no/artikkel/fremdeles-22-gaver-uten-kjente-eiere-1536910",
-          "date": "2026-12-25T15:51:34.000Z"
-        },
-        {
-          "title": "Nissen verden rundt",
-          "link": "https://www.nrk.no/artikkel/nissen-verden-rundt-1536939",
-          "date": "2026-12-25T15:21:54.000Z"
-        },
-        {
-          "title": "Stusselig romjulsvær over hele landet",
-          "link": "https://www.nrk.no/artikkel/stusselig-romjulsvar-over-hele-landet-1536935",
-          "date": "2026-12-25T13:01:56.000Z"
-        },
-        {
-          "title": "Dukket opp midt under julemiddagen: – Veldig spesielt",
-          "link": "https://www.nrk.no/artikkel/dukket-opp-midt-under-julemiddagen-veldig-spesielt-1536937",
-          "date": "2026-12-25T12:46:15.000Z"
-        },
-        {
-          "title": "Over 2000 var uten strøm",
-          "link": "https://www.nrk.no/artikkel/over-2000-var-uten-strom-1536938",
-          "date": "2026-12-25T12:27:56.000Z"
-        },
-        {
-          "title": "Kong Haralds farvel med familien: – Han fikk sett oss i øynene og hatt en siste prat",
-          "link": "https://www.nrk.no/artikkel/kong-haralds-farvel-med-familien-han-fikk-sett-oss-i-oynene-og-hatt-en-siste-prat-1536268",
-          "date": "2026-12-25T12:14:47.000Z"
-        },
-        {
-          "title": "Dronning Sonja om kong Harald: – Tror han har det bedre nå",
-          "link": "https://www.nrk.no/artikkel/dronning-sonja-om-kong-harald-tror-han-har-det-bedre-na-1536655",
-          "date": "2026-12-25T12:14:41.000Z"
         }
       ]
     },
@@ -112,7 +112,87 @@
       "name": "VG",
       "items": [
         {
-          "title": "Denne bunaden er politiet på jakt etter",
+          "title": "Finland krever svar etter russisk missil",
+          "link": "https://www.vg.no/nyheter/i/nLwxzm/finland-krever-svar-etter-russisk-raketthendelse?utm_medium=rss",
+          "date": "2026-12-26T16:18:47.000Z"
+        },
+        {
+          "title": "Simon Jeppsson forlater Kolstad – vender hjem",
+          "link": "https://www.vg.no/sport/i/8PB8yA/simon-jeppsson-forlater-kolstad-vender-hjem?utm_medium=rss",
+          "date": "2026-12-26T16:04:53.000Z"
+        },
+        {
+          "title": "Båt kantret ved Vinjeøra – fire personer havnet i vannet",
+          "link": "https://www.vg.no/nyheter/i/M51ryM/fritidsbaat-kantret-ved-vinjeoera-alle-fire-personene-om-bord-reddet?utm_medium=rss",
+          "date": "2026-12-26T15:54:05.000Z"
+        },
+        {
+          "title": "Ni måneder i fangen­skap i Sudan: – Aldri sett noe verre",
+          "link": "https://www.vg.no/nyheter/i/WmqA6K/unikt-innblikk-fanger-forteller-om-tortur-og-sult-i-sudan?utm_medium=rss",
+          "date": "2026-12-26T15:46:23.000Z"
+        },
+        {
+          "title": "Ansatt hørte skrik under knivstikking på bensinstasjon: - Det burde ikke ha skjedd",
+          "link": "https://www.vg.no/nyheter/i/mM19bq/ansatt-hoerte-skrik-under-knivstikking-paa-bensinstasjon?utm_medium=rss",
+          "date": "2026-12-26T15:41:09.000Z"
+        },
+        {
+          "title": "Vil forlenge forvaringen til Baneheia-dømte Jan Helge Andersen",
+          "link": "https://www.vg.no/nyheter/i/JnE5qj/jan-helge-andersen-doemt-til-forvaring-naa-vil-paatalemyndigheten-at-han-skal-bli-sittende-i-fengsel-i-to-aar-til?utm_medium=rss",
+          "date": "2026-12-26T15:02:56.000Z"
+        },
+        {
+          "title": "Alvorlig frontkollisjon – kvinne kjørt til sykehus",
+          "link": "https://www.vg.no/nyheter/i/8PB8dx/alvorlig-frontkollisjon-en-person-fastklemt?utm_medium=rss",
+          "date": "2026-12-26T14:55:20.000Z"
+        },
+        {
+          "title": "Tidligere stortalent til Allsvenskan-toeren",
+          "link": "https://www.vg.no/sport/i/M51rlr/tidligere-stortalent-til-allsvenskan-toeren?utm_medium=rss",
+          "date": "2026-12-26T14:41:05.000Z"
+        },
+        {
+          "title": "Junior-VM i ishockey: Tsjekkia - Norge",
+          "link": "https://tv.vg.no/video/421169/tsjekkia-norge?utm_medium=rss",
+          "date": "2026-12-26T14:29:59.000Z"
+        },
+        {
+          "title": "Tesla med syv tenåringer kjørte inn i hus i Danmark i 100km/t",
+          "link": "https://www.vg.no/nyheter/i/R1ye0A/ulykke-i-danmark-sju-ungdommer-skadet-da-bil-kjoerte-inn-i-villa?utm_medium=rss",
+          "date": "2026-12-26T14:29:41.000Z"
+        },
+        {
+          "title": "Villa stormer videre etter utrolig selvmål – ubeseiret i 13 kamper",
+          "link": "https://www.vg.no/sport/i/2v3xxR/villa-stormer-videre-etter-utrolig-selvmaal-ubeseiret-i-13-kamper?utm_medium=rss",
+          "date": "2026-12-26T14:22:47.000Z"
+        },
+        {
+          "title": "Skal vi showe",
+          "link": "https://www.vg.no/rampelys/i/qORXEE/anmeldelse-showtime?utm_medium=rss",
+          "date": "2026-12-26T13:48:42.000Z"
+        },
+        {
+          "title": "Milits truer USAs ambassade i Irak – regjeringen lover å svare med «jernhånd»",
+          "link": "https://www.vg.no/nyheter/i/4Eze89/milits-truer-usas-ambassade-i-irak-regjeringen-lover-aa-svare-med-jernhaand?utm_medium=rss",
+          "date": "2026-12-26T13:36:26.000Z"
+        },
+        {
+          "title": "Russisk skistjerne fratas nøytral-statusen",
+          "link": "https://www.vg.no/sport/i/nLwxP5/russisk-skistjerne-fratas-noeytral-statusen?utm_medium=rss",
+          "date": "2026-12-26T12:53:11.000Z"
+        },
+        {
+          "title": "Vendela Kirsebom: – Det føles vanvittig vondt",
+          "link": "https://www.vg.no/rampelys/i/z0rJx9/vendela-kirsebom-bodde-hos-epstein-tilknyttet-modellagent?utm_medium=rss",
+          "date": "2026-12-26T12:31:17.000Z"
+        },
+        {
+          "title": "Kaldere vær i vente – kan bli snø på nyttårsaften",
+          "link": "https://www.vg.no/nyheter/i/R1yenJ/kaldere-vaer-i-vente-kan-bli-snoe-paa-nyttaarsaften?utm_medium=rss",
+          "date": "2026-12-26T12:07:46.000Z"
+        },
+        {
+          "title": "To siktet for bunadstyveri",
           "link": "https://www.vg.no/nyheter/i/qORgbg/denne-bunaden-er-politiet-paa-jakt-etter?utm_medium=rss",
           "date": "2026-12-26T10:39:19.000Z"
         },
@@ -130,86 +210,6 @@
           "title": "Riiber om prisen for suksessen: – Her ofret man litt vel mye",
           "link": "https://www.vg.no/sport/i/Xo8KJr/jarl-magnus-riiber-om-livet-etter-karrieren?utm_medium=rss",
           "date": "2026-12-26T10:27:51.000Z"
-        },
-        {
-          "title": "Kjendisapen Julius fyller 47 år",
-          "link": "https://www.vg.no/rampelys/i/53ngWE/julius-sjimpansen-fyller-aar-her-er-historien-om-norges-kjaereste-ape?utm_medium=rss",
-          "date": "2026-12-26T10:00:57.000Z"
-        },
-        {
-          "title": "Madison Beer får skylden for NFL-fiaskoen",
-          "link": "https://www.vg.no/sport/i/R1yQ1x/justin-herbert-og-madison-beer-popstjernen-fikk-skylden-for-chargers-fiaskoen?utm_medium=rss",
-          "date": "2026-12-26T09:12:43.000Z"
-        },
-        {
-          "title": "Matbud skal ha grepet inn mot familievold – får skryt av politiet",
-          "link": "https://www.vg.no/nyheter/i/PvyxO7/matbud-skal-ha-grepet-inn-mot-familievold-faar-skryt-av-politiet?utm_medium=rss",
-          "date": "2026-12-26T09:02:22.000Z"
-        },
-        {
-          "title": "Den første julen uten Nikoline (17)",
-          "link": "https://www.vg.no/nyheter/i/GPag44/den-foerste-julen-uten-nikoline-17?utm_medium=rss",
-          "date": "2026-12-26T07:33:05.000Z"
-        },
-        {
-          "title": "Mann på el-sparkesykkel forsøkte å kjøre fra politiet",
-          "link": "https://www.vg.no/nyheter/i/dJm1JA/mann-paa-el-sparkesykkel-forsoekte-aa-kjoere-fra-politiet?utm_medium=rss",
-          "date": "2026-12-26T06:11:10.000Z"
-        },
-        {
-          "title": "Politiet truet med våpen under pågripelse etter knivstikking",
-          "link": "https://www.vg.no/nyheter/i/nLwx1o/person-knivstukket-flere-ganger-paa-maura?utm_medium=rss",
-          "date": "2026-12-26T04:53:26.000Z"
-        },
-        {
-          "title": "Én omkom i boligbrann i Møre og Romsdal",
-          "link": "https://www.vg.no/nyheter/i/KLpmMG/en-person-bekreftet-omkommet-i-boligbrann-i-moere-og-romsdal?utm_medium=rss",
-          "date": "2026-12-26T03:27:07.000Z"
-        },
-        {
-          "title": "Lesbisk masse­bryllup med KI-agenter: Her er OpenAIs funn",
-          "link": "https://www.vg.no/nyheter/i/dJm9bj/ki-bryllupet-her-er-openais-nye-funn?utm_medium=rss",
-          "date": "2026-12-26T00:29:08.000Z"
-        },
-        {
-          "title": "Gisseldrama på rettspsykiatrisk klinikk i Nederland",
-          "link": "https://www.vg.no/nyheter/i/4Eze7o/gisseldrama-paa-rettspsykiatrisk-klinikk-i-nederland?utm_medium=rss",
-          "date": "2026-12-26T00:23:50.000Z"
-        },
-        {
-          "title": "Kyiv angrepet minutter etter at våpenhvilen var over",
-          "link": "https://www.vg.no/nyheter/i/8PB862/vaapenhvilen-er-over-nytt-angrep-mot-kyiv?utm_medium=rss",
-          "date": "2026-12-25T22:41:34.000Z"
-        },
-        {
-          "title": "Skjøv mammas bil til verdens­toppen: – Helt utrolig",
-          "link": "https://www.vg.no/sport/i/3BJ1z9/henriette-jaeger-skjoev-mammas-bil-til-verdenstoppen-helt-utrolig?utm_medium=rss",
-          "date": "2026-12-25T21:38:36.000Z"
-        },
-        {
-          "title": "Mistenker russisk krenkelse av finsk luftrom",
-          "link": "https://www.vg.no/nyheter/i/6PkRno/mistenker-russisk-krenkelse-av-finsk-luftrom?utm_medium=rss",
-          "date": "2026-12-25T20:37:28.000Z"
-        },
-        {
-          "title": "Nord-Kypros får regjering som støtter gjenforening",
-          "link": "https://www.vg.no/nyheter/i/2v3xnB/nord-kypros-faar-regjering-som-stoetter-gjenforening?utm_medium=rss",
-          "date": "2026-12-25T20:02:18.000Z"
-        },
-        {
-          "title": "Forsvarer brutal barnedraps­scene",
-          "link": "https://www.vg.no/rampelys/i/GPaOkJ/forsvarer-brutal-barnedrapsscene-i-the-further-mis-adventures-of-cliff-booth?utm_medium=rss",
-          "date": "2026-12-25T19:15:36.000Z"
-        },
-        {
-          "title": "«Året med kongefamilien»: – Som å se «Grevinnen og hovmesteren»",
-          "link": "https://www.vg.no/rampelys/i/dJm9KB/kongehusekspertene-om-aaret-med-kongefamilien-same-procedure?utm_medium=rss",
-          "date": "2026-12-25T19:12:59.000Z"
-        },
-        {
-          "title": "United-slakt: - Har det noen gang eksistert et dårligere fotballag?",
-          "link": "https://www.vg.no/sport/i/Vx1w03/manchester-united-i-krise-verdens-femte-dyreste-spillerstall-ligger-sist-i-premier-league?utm_medium=rss",
-          "date": "2026-12-25T18:55:14.000Z"
         }
       ]
     },
@@ -217,6 +217,56 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Is Wall Street too bullish for 2027?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-too-bullish-2027-162121059.html?.tsrc=rss",
+          "date": "2026-12-26T16:21:21.000Z"
+        },
+        {
+          "title": "Why MP Materials Stock Soared Nearly 20% This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2026/12/26/why-mp-materials-stock-soared-nearly-20-this-week/?.tsrc=rss",
+          "date": "2026-12-26T16:12:31.000Z"
+        },
+        {
+          "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+          "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+          "date": "2026-12-26T15:08:29.000Z"
+        },
+        {
+          "title": "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
+          "link": "https://www.fool.com/investing/2026/12/26/will-stock-market-crash-under-donald-trump-in-2027-history-weighs-in-with-unpleasant-answer/?.tsrc=rss",
+          "date": "2026-12-26T14:21:02.000Z"
+        },
+        {
+          "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
+          "link": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/?.tsrc=rss",
+          "date": "2026-12-26T13:18:28.000Z"
+        },
+        {
+          "title": "Are the Bonds in Your Portfolio Still Up to the Job, Or Could They Use Some Help?",
+          "link": "https://www.kiplinger.com/investing/bonds/are-the-bonds-in-your-portfolio-still-up-to-the-job?.tsrc=rss",
+          "date": "2026-12-26T13:00:00.000Z"
+        },
+        {
+          "title": "Here's How Many Shares of Target You'd Need for $1,000 in Yearly Dividends",
+          "link": "https://www.fool.com/investing/2026/12/26/heres-how-many-shares-of-target-youd-need-for-1000-in-yearly-dividends/?.tsrc=rss",
+          "date": "2026-12-26T12:36:01.000Z"
+        },
+        {
+          "title": "Playing the \"Dogs of the Dow\" Strategy in 2027? You'll Need a Turnaround in this 5%-Yielding Iconic Brand.",
+          "link": "https://www.fool.com/investing/2026/12/26/playing-the-dogs-of-the-dow-strategy-in-2027-you-ll-need-a-turnaround-in-this-5-yielding-iconic-brand/?.tsrc=rss",
+          "date": "2026-12-26T12:20:02.000Z"
+        },
+        {
+          "title": "Should You Sell Apple Stock Like Warren Buffett Did?",
+          "link": "https://www.fool.com/investing/2026/12/26/should-you-sell-apple-stock-like-warren-buffett-did/?.tsrc=rss",
+          "date": "2026-12-26T11:47:02.000Z"
+        },
+        {
+          "title": "The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.",
+          "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-flashing-4-warning-signs-at-once-here-s-how-i-d-invest-usd1-000-right-now/?.tsrc=rss",
+          "date": "2026-12-26T11:36:02.000Z"
+        },
         {
           "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
           "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next/?.tsrc=rss",
@@ -261,46 +311,6 @@
           "title": "Serapha Bio (AATD), What Is Behind The Fresh Attention?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/serapha-bio-aatd-behind-fresh-050850045.html?.tsrc=rss",
           "date": "2026-12-26T05:08:50.000Z"
-        },
-        {
-          "title": "Viking Therapeutics (VKTX) Shares Moved, What Is Driving Attention Now?",
-          "link": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-vktx-shares-moved-030854845.html?.tsrc=rss",
-          "date": "2026-12-26T03:08:54.000Z"
-        },
-        {
-          "title": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
-          "link": "https://www.fool.com/investing/2026/12/25/if-a-crash-hits-the-stock-market-history-says-what-panic-selling-usually-costs/?.tsrc=rss",
-          "date": "2026-12-26T03:03:01.000Z"
-        },
-        {
-          "title": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
-          "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
-          "date": "2026-12-25T23:50:01.000Z"
-        },
-        {
-          "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-          "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
-          "date": "2026-12-25T22:25:01.000Z"
-        },
-        {
-          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
-          "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
-          "date": "2026-12-25T21:02:45.000Z"
-        },
-        {
-          "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-          "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
-          "date": "2026-12-25T20:32:44.000Z"
-        },
-        {
-          "title": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
-          "link": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/?.tsrc=rss",
-          "date": "2026-12-25T20:17:00.000Z"
-        },
-        {
-          "title": "Nobody Brags About Owning a Trash Company, but Waste Management Turned $1,000 Into More Than $3,500 in a Decade",
-          "link": "https://247wallst.com/investing/2026/12/25/nobody-brags-about-owning-a-trash-company-but-waste-management-turned-1000-into-more-than-3500-in-a-decade/?.tsrc=rss",
-          "date": "2026-12-25T20:05:30.000Z"
         }
       ]
     },
