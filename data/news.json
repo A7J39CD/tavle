@@ -1,10 +1,60 @@
 {
-  "updated": "2026-12-27T12:05:44.792Z",
+  "updated": "2026-12-27T18:01:19.990Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Vil ha mer ramp blant ungdom: – Både sunt og fornuftig",
+          "link": "https://www.nrk.no/artikkel/vil-ha-mer-ramp-blant-ungdom-bade-sunt-og-fornuftig-1535587",
+          "date": "2026-12-27T16:42:45.000Z"
+        },
+        {
+          "title": "Røykutvikling på ferje på Ibestad",
+          "link": "https://www.nrk.no/artikkel/roykutvikling-pa-ferje-pa-ibestad-1537026",
+          "date": "2026-12-27T15:21:32.000Z"
+        },
+        {
+          "title": "Tog evakuert i Danmark",
+          "link": "https://www.nrk.no/artikkel/tog-evakuert-i-danmark-1537019",
+          "date": "2026-12-27T14:15:11.000Z"
+        },
+        {
+          "title": "Sendte stikk til storfavoritten etter VM-bragden",
+          "link": "https://www.nrk.no/artikkel/sendte-stikk-til-storfavoritten-etter-vm-bragden-1536992",
+          "date": "2026-12-27T14:07:46.000Z"
+        },
+        {
+          "title": "Dukket opp med livvakt i VM: – Vi ba spesielt om det",
+          "link": "https://www.nrk.no/sport/carlsen-ristet-pa-hodet_-_-det-er-litt-overraskende-1.18098521",
+          "date": "2026-12-27T13:19:27.000Z"
+        },
+        {
+          "title": "Ishockeytalentet Casper Kjølmoen fortsatt på sykehus etter alvorlig nakkeskade: – Tilstanden hans er stabil",
+          "link": "https://www.nrk.no/artikkel/ishockeytalentet-casper-kjolmoen-fortsatt-pa-sykehus-etter-alvorlig-nakkeskade-tilstanden-hans-er-stabil-1537013",
+          "date": "2026-12-27T12:07:53.000Z"
+        },
+        {
+          "title": "Israel har angrepet Libanon to ganger det siste døgnet",
+          "link": "https://www.nrk.no/artikkel/israel-har-angrepet-libanon-to-ganger-det-siste-dognet-1537008",
+          "date": "2026-12-27T12:07:18.000Z"
+        },
+        {
+          "title": "«Forræder»-profilen sier nei til «alt»: – Vil gjerne provosere",
+          "link": "https://www.nrk.no/artikkel/forrader-profilen-sier-nei-til-alt-vil-gjerne-provosere-1536965",
+          "date": "2026-12-27T10:44:26.000Z"
+        },
+        {
+          "title": "Datasenter vil bygge eget gasskraftverk: – Vi har be­ta­lings­vil­li­ge kun­der",
+          "link": "https://www.nrk.no/artikkel/datasenter-vil-bygge-eget-gasskraftverk-vi-har-betalingsvillige-kunder-1536098",
+          "date": "2026-12-27T10:38:32.000Z"
+        },
+        {
+          "title": "Bil hamna i fjorden i Sogn – alvorleg tilstand for ein person",
+          "link": "https://www.nrk.no/artikkel/bil-hamna-i-fjorden-i-sogn-alvorleg-tilstand-for-ein-person-1537009",
+          "date": "2026-12-27T10:27:29.000Z"
+        },
         {
           "title": "To skutt og drept i Stockholm",
           "link": "https://www.nrk.no/artikkel/to-skutt-og-drept-i-stockholm-1536996",
@@ -54,66 +104,90 @@
           "title": "E-sjefen: – Russland blir farligere",
           "link": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834",
           "date": "2026-12-26T18:40:42.000Z"
-        },
-        {
-          "title": "Reagerte sterkt på drone i VM: – Dummaste eg har vore med på",
-          "link": "https://www.nrk.no/artikkel/reagerte-sterkt-pa-drone-i-vm-dummaste-eg-har-vore-med-pa-1536983",
-          "date": "2026-12-26T17:51:17.000Z"
-        },
-        {
-          "title": "– Vi ser teikn på at Russland har rota det til",
-          "link": "https://www.nrk.no/artikkel/vi-ser-teikn-pa-at-russland-har-rota-det-til-1536982",
-          "date": "2026-12-26T16:48:21.000Z"
-        },
-        {
-          "title": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
-          "link": "https://www.nrk.no/artikkel/politiet-banket-pa-doren-med-julegave-fikk-20000-kroner-i-bot-1536950",
-          "date": "2026-12-26T16:08:47.000Z"
-        },
-        {
-          "title": "Båt med fire personer om bord kantret i Trøndelag",
-          "link": "https://www.nrk.no/artikkel/bat-med-fire-personer-om-bord-kantret-i-trondelag-1536978",
-          "date": "2026-12-26T15:29:48.000Z"
-        },
-        {
-          "title": "En person frigjort etter frontkollisjon",
-          "link": "https://www.nrk.no/artikkel/en-person-frigjort-etter-frontkollisjon-1536977",
-          "date": "2026-12-26T14:55:35.000Z"
-        },
-        {
-          "title": "Fant hestehov på årets mørkeste dag: – Det her er jo helt feil",
-          "link": "https://www.nrk.no/artikkel/fant-hestehov-pa-arets-morkeste-dag-det-her-er-jo-helt-feil-1536933",
-          "date": "2026-12-26T14:21:27.000Z"
-        },
-        {
-          "title": "Nytt bunadsbrekk på Gjøvik",
-          "link": "https://www.nrk.no/artikkel/nytt-bunadsbrekk-pa-gjovik-1536969",
-          "date": "2026-12-26T11:58:49.000Z"
-        },
-        {
-          "title": "Brøytebil av veien – politiet advarer",
-          "link": "https://www.nrk.no/artikkel/broytebil-av-veien-politiet-advarer-1536973",
-          "date": "2026-12-26T11:47:30.000Z"
-        },
-        {
-          "title": "Dette får NRK-eksperten til å frese: – Patetisk og pinlig",
-          "link": "https://www.nrk.no/sport/innrommer-sykdomstrobbel-tross-drommestart_-_-jeg-har-vaert-sliten-1.18098398",
-          "date": "2026-12-26T11:39:10.000Z"
-        },
-        {
-          "title": "Kvinneleg matbod greip inn og stoppa mogleg partnarvald",
-          "link": "https://www.nrk.no/artikkel/kvinneleg-matbod-greip-inn-og-stoppa-mogleg-partnarvald-1536963",
-          "date": "2026-12-26T09:51:21.000Z"
         }
-      ],
-      "error": "HTTP 429"
+      ]
     },
     {
       "id": "vg",
       "name": "VG",
       "items": [
         {
-          "title": "Hockeytalentet Casper (18) fortsatt innlagt etter skrekktakling: – Viser små tegn til fremgang",
+          "title": "Tolv drept i nye russiske angrep i Ukraina",
+          "link": "https://www.vg.no/nyheter/i/R1y7yr/tolv-drept-i-nye-russiske-angrep-i-ukraina?utm_medium=rss",
+          "date": "2026-12-27T17:29:48.000Z"
+        },
+        {
+          "title": "Hilary Swank (52) har født sitt tredje barn",
+          "link": "https://www.vg.no/rampelys/i/0v4de2/hilary-swank-har-blitt-mor-igjen-som-52-aaring?utm_medium=rss",
+          "date": "2026-12-27T16:48:52.000Z"
+        },
+        {
+          "title": "Junior-VM i ishockey: Sveits-Norge",
+          "link": "https://tv.vg.no/video/421173/sveits-norge?utm_medium=rss",
+          "date": "2026-12-27T16:27:37.000Z"
+        },
+        {
+          "title": "Magnus Carlsen reddet remis i siste parti – deler ledelsen i hurtigsjakk-VM",
+          "link": "https://www.vg.no/sport/i/0v48EG/magnus-carlsen-reddet-remis-i-siste-parti-deler-ledelsen-i-hurtigsjakk-vm?utm_medium=rss",
+          "date": "2026-12-27T16:14:56.000Z"
+        },
+        {
+          "title": "Pedro-hattrick i Chelsea-seier: – Jeg er tilbake",
+          "link": "https://www.vg.no/sport/i/Lo1RpP/pedro-tilbake-med-hat-trick-i-chelsea-seier?utm_medium=rss",
+          "date": "2026-12-27T15:55:49.000Z"
+        },
+        {
+          "title": "Sykehjem evakuert i Trondheim – mye røyk på stedet",
+          "link": "https://www.vg.no/nyheter/i/kM3V49/brann-i-sykehjem-paa-tiller-i-trondheim?utm_medium=rss",
+          "date": "2026-12-27T15:26:18.000Z"
+        },
+        {
+          "title": "Dekker med sensasjonell seier: – Noen må stoppe meg",
+          "link": "https://www.vg.no/sport/i/2v3zQv/cor-dekker-slo-kevin-doets-i-dart-vm?utm_medium=rss",
+          "date": "2026-12-27T15:23:37.000Z"
+        },
+        {
+          "title": "Brann på ferge i Ibestad",
+          "link": "https://www.vg.no/nyheter/i/g30lgL/brann-paa-ferge-i-ibestad?utm_medium=rss",
+          "date": "2026-12-27T15:23:34.000Z"
+        },
+        {
+          "title": "ADHD-bølge forklares med for få diagnoser tidligere",
+          "link": "https://www.vg.no/helse/i/Ebprz3/forskere-adhd-og-autisme-kan-vaere-historisk-underdiagnostisert?utm_medium=rss",
+          "date": "2026-12-27T15:10:11.000Z"
+        },
+        {
+          "title": "Mann angrep buss med jernstang: – Skremmende",
+          "link": "https://www.vg.no/nyheter/i/3B60rM/fredrikstad-bilfoerer-skal-ha-knust-bussrute-med-jernstang?utm_medium=rss",
+          "date": "2026-12-27T14:50:50.000Z"
+        },
+        {
+          "title": "Stor pågang på legevaktene: Har ventet i over et døgn",
+          "link": "https://www.vg.no/nyheter/i/ezPgvK/legevaktene-har-stor-paagang-i-julen?utm_medium=rss",
+          "date": "2026-12-27T14:32:25.000Z"
+        },
+        {
+          "title": "Nyttårsforsett om å løpe: Unngå denne tabben",
+          "link": "https://www.vg.no/forbruker/i/yz7vEr/loepecoach-desiree-andersen-gir-raad-til-nybegynnere?utm_medium=rss",
+          "date": "2026-12-27T13:48:48.000Z"
+        },
+        {
+          "title": "Siktet for drapsforsøk etter knivstikking i Nannestad",
+          "link": "https://www.vg.no/nyheter/i/vkO2R5/siktet-for-drapsforsoek-etter-knivstikking-i-nannestad?utm_medium=rss",
+          "date": "2026-12-27T12:50:17.000Z"
+        },
+        {
+          "title": "Datainnbrudd hos DNB: – Tar hendelsen svært alvorlig",
+          "link": "https://www.vg.no/nyheter/i/Br39a9/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig?utm_medium=rss",
+          "date": "2026-12-27T12:31:27.000Z"
+        },
+        {
+          "title": "Influencer Stina Bakken er gravid igjen",
+          "link": "https://www.vg.no/rampelys/i/bkzxPg/influencer-stina-bakken-er-gravid-igjen?utm_medium=rss",
+          "date": "2026-12-27T12:16:00.000Z"
+        },
+        {
+          "title": "Ishockeytalentet Casper Kjølmoen (18) alvorlig skadet etter skrekktakling: – Viser små tegn til fremgang",
           "link": "https://www.vg.no/sport/i/nLw77J/hockeytalent-til-sykehus-vi-krysser-det-vi-har?utm_medium=rss",
           "date": "2026-12-27T12:02:47.000Z"
         },
@@ -136,81 +210,6 @@
           "title": "Slind står over Tour de Ski",
           "link": "https://www.vg.no/sport/i/Oy3d9E/astrid-oeyre-slind-dropper-tour-de-ski?utm_medium=rss",
           "date": "2026-12-27T10:44:24.000Z"
-        },
-        {
-          "title": "Sykkelulykke i Frogn",
-          "link": "https://www.vg.no/nyheter/i/WmqMKK/alvorlig-trafikkulykke-i-frogn-luftambulanse-paa-vei?utm_medium=rss",
-          "date": "2026-12-27T10:30:36.000Z"
-        },
-        {
-          "title": "Før VM-sensasjonens største kamp: – En ære å representere Norge",
-          "link": "https://www.vg.no/sport/i/0v472o/dart-sensasjonen-cor-dekker-39-en-aere-aa-representere-norge?utm_medium=rss",
-          "date": "2026-12-27T09:17:11.000Z"
-        },
-        {
-          "title": "Nye barselråd: Agnes (36) skjønte at noe var galt",
-          "link": "https://www.vg.no/forbruker/i/Pv3lQb/barsel-tobarnsmor-agnes-stueflaten-vil-ha-bedre-oppfoelging?utm_medium=rss",
-          "date": "2026-12-27T08:55:10.000Z"
-        },
-        {
-          "title": "Rykket ut til feststøy – fant bål i stua",
-          "link": "https://www.vg.no/nyheter/i/Qrxz2R/rykket-ut-til-feststoey-fant-baal-i-stua?utm_medium=rss",
-          "date": "2026-12-27T08:33:43.000Z"
-        },
-        {
-          "title": "Skal du bytte julegaven? Her er ekspertenes råd",
-          "link": "https://www.vg.no/nyheter/i/Xo613o/skal-du-bytte-julegaven-her-er-ekspertenes-raad?utm_medium=rss",
-          "date": "2026-12-27T08:05:34.000Z"
-        },
-        {
-          "title": "3. juledag er julens verste dag for bilskader",
-          "link": "https://www.vg.no/nyheter/i/GPQRKB/3-juledag-er-julens-verste-dag-for-bilskader?utm_medium=rss",
-          "date": "2026-12-27T07:14:38.000Z"
-        },
-        {
-          "title": "– Trump ser på oss som avskum",
-          "link": "https://www.vg.no/nyheter/i/j3Boon/trump-ser-paa-oss-som-avskum?utm_medium=rss",
-          "date": "2026-12-27T06:51:27.000Z"
-        },
-        {
-          "title": "Hizbollah bekrefter at gruppens militære stabssjef er drept i israelsk angrep",
-          "link": "https://www.vg.no/nyheter/i/3B60o0/hizbollah-bekrefter-at-gruppens-militaere-stabssjef-er-drept-i-israelsk-angrep?utm_medium=rss",
-          "date": "2026-12-27T06:13:55.000Z"
-        },
-        {
-          "title": "To pågrepet etter dobbeltdrap i Stockholm",
-          "link": "https://www.vg.no/nyheter/i/j3z2rb/to-skutt-og-drept-i-stockholm?utm_medium=rss",
-          "date": "2026-12-27T05:26:24.000Z"
-        },
-        {
-          "title": "Østbergs tydelige beskjed: – De beste må være der",
-          "link": "https://www.vg.no/sport/i/9BEVGl/ingvild-flugstad-oestbergs-tydelige-beskjed-de-beste-maa-vaere-der?utm_medium=rss",
-          "date": "2026-12-27T05:08:14.000Z"
-        },
-        {
-          "title": "Politiet: Påkjørsel i Oslo – sjåfør stakk av",
-          "link": "https://www.vg.no/nyheter/i/M51GEr/paakjoersel-i-oslo-sjaafoer-stakk-av?utm_medium=rss",
-          "date": "2026-12-27T03:45:34.000Z"
-        },
-        {
-          "title": "Eisenkot: – Heller bensin på bålet",
-          "link": "https://www.vg.no/nyheter/i/oM629K/eisenkot-etter-protestvolden-fyrer-opp-under-ilden?utm_medium=rss",
-          "date": "2026-12-27T03:41:08.000Z"
-        },
-        {
-          "title": "Minst ni døde i trengsel før rapkonsert i Kamerun",
-          "link": "https://www.vg.no/nyheter/i/R1y0ox/minst-ni-doede-i-trengsel-foer-rapkonsert-i-kamerun?utm_medium=rss",
-          "date": "2026-12-27T03:20:14.000Z"
-        },
-        {
-          "title": "Kiefer Sutherland unngår tiltale",
-          "link": "https://www.vg.no/rampelys/i/pMp2nw/kiefer-sutherland-unngaar-alvorlig-tiltale-etter-sjaafoerbraak?utm_medium=rss",
-          "date": "2026-12-27T02:27:25.000Z"
-        },
-        {
-          "title": "Fraktet med rednings­helikopter etter trafikk­ulykke i Nordland",
-          "link": "https://www.vg.no/nyheter/i/aGW9j2/redningshelikopter-paa-vei-etter-trafikkulykke-i-nordland?utm_medium=rss",
-          "date": "2026-12-27T01:30:25.000Z"
         }
       ]
     },
@@ -218,6 +217,71 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+          "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
+          "date": "2026-12-27T17:34:58.000Z"
+        },
+        {
+          "title": "Will the Stock Market Crash in 2027? What History Says.",
+          "link": "https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/?.tsrc=rss",
+          "date": "2026-12-27T17:05:01.000Z"
+        },
+        {
+          "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-picks-top-u-165626159.html?.tsrc=rss",
+          "date": "2026-12-27T16:56:26.000Z"
+        },
+        {
+          "title": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market",
+          "link": "https://www.fool.com/investing/2026/12/27/if-the-stock-market-crashes-history-says-how-much-worse-it-usually-gets-after-wall-street-calls-it-a-bear-market/?.tsrc=rss",
+          "date": "2026-12-27T16:13:02.000Z"
+        },
+        {
+          "title": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom",
+          "link": "https://247wallst.com/investing/2026/12/27/prediction-nvidias-next-growth-chapter-could-be-bigger-than-its-first-ai-boom/?.tsrc=rss",
+          "date": "2026-12-27T16:04:57.000Z"
+        },
+        {
+          "title": "The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027?",
+          "link": "https://www.fool.com/investing/2026/12/27/the-best-performing-ai-stocks-of-2026-were-memory-stocks-are-they-buys-for-2027/?.tsrc=rss",
+          "date": "2026-12-27T15:20:02.000Z"
+        },
+        {
+          "title": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
+          "link": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
+          "date": "2026-12-27T15:07:00.000Z"
+        },
+        {
+          "title": "Paying Allstate Every Month Was One Option. Owning the Stock Turned $1,000 Into More Than $4,000 in a Decade",
+          "link": "https://247wallst.com/investing/2026/12/27/paying-allstate-every-month-was-one-option-owning-the-stock-turned-1000-into-more-than-4000-in-a-decade/?.tsrc=rss",
+          "date": "2026-12-27T14:34:07.000Z"
+        },
+        {
+          "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
+          "link": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html?.tsrc=rss",
+          "date": "2026-12-27T14:00:00.000Z"
+        },
+        {
+          "title": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why.",
+          "link": "https://www.fool.com/investing/2026/12/27/billionaire-bill-ackman-s-largest-outside-holding-is-uber-stock-here-s-why/?.tsrc=rss",
+          "date": "2026-12-27T13:50:02.000Z"
+        },
+        {
+          "title": "AI, Inflation and Politics Shape Wall Street's Outlook",
+          "link": "https://finance.yahoo.com/video/ai-inflation-politics-shape-wall-133842881.html?.tsrc=rss",
+          "date": "2026-12-27T13:38:42.000Z"
+        },
+        {
+          "title": "Are Growth Stocks Suddenly \"Historically\" Cheap? This Fidelity Expert Thinks So.",
+          "link": "https://www.fool.com/investing/2026/12/27/are-growth-stocks-suddenly-historically-cheap-this-fidelity-expert-thinks-so/?.tsrc=rss",
+          "date": "2026-12-27T13:35:02.000Z"
+        },
+        {
+          "title": "AbbVie is up 28% in 2026, with 24 Buys and 1 Sell. Here’s Where The Stock is Headed.",
+          "link": "https://247wallst.com/investing/2026/12/27/abbvie-is-up-28-in-2026-with-24-buys-and-1-sell/?.tsrc=rss",
+          "date": "2026-12-27T13:33:50.000Z"
+        },
         {
           "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
           "link": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-2027-trap-could-be-hiding-behind-the-sp-500-rally-120000644.html?.tsrc=rss",
@@ -244,79 +308,14 @@
           "date": "2026-12-27T09:24:02.000Z"
         },
         {
-          "title": "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
-          "link": "https://www.fool.com/investing/2026/12/27/warren-buffett-wrote-if-you-wait-for-the-robins-spring-will-be-over-history-says-when-the-stock-market-usually-bottoms-in-a-recession/?.tsrc=rss",
-          "date": "2026-12-27T06:03:01.000Z"
+          "title": "Is Pinnacle West Capital Stock Outperforming the Nasdaq?",
+          "link": "https://www.barchart.com/story/news/9445487/is-pinnacle-west-capital-stock-outperforming-the-nasdaq?.tsrc=rss",
+          "date": "2026-12-27T08:24:10.000Z"
         },
         {
-          "title": "Is F5 Stock Outperforming the S&P 500?",
-          "link": "https://www.barchart.com/story/news/9445188/is-f5-stock-outperforming-the-s-p-500?.tsrc=rss",
-          "date": "2026-12-27T04:48:57.000Z"
-        },
-        {
-          "title": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
-          "link": "https://www.fool.com/investing/2026/12/26/should-you-buy-vanguard-s-s-and-p-500-etf-now-or-wait-for-another-drop/?.tsrc=rss",
-          "date": "2026-12-27T01:54:01.000Z"
-        },
-        {
-          "title": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next.",
-          "link": "https://www.fool.com/investing/2026/12/26/stocks-have-plunged-in-december-heres-what-long-term-investors-should-do-next/?.tsrc=rss",
-          "date": "2026-12-27T01:20:03.000Z"
-        },
-        {
-          "title": "Why FuelCell Energy Stock Slid 12.9% This Week",
-          "link": "https://www.fool.com/coverage/market-movers/2026/12/26/why-fuelcell-energy-stock-slid-12-9-this-week/?.tsrc=rss",
-          "date": "2026-12-27T01:03:36.000Z"
-        },
-        {
-          "title": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
-          "link": "https://www.fool.com/investing/2026/12/26/prediction-anthropic-stock-will-underperform-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss",
-          "date": "2026-12-27T00:53:02.000Z"
-        },
-        {
-          "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
-          "link": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
-          "date": "2026-12-26T23:07:02.000Z"
-        },
-        {
-          "title": "Whirlpool Paid Dividends for Most of the Past Decade and Still Shrank $1,000 to Less Than $200",
-          "link": "https://247wallst.com/investing/2026/12/26/whirlpool-paid-dividends-for-most-of-the-past-decade-and-still-shrank-1000-to-less-than-200/?.tsrc=rss",
-          "date": "2026-12-26T21:05:45.000Z"
-        },
-        {
-          "title": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week",
-          "link": "https://www.fool.com/coverage/market-movers/2026/12/26/why-energy-fuels-stock-rocketed-14-2-higher-this-week/?.tsrc=rss",
-          "date": "2026-12-26T21:05:24.000Z"
-        },
-        {
-          "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
-          "link": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss",
-          "date": "2026-12-26T20:50:02.000Z"
-        },
-        {
-          "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
-          "link": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss",
-          "date": "2026-12-26T20:05:02.000Z"
-        },
-        {
-          "title": "Why USA Rare Earth Stock Surged 19.7% This Week",
-          "link": "https://www.fool.com/coverage/market-movers/2026/12/26/why-usa-rare-earth-stock-surged-19-7-this-week/?.tsrc=rss",
-          "date": "2026-12-26T19:28:39.000Z"
-        },
-        {
-          "title": "Oracle's tempting stock price hides $5 billion question",
-          "link": "https://www.thestreet.com/investing/stocks/oracles-tempting-stock-price-hides-5-billion-question?.tsrc=rss",
-          "date": "2026-12-26T19:09:13.000Z"
-        },
-        {
-          "title": "Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Says Every Investor Should Do Now.",
-          "link": "https://www.fool.com/investing/2026/12/26/prediction-a-bear-market-is-coming-heres-what-100-years-of-market-history-says-every-investor-should-do-now/?.tsrc=rss",
-          "date": "2026-12-26T18:05:02.000Z"
-        },
-        {
-          "title": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
-          "link": "https://www.fool.com/investing/2026/12/26/donald-trump-is-about-to-face-a-divided-washington-here-s-what-history-says-could-happen-to-the-s-and-p-500-in-2027/?.tsrc=rss",
-          "date": "2026-12-26T17:50:02.000Z"
+          "title": "Is Expand Energy Stock Underperforming the Nasdaq?",
+          "link": "https://www.barchart.com/story/news/9445429/is-expand-energy-stock-underperforming-the-nasdaq?.tsrc=rss",
+          "date": "2026-12-27T07:40:13.000Z"
         }
       ]
     },
@@ -324,6 +323,16 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+          "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+          "date": "2026-12-27T16:49:00.000Z"
+        },
+        {
+          "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
+          "link": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main",
+          "date": "2026-12-27T12:18:00.000Z"
+        },
         {
           "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
           "link": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
@@ -413,16 +422,6 @@
           "title": "Four Charts That Defined Investing This Year",
           "link": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main",
           "date": "2026-12-24T11:21:00.000Z"
-        },
-        {
-          "title": "FTSE 100 Set for Sixth Straight Year of Gains",
-          "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
-          "date": "2026-12-24T11:15:00.000Z"
-        },
-        {
-          "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
-          "link": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
-          "date": "2026-12-24T10:44:00.000Z"
         }
       ]
     }
