@@ -1,10 +1,45 @@
 {
-  "updated": "2026-12-27T18:01:19.990Z",
+  "updated": "2026-12-27T22:11:18.768Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Støtten til vindkraft går ned",
+          "link": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
+          "date": "2026-12-27T21:04:24.000Z"
+        },
+        {
+          "title": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
+          "link": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463",
+          "date": "2026-12-27T20:37:23.000Z"
+        },
+        {
+          "title": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
+          "link": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816",
+          "date": "2026-12-27T20:04:48.000Z"
+        },
+        {
+          "title": "Ny studie: Kvar femte bilførar i alvorlege ulykker er ruspåverka",
+          "link": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479",
+          "date": "2026-12-27T18:38:34.000Z"
+        },
+        {
+          "title": "Prøver å løse mysteriet bak Nordens største gravhaug",
+          "link": "https://www.nrk.no/artikkel/prover-a-lose-mysteriet-bak-nordens-storste-gravhaug-1535761",
+          "date": "2026-12-27T18:36:29.000Z"
+        },
+        {
+          "title": "Arsenal snublet mot bunnlag – lekker Ødegaard-assist",
+          "link": "https://www.nrk.no/artikkel/arsenal-snublet-mot-bunnlag-lekker-odegaard-assist-1537028",
+          "date": "2026-12-27T18:23:22.000Z"
+        },
+        {
+          "title": "– Det er så vidt det er nok snø, men det går bra",
+          "link": "https://www.nrk.no/artikkel/det-er-sa-vidt-det-er-nok-sno-men-det-gar-bra-1536769",
+          "date": "2026-12-27T18:12:36.000Z"
+        },
         {
           "title": "Vil ha mer ramp blant ungdom: – Både sunt og fornuftig",
           "link": "https://www.nrk.no/artikkel/vil-ha-mer-ramp-blant-ungdom-bade-sunt-og-fornuftig-1535587",
@@ -69,41 +104,6 @@
           "title": "Massedrap i Florida: – Heilt mogleg å unngå",
           "link": "https://www.nrk.no/artikkel/massedrap-i-florida-heilt-mogleg-a-unnga-1536994",
           "date": "2026-12-27T00:51:07.000Z"
-        },
-        {
-          "title": "Demonstrasjonar mot Israels nye regjering",
-          "link": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
-          "date": "2026-12-26T23:31:05.000Z"
-        },
-        {
-          "title": "Kommentar: Russland og Ukraina uenige om når Jesus ble født",
-          "link": "https://www.nrk.no/artikkel/russland-og-ukraina-uenige-om-nar-jesus-ble-fodt-1536239",
-          "date": "2026-12-26T21:07:04.000Z"
-        },
-        {
-          "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
-          "link": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479",
-          "date": "2026-12-26T20:33:33.000Z"
-        },
-        {
-          "title": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
-          "link": "https://www.nrk.no/artikkel/kong-haakon-om-kronprinsesse-ingrid-alexandra-stolt-av-henne-1536069",
-          "date": "2026-12-26T20:06:21.000Z"
-        },
-        {
-          "title": "Haaland brøt barriere med ny scoring: – Nådeløs",
-          "link": "https://www.nrk.no/artikkel/haaland-brot-barriere-med-ny-scoring-nadelos-1536985",
-          "date": "2026-12-26T19:24:05.000Z"
-        },
-        {
-          "title": "Karateroboten gjekk verda rundt",
-          "link": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987",
-          "date": "2026-12-26T19:09:44.000Z"
-        },
-        {
-          "title": "E-sjefen: – Russland blir farligere",
-          "link": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834",
-          "date": "2026-12-26T18:40:42.000Z"
         }
       ]
     },
@@ -111,6 +111,71 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Advarer om glatt føre: – Aldri opplevd maken",
+          "link": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld?utm_medium=rss",
+          "date": "2026-12-27T22:00:02.000Z"
+        },
+        {
+          "title": "Frank Ocean overrasker med ny låt",
+          "link": "https://www.vg.no/rampelys/i/Br3Pbv/frank-ocean-overrasker-med-ny-laat?utm_medium=rss",
+          "date": "2026-12-27T21:58:56.000Z"
+        },
+        {
+          "title": "Trump snur om ny lov: – Unødvendig",
+          "link": "https://www.vg.no/nyheter/i/Lo1RjJ/donald-trump-vil-ikke-signere-ny-lovgivning-mot-kina?utm_medium=rss",
+          "date": "2026-12-27T21:53:45.000Z"
+        },
+        {
+          "title": "Nyttårsaften: Disse kan bli værvinnerne",
+          "link": "https://www.vg.no/nyheter/i/JnE8e8/nyttaarsvaeret-fyrverkeriopplevelsen-i-fare?utm_medium=rss",
+          "date": "2026-12-27T21:43:10.000Z"
+        },
+        {
+          "title": "Iran: USA har bedt om direkte samtaler",
+          "link": "https://www.vg.no/nyheter/i/pMp8n6/iran-usa-har-bedt-om-direkte-samtaler?utm_medium=rss",
+          "date": "2026-12-27T21:22:57.000Z"
+        },
+        {
+          "title": "Israel drepte Hizbollah-topp: – Nok et slag",
+          "link": "https://www.vg.no/nyheter/i/9BEwvw/hizbollahs-kommandant-bilal-abu-issa-drept-i-israelsk-angrep?utm_medium=rss",
+          "date": "2026-12-27T21:17:23.000Z"
+        },
+        {
+          "title": "Casper Ruud røk for verdenseneren – ute av lukrativ stjerneturnering",
+          "link": "https://www.vg.no/sport/i/M51lPK/casper-ruud-roek-for-verdenseneren-ute-av-lukrativ-stjerneturnering?utm_medium=rss",
+          "date": "2026-12-27T21:11:03.000Z"
+        },
+        {
+          "title": "Arsenal-smell mot tabelljumboen: – Hva har skjedd?",
+          "link": "https://www.vg.no/sport/i/GPQ9xQ/arsenal-crystal-palace-i-premier-league?utm_medium=rss",
+          "date": "2026-12-27T20:52:35.000Z"
+        },
+        {
+          "title": "Studentfavoritt ligger an til å vinne i Serbia: – Det kan bli veldig stygt",
+          "link": "https://www.vg.no/nyheter/i/dJmE4w/radomir-saicic-ser-ut-til-aa-vinne-presidentvalget-i-serbia?utm_medium=rss",
+          "date": "2026-12-27T20:51:16.000Z"
+        },
+        {
+          "title": "Økende uro i Kongressen for angrep på Cuba",
+          "link": "https://www.vg.no/nyheter/i/kM3gMB/oekende-uro-i-kongressen-for-angrep-paa-cuba?utm_medium=rss",
+          "date": "2026-12-27T20:18:07.000Z"
+        },
+        {
+          "title": "Sudan beskylder Etiopia for aggresjon",
+          "link": "https://www.vg.no/nyheter/i/aGWnO5/sudan-beskylder-etiopia-for-aggresjon?utm_medium=rss",
+          "date": "2026-12-27T19:58:23.000Z"
+        },
+        {
+          "title": "To russiske fly fløy inn i norsk luftrom",
+          "link": "https://www.vg.no/nyheter/i/mM12Bp/forsvaret-bekrefter-to-russiske-krenkelser-kampflyutrykninger-mer-enn-doblet?utm_medium=rss",
+          "date": "2026-12-27T19:13:45.000Z"
+        },
+        {
+          "title": "Rashford hylles etter United-opptur: – Veldig spesiell spiller",
+          "link": "https://www.vg.no/sport/i/2v37GG/premier-league-manchester-united-knuste-nottingham-forest?utm_medium=rss",
+          "date": "2026-12-27T18:23:27.000Z"
+        },
         {
           "title": "Tolv drept i nye russiske angrep i Ukraina",
           "link": "https://www.vg.no/nyheter/i/R1y7yr/tolv-drept-i-nye-russiske-angrep-i-ukraina?utm_medium=rss",
@@ -142,74 +207,9 @@
           "date": "2026-12-27T15:26:18.000Z"
         },
         {
-          "title": "Dekker med sensasjonell seier: – Noen må stoppe meg",
+          "title": "Dekker med sensasjonell seier: – Merket at han ga opp",
           "link": "https://www.vg.no/sport/i/2v3zQv/cor-dekker-slo-kevin-doets-i-dart-vm?utm_medium=rss",
           "date": "2026-12-27T15:23:37.000Z"
-        },
-        {
-          "title": "Brann på ferge i Ibestad",
-          "link": "https://www.vg.no/nyheter/i/g30lgL/brann-paa-ferge-i-ibestad?utm_medium=rss",
-          "date": "2026-12-27T15:23:34.000Z"
-        },
-        {
-          "title": "ADHD-bølge forklares med for få diagnoser tidligere",
-          "link": "https://www.vg.no/helse/i/Ebprz3/forskere-adhd-og-autisme-kan-vaere-historisk-underdiagnostisert?utm_medium=rss",
-          "date": "2026-12-27T15:10:11.000Z"
-        },
-        {
-          "title": "Mann angrep buss med jernstang: – Skremmende",
-          "link": "https://www.vg.no/nyheter/i/3B60rM/fredrikstad-bilfoerer-skal-ha-knust-bussrute-med-jernstang?utm_medium=rss",
-          "date": "2026-12-27T14:50:50.000Z"
-        },
-        {
-          "title": "Stor pågang på legevaktene: Har ventet i over et døgn",
-          "link": "https://www.vg.no/nyheter/i/ezPgvK/legevaktene-har-stor-paagang-i-julen?utm_medium=rss",
-          "date": "2026-12-27T14:32:25.000Z"
-        },
-        {
-          "title": "Nyttårsforsett om å løpe: Unngå denne tabben",
-          "link": "https://www.vg.no/forbruker/i/yz7vEr/loepecoach-desiree-andersen-gir-raad-til-nybegynnere?utm_medium=rss",
-          "date": "2026-12-27T13:48:48.000Z"
-        },
-        {
-          "title": "Siktet for drapsforsøk etter knivstikking i Nannestad",
-          "link": "https://www.vg.no/nyheter/i/vkO2R5/siktet-for-drapsforsoek-etter-knivstikking-i-nannestad?utm_medium=rss",
-          "date": "2026-12-27T12:50:17.000Z"
-        },
-        {
-          "title": "Datainnbrudd hos DNB: – Tar hendelsen svært alvorlig",
-          "link": "https://www.vg.no/nyheter/i/Br39a9/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig?utm_medium=rss",
-          "date": "2026-12-27T12:31:27.000Z"
-        },
-        {
-          "title": "Influencer Stina Bakken er gravid igjen",
-          "link": "https://www.vg.no/rampelys/i/bkzxPg/influencer-stina-bakken-er-gravid-igjen?utm_medium=rss",
-          "date": "2026-12-27T12:16:00.000Z"
-        },
-        {
-          "title": "Ishockeytalentet Casper Kjølmoen (18) alvorlig skadet etter skrekktakling: – Viser små tegn til fremgang",
-          "link": "https://www.vg.no/sport/i/nLw77J/hockeytalent-til-sykehus-vi-krysser-det-vi-har?utm_medium=rss",
-          "date": "2026-12-27T12:02:47.000Z"
-        },
-        {
-          "title": "Brakkerigg uten vann i flere dager: – Ser helt jævlig ut",
-          "link": "https://www.vg.no/nyheter/i/0v4dxB/brakkerigg-uten-vann-i-flere-dager-ser-helt-jaevlig-ut?utm_medium=rss",
-          "date": "2026-12-27T11:41:24.000Z"
-        },
-        {
-          "title": "Mann kritisk skadet etter at bil havnet i vannet",
-          "link": "https://www.vg.no/nyheter/i/8PBMME/mann-kritisk-skadet-etter-at-bil-havnet-i-vannet?utm_medium=rss",
-          "date": "2026-12-27T11:13:32.000Z"
-        },
-        {
-          "title": "Fotballdrømmen ble et mareritt – nå drar han nytte av det",
-          "link": "https://www.vg.no/sport/i/Oy3naq/erik-arnebrott-ga-opp-fotballkarrieren-i-viking-naa-er-han-ledertalent?utm_medium=rss",
-          "date": "2026-12-27T11:12:57.000Z"
-        },
-        {
-          "title": "Slind står over Tour de Ski",
-          "link": "https://www.vg.no/sport/i/Oy3d9E/astrid-oeyre-slind-dropper-tour-de-ski?utm_medium=rss",
-          "date": "2026-12-27T10:44:24.000Z"
         }
       ]
     },
@@ -217,6 +217,61 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Will the S&P 500 End 2026 as a \"Bad\" Year, or a \"Normal\" Year? History Shows 1 Important Lesson for Investors.",
+          "link": "https://www.fool.com/investing/2026/12/27/will-the-s-and-p-500-end-2026-as-a-bad-year-or-a-normal-year-history-shows-1-important-lesson-for-investors/?.tsrc=rss",
+          "date": "2026-12-27T21:50:02.000Z"
+        },
+        {
+          "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+          "link": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2026-12-27T21:45:00.000Z"
+        },
+        {
+          "title": "3 ETFs to Buy and Hold for the Next Decade, According to Vanguard Analysts",
+          "link": "https://www.fool.com/investing/2026/12/27/3-etfs-to-buy-and-hold-for-the-next-decade-according-to-vanguard-analysts/?.tsrc=rss",
+          "date": "2026-12-27T21:21:03.000Z"
+        },
+        {
+          "title": "5 Smartest Consumer Stocks to Buy as Tech Stocks Stumble",
+          "link": "https://finance.yahoo.com/news/5-smartest-consumer-stocks-buy-191609991.html?.tsrc=rss",
+          "date": "2026-12-27T19:16:09.000Z"
+        },
+        {
+          "title": "Why Darden Restaurants, Inc. (DRI) Is One of the Best Consumer Discretionary Stocks to Buy",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-darden-restaurants-inc-dri-191557579.html?.tsrc=rss",
+          "date": "2026-12-27T19:15:57.000Z"
+        },
+        {
+          "title": "Why Keurig Dr Pepper Inc. (KDP) Could Be a Top Consumer Staples Stock for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-keurig-dr-pepper-inc-191551917.html?.tsrc=rss",
+          "date": "2026-12-27T19:15:51.000Z"
+        },
+        {
+          "title": "Why Performance Food Group Company (PFGC) Could Be a Smart Buy in an Uncertain Market",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-performance-food-group-company-191538672.html?.tsrc=rss",
+          "date": "2026-12-27T19:15:38.000Z"
+        },
+        {
+          "title": "Why Altria Group, Inc. (MO) Remains a Top Consumer Staples Stock for Income Investors",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-altria-group-inc-mo-191531406.html?.tsrc=rss",
+          "date": "2026-12-27T19:15:31.000Z"
+        },
+        {
+          "title": "Sysco Corporation (SYY): A Defensive Dividend Stock Worth Considering in a Volatile Market",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sysco-corporation-syy-defensive-dividend-191449348.html?.tsrc=rss",
+          "date": "2026-12-27T19:14:49.000Z"
+        },
+        {
+          "title": "S&P 500’s 751% shock winner backs Warren Buffett’s will rule",
+          "link": "https://www.thestreet.com/investing/stocks/sp-500-751-winner-moderna-warren-buffett-will-rule?.tsrc=rss",
+          "date": "2026-12-27T19:03:00.000Z"
+        },
+        {
+          "title": "The Great Rotation Into Old-Economy Stocks Is a Myth",
+          "link": "https://www.fool.com/investing/2026/12/27/the-great-rotation-into-old-economy-stocks-is-a-myth/?.tsrc=rss",
+          "date": "2026-12-27T18:50:02.000Z"
+        },
         {
           "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
           "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
@@ -261,61 +316,6 @@
           "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
           "link": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html?.tsrc=rss",
           "date": "2026-12-27T14:00:00.000Z"
-        },
-        {
-          "title": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why.",
-          "link": "https://www.fool.com/investing/2026/12/27/billionaire-bill-ackman-s-largest-outside-holding-is-uber-stock-here-s-why/?.tsrc=rss",
-          "date": "2026-12-27T13:50:02.000Z"
-        },
-        {
-          "title": "AI, Inflation and Politics Shape Wall Street's Outlook",
-          "link": "https://finance.yahoo.com/video/ai-inflation-politics-shape-wall-133842881.html?.tsrc=rss",
-          "date": "2026-12-27T13:38:42.000Z"
-        },
-        {
-          "title": "Are Growth Stocks Suddenly \"Historically\" Cheap? This Fidelity Expert Thinks So.",
-          "link": "https://www.fool.com/investing/2026/12/27/are-growth-stocks-suddenly-historically-cheap-this-fidelity-expert-thinks-so/?.tsrc=rss",
-          "date": "2026-12-27T13:35:02.000Z"
-        },
-        {
-          "title": "AbbVie is up 28% in 2026, with 24 Buys and 1 Sell. Here’s Where The Stock is Headed.",
-          "link": "https://247wallst.com/investing/2026/12/27/abbvie-is-up-28-in-2026-with-24-buys-and-1-sell/?.tsrc=rss",
-          "date": "2026-12-27T13:33:50.000Z"
-        },
-        {
-          "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
-          "link": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-2027-trap-could-be-hiding-behind-the-sp-500-rally-120000644.html?.tsrc=rss",
-          "date": "2026-12-27T12:00:00.000Z"
-        },
-        {
-          "title": "We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks",
-          "link": "https://www.fool.com/investing/2026/12/27/were-witnessing-stock-market-do-something-6th-time-since-january-1871-history-clear-about-whats-next-for-stocks/?.tsrc=rss",
-          "date": "2026-12-27T11:56:02.000Z"
-        },
-        {
-          "title": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
-          "link": "https://www.fool.com/investing/2026/12/27/worried-about-a-recession-2-dividend-stocks-investors-can-count-on-no-matter-what-2027-brings/?.tsrc=rss",
-          "date": "2026-12-27T11:40:02.000Z"
-        },
-        {
-          "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
-          "link": "https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/?.tsrc=rss",
-          "date": "2026-12-27T10:45:02.000Z"
-        },
-        {
-          "title": "Democrats Officially Retake the Senate and House 1 Week From Today -- but There's Arguably a Bigger Winner From the Midterm Elections",
-          "link": "https://www.fool.com/investing/2026/12/27/democrats-officially-retake-senate-and-house-1-week-from-today-arguably-bigger-winner-from-midterm-elections/?.tsrc=rss",
-          "date": "2026-12-27T09:24:02.000Z"
-        },
-        {
-          "title": "Is Pinnacle West Capital Stock Outperforming the Nasdaq?",
-          "link": "https://www.barchart.com/story/news/9445487/is-pinnacle-west-capital-stock-outperforming-the-nasdaq?.tsrc=rss",
-          "date": "2026-12-27T08:24:10.000Z"
-        },
-        {
-          "title": "Is Expand Energy Stock Underperforming the Nasdaq?",
-          "link": "https://www.barchart.com/story/news/9445429/is-expand-energy-stock-underperforming-the-nasdaq?.tsrc=rss",
-          "date": "2026-12-27T07:40:13.000Z"
         }
       ]
     },
@@ -323,6 +323,26 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+          "link": "https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
+          "date": "2026-12-27T21:42:00.000Z"
+        },
+        {
+          "title": "Opinion | How Founder CEOs Avoid Accountability",
+          "link": "https://www.wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
+          "date": "2026-12-27T21:38:00.000Z"
+        },
+        {
+          "title": "Opinion | A Proxy Adviser Conflict Exposed",
+          "link": "https://www.wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main",
+          "date": "2026-12-27T20:45:00.000Z"
+        },
+        {
+          "title": "Opinion | Rhode Island’s Pension Reform Success",
+          "link": "https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main",
+          "date": "2026-12-27T20:40:00.000Z"
+        },
         {
           "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
           "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
@@ -402,26 +422,6 @@
           "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
           "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
           "date": "2026-12-24T18:37:00.000Z"
-        },
-        {
-          "title": "Trade Truce Helps Extend Stock Rally",
-          "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
-          "date": "2026-12-24T18:21:00.000Z"
-        },
-        {
-          "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
-          "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
-          "date": "2026-12-24T16:50:00.000Z"
-        },
-        {
-          "title": "Stocks Rise After U.S., China Extend Trade Truce",
-          "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
-          "date": "2026-12-24T15:34:00.000Z"
-        },
-        {
-          "title": "Four Charts That Defined Investing This Year",
-          "link": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main",
-          "date": "2026-12-24T11:21:00.000Z"
         }
       ]
     }
