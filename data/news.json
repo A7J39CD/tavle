@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-27T22:11:18.768Z",
+  "updated": "2026-12-28T02:07:21.967Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Serbia: Studentlista erklærer seier i presidentvalget",
+          "link": "https://www.nrk.no/nyheter/serbia_-studentlista-erklaerer-seier-i-presidentvalget-1.18098591",
+          "date": "2026-12-28T01:11:05.000Z"
+        },
+        {
+          "title": "Trump snur og vil ikke signere brikkelov mot Kina",
+          "link": "https://www.nrk.no/artikkel/trump-snur-og-vil-ikke-signere-brikkelov-mot-kina-1537035",
+          "date": "2026-12-28T00:12:29.000Z"
+        },
         {
           "title": "Støtten til vindkraft går ned",
           "link": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
@@ -31,8 +41,8 @@
           "date": "2026-12-27T18:36:29.000Z"
         },
         {
-          "title": "Arsenal snublet mot bunnlag – lekker Ødegaard-assist",
-          "link": "https://www.nrk.no/artikkel/arsenal-snublet-mot-bunnlag-lekker-odegaard-assist-1537028",
+          "title": "Freste mot dommeren da Arsenal snublet: – Kan ikke forstå det",
+          "link": "https://www.nrk.no/artikkel/freste-mot-dommeren-da-arsenal-snublet-kan-ikke-forsta-det-1537028",
           "date": "2026-12-27T18:23:22.000Z"
         },
         {
@@ -56,8 +66,8 @@
           "date": "2026-12-27T14:15:11.000Z"
         },
         {
-          "title": "Sendte stikk til storfavoritten etter VM-bragden",
-          "link": "https://www.nrk.no/artikkel/sendte-stikk-til-storfavoritten-etter-vm-bragden-1536992",
+          "title": "Klar for stjernemøte: – Blåser i hvem jeg spiller mot",
+          "link": "https://www.nrk.no/artikkel/klar-for-stjernemote-blaser-i-hvem-jeg-spiller-mot-1536992",
           "date": "2026-12-27T14:07:46.000Z"
         },
         {
@@ -94,16 +104,6 @@
           "title": "To skutt og drept i Stockholm",
           "link": "https://www.nrk.no/artikkel/to-skutt-og-drept-i-stockholm-1536996",
           "date": "2026-12-27T05:34:25.000Z"
-        },
-        {
-          "title": "Cubas president: – Vi overgir oss ikke til USA",
-          "link": "https://www.nrk.no/artikkel/cubas-president-vi-overgir-oss-ikke-til-usa-1536995",
-          "date": "2026-12-27T04:59:25.000Z"
-        },
-        {
-          "title": "Massedrap i Florida: – Heilt mogleg å unngå",
-          "link": "https://www.nrk.no/artikkel/massedrap-i-florida-heilt-mogleg-a-unnga-1536994",
-          "date": "2026-12-27T00:51:07.000Z"
         }
       ]
     },
@@ -111,6 +111,21 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "U20-gutta sliter i ishockey-VM – tapte for Sveits på overtid",
+          "link": "https://www.vg.no/sport/i/yz7wba/u20-gutta-sliter-i-ishockey-vm-tapte-for-sveits-paa-overtid?utm_medium=rss",
+          "date": "2026-12-28T01:56:31.000Z"
+        },
+        {
+          "title": "Trump: USA har en sjanse til å «frigjøre Cuba»",
+          "link": "https://www.vg.no/nyheter/i/2v37Jv/trump-har-en-sjanse-til-aa-frigjoere-cuba?utm_medium=rss",
+          "date": "2026-12-28T01:36:46.000Z"
+        },
+        {
+          "title": "Ektepar dømt for drap på utleier i Luleå",
+          "link": "https://www.vg.no/nyheter/i/nLwxqa/ektepar-doemt-etter-avsloerende-opptak?utm_medium=rss",
+          "date": "2026-12-28T00:03:49.000Z"
+        },
         {
           "title": "Advarer om glatt føre: – Aldri opplevd maken",
           "link": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld?utm_medium=rss",
@@ -195,21 +210,6 @@
           "title": "Magnus Carlsen reddet remis i siste parti – deler ledelsen i hurtigsjakk-VM",
           "link": "https://www.vg.no/sport/i/0v48EG/magnus-carlsen-reddet-remis-i-siste-parti-deler-ledelsen-i-hurtigsjakk-vm?utm_medium=rss",
           "date": "2026-12-27T16:14:56.000Z"
-        },
-        {
-          "title": "Pedro-hattrick i Chelsea-seier: – Jeg er tilbake",
-          "link": "https://www.vg.no/sport/i/Lo1RpP/pedro-tilbake-med-hat-trick-i-chelsea-seier?utm_medium=rss",
-          "date": "2026-12-27T15:55:49.000Z"
-        },
-        {
-          "title": "Sykehjem evakuert i Trondheim – mye røyk på stedet",
-          "link": "https://www.vg.no/nyheter/i/kM3V49/brann-i-sykehjem-paa-tiller-i-trondheim?utm_medium=rss",
-          "date": "2026-12-27T15:26:18.000Z"
-        },
-        {
-          "title": "Dekker med sensasjonell seier: – Merket at han ga opp",
-          "link": "https://www.vg.no/sport/i/2v3zQv/cor-dekker-slo-kevin-doets-i-dart-vm?utm_medium=rss",
-          "date": "2026-12-27T15:23:37.000Z"
         }
       ]
     },
@@ -217,6 +217,36 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-trump-001202155.html?.tsrc=rss",
+          "date": "2026-12-28T00:12:02.000Z"
+        },
+        {
+          "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/27/taiwan-semiconductor-stock-has-done-the-same-thing-every-january-since-2021-history-says-what-to-expect-in-2027/?.tsrc=rss",
+          "date": "2026-12-27T23:54:02.000Z"
+        },
+        {
+          "title": "What Would Happen to Bitcoin if the U.S. Entered a Recession?",
+          "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/what-would-happen-to-bitcoin-if-the-u-s-entered-a-recession/?.tsrc=rss",
+          "date": "2026-12-27T23:37:26.000Z"
+        },
+        {
+          "title": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008",
+          "link": "https://beincrypto.com/sp-500-rebound-history-2027-catch/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2026-12-27T23:00:00.000Z"
+        },
+        {
+          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+          "link": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
+          "date": "2026-12-27T22:23:00.000Z"
+        },
+        {
+          "title": "The S&P 500 Made All Its 2026 Gains While Most Investors Slept",
+          "link": "https://beincrypto.com/sp500-overnight-gains-stock-market-2026/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2026-12-27T21:53:18.000Z"
+        },
         {
           "title": "Will the S&P 500 End 2026 as a \"Bad\" Year, or a \"Normal\" Year? History Shows 1 Important Lesson for Investors.",
           "link": "https://www.fool.com/investing/2026/12/27/will-the-s-and-p-500-end-2026-as-a-bad-year-or-a-normal-year-history-shows-1-important-lesson-for-investors/?.tsrc=rss",
@@ -273,6 +303,11 @@
           "date": "2026-12-27T18:50:02.000Z"
         },
         {
+          "title": "Fed Minutes, Santa Rally and Other Key Things to Watch this Week",
+          "link": "https://www.barchart.com/story/news/9447521/fed-minutes-santa-rally-and-other-key-things-to-watch-this-week?.tsrc=rss",
+          "date": "2026-12-27T18:00:03.000Z"
+        },
+        {
           "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
           "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
           "date": "2026-12-27T17:34:58.000Z"
@@ -281,41 +316,6 @@
           "title": "Will the Stock Market Crash in 2027? What History Says.",
           "link": "https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/?.tsrc=rss",
           "date": "2026-12-27T17:05:01.000Z"
-        },
-        {
-          "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-picks-top-u-165626159.html?.tsrc=rss",
-          "date": "2026-12-27T16:56:26.000Z"
-        },
-        {
-          "title": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market",
-          "link": "https://www.fool.com/investing/2026/12/27/if-the-stock-market-crashes-history-says-how-much-worse-it-usually-gets-after-wall-street-calls-it-a-bear-market/?.tsrc=rss",
-          "date": "2026-12-27T16:13:02.000Z"
-        },
-        {
-          "title": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom",
-          "link": "https://247wallst.com/investing/2026/12/27/prediction-nvidias-next-growth-chapter-could-be-bigger-than-its-first-ai-boom/?.tsrc=rss",
-          "date": "2026-12-27T16:04:57.000Z"
-        },
-        {
-          "title": "The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027?",
-          "link": "https://www.fool.com/investing/2026/12/27/the-best-performing-ai-stocks-of-2026-were-memory-stocks-are-they-buys-for-2027/?.tsrc=rss",
-          "date": "2026-12-27T15:20:02.000Z"
-        },
-        {
-          "title": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
-          "link": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
-          "date": "2026-12-27T15:07:00.000Z"
-        },
-        {
-          "title": "Paying Allstate Every Month Was One Option. Owning the Stock Turned $1,000 Into More Than $4,000 in a Decade",
-          "link": "https://247wallst.com/investing/2026/12/27/paying-allstate-every-month-was-one-option-owning-the-stock-turned-1000-into-more-than-4000-in-a-decade/?.tsrc=rss",
-          "date": "2026-12-27T14:34:07.000Z"
-        },
-        {
-          "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
-          "link": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html?.tsrc=rss",
-          "date": "2026-12-27T14:00:00.000Z"
         }
       ]
     },
@@ -323,6 +323,21 @@
       "id": "wsj",
       "name": "WSJ",
       "items": [
+        {
+          "title": "Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh",
+          "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+          "date": "2026-12-28T01:16:00.000Z"
+        },
+        {
+          "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
+          "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+          "date": "2026-12-28T00:29:00.000Z"
+        },
+        {
+          "title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+          "date": "2026-12-27T23:55:00.000Z"
+        },
         {
           "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
           "link": "https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
@@ -407,21 +422,6 @@
           "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
           "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
           "date": "2026-12-24T19:17:00.000Z"
-        },
-        {
-          "title": "U.S. Natural Gas Futures Settle Lower on Weather Outlook",
-          "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
-          "date": "2026-12-24T18:53:00.000Z"
-        },
-        {
-          "title": "U.S. Stocks Climb as Santa Rally Window Opens",
-          "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
-          "date": "2026-12-24T18:42:00.000Z"
-        },
-        {
-          "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
-          "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
-          "date": "2026-12-24T18:37:00.000Z"
         }
       ]
     }
