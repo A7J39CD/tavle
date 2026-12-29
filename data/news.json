@@ -1,10 +1,50 @@
 {
-  "updated": "2026-12-29T03:06:39.004Z",
+  "updated": "2026-12-29T10:50:40.352Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Ettåring døde – en person er siktet",
+          "link": "https://www.nrk.no/artikkel/ettaring-dode-en-person-er-siktet-1536689",
+          "date": "2026-12-29T09:51:07.000Z"
+        },
+        {
+          "title": "Forventa batterifabrikk – fekk datasenter",
+          "link": "https://www.nrk.no/artikkel/forventa-batterifabrikk-fekk-datasenter-1534904",
+          "date": "2026-12-29T09:50:10.000Z"
+        },
+        {
+          "title": "Oppdaget ugle i pip-a: – Den var helt skremt",
+          "link": "https://www.nrk.no/artikkel/oppdaget-ugle-i-pip-a-den-var-helt-skremt-1537090",
+          "date": "2026-12-29T08:53:49.000Z"
+        },
+        {
+          "title": "Tjente penger på Cuba-angrepet",
+          "link": "https://www.nrk.no/artikkel/tjente-penger-pa-cuba-angrepet-1537145",
+          "date": "2026-12-29T08:36:22.000Z"
+        },
+        {
+          "title": "Milliardæren Michele (67) utfordrer fotballgutta",
+          "link": "https://www.nrk.no/artikkel/milliardaren-michele-67-utfordrer-fotballgutta-1536741",
+          "date": "2026-12-29T05:59:28.000Z"
+        },
+        {
+          "title": "Håkon (33) har NM-medalje i «alt»",
+          "link": "https://www.nrk.no/artikkel/hakon-33-har-nm-medalje-i-alt-1536549",
+          "date": "2026-12-29T04:25:20.000Z"
+        },
+        {
+          "title": "Én nøtt kan ta flere år",
+          "link": "https://www.nrk.no/artikkel/en-nott-kan-ta-flere-ar-1537043",
+          "date": "2026-12-29T04:21:54.000Z"
+        },
+        {
+          "title": "Kina kritiserer USAs angrep på Cuba",
+          "link": "https://www.nrk.no/nyheter/kina-kritiserer-usas-angrep-pa-cuba-1.18098772",
+          "date": "2026-12-29T03:37:14.000Z"
+        },
         {
           "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
           "link": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
@@ -64,46 +104,6 @@
           "title": "Over 1000 var uten strøm i Østerdalen",
           "link": "https://www.nrk.no/artikkel/over-1000-var-uten-strom-i-osterdalen-1537078",
           "date": "2026-12-28T12:59:07.000Z"
-        },
-        {
-          "title": "Cubanere i Norge: – Håper ikke menneskeliv går tapt",
-          "link": "https://www.nrk.no/artikkel/cubanere-i-norge-haper-ikke-menneskeliv-gar-tapt-1537064",
-          "date": "2026-12-28T12:54:49.000Z"
-        },
-        {
-          "title": "Eide: – Ikke i tråd med folkeretten",
-          "link": "https://www.nrk.no/artikkel/eide-ikke-i-trad-med-folkeretten-1537068",
-          "date": "2026-12-28T12:39:07.000Z"
-        },
-        {
-          "title": "Barth Eide: – Ikke i tråd med folkeretten",
-          "link": "https://www.nrk.no/nyheter/barth-eide_-_-ikke-i-trad-med-folkeretten-1.18098658",
-          "date": "2026-12-28T12:33:29.000Z"
-        },
-        {
-          "title": "Satt ut av Carlsen-skrell: – Det er utrolig overraskende",
-          "link": "https://www.nrk.no/sport/ut-mot-carlsens-rivaler_-_-det-er-sa-uambisiost-1.18098636",
-          "date": "2026-12-28T12:25:13.000Z"
-        },
-        {
-          "title": "Politiet: Etterforsker om terrorsiktet gutt kan knyttes til ekstreme nettsamfunn",
-          "link": "https://www.nrk.no/artikkel/politiet-etterforsker-om-terrorsiktet-gutt-kan-knyttes-til-ekstreme-nettsamfunn-1537063",
-          "date": "2026-12-28T12:15:27.000Z"
-        },
-        {
-          "title": "Skrur opp beredskapen igjen: – Situasjonen er krevjande",
-          "link": "https://www.nrk.no/artikkel/skrur-opp-beredskapen-igjen-situasjonen-er-krevjande-1537066",
-          "date": "2026-12-28T11:35:53.000Z"
-        },
-        {
-          "title": "Juletrafikken over fjellet – her er det heilt stengt",
-          "link": "https://www.nrk.no/artikkel/juletrafikken-over-fjellet-her-er-det-heilt-stengt-1537052",
-          "date": "2026-12-28T09:46:02.000Z"
-        },
-        {
-          "title": "Cuba fordømmer USAs angrep",
-          "link": "https://www.nrk.no/nyheter/cuba-fordommer-usas-angrep-1.18098622",
-          "date": "2026-12-28T09:21:13.000Z"
         }
       ]
     },
@@ -111,6 +111,91 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Nyttårsgaven fra oven: Gult farevarsel for snø",
+          "link": "https://www.vg.no/nyheter/i/ezPQRK/vaerprognose-nyttaarsaften-2026-hvor-er-det-beste-vaeret-for-aa-se-fyrverkeri?utm_medium=rss",
+          "date": "2026-12-29T10:39:31.000Z"
+        },
+        {
+          "title": "Nå har Jens gått forbi Gro",
+          "link": "https://www.vg.no/nyheter/i/wd8lQ5/jens-stoltenberg-i-regjering-i-over-15-aar?utm_medium=rss",
+          "date": "2026-12-29T10:34:24.000Z"
+        },
+        {
+          "title": "Warholms brutale test: – Må gjøre naturstridige ting",
+          "link": "https://www.vg.no/sport/i/pMpdbW/karsten-warholms-brutale-test-maa-gjoere-naturstridige-ting?utm_medium=rss",
+          "date": "2026-12-29T10:30:00.000Z"
+        },
+        {
+          "title": "NRK: Én siktet etter at ettåring døde i Rogaland",
+          "link": "https://www.vg.no/nyheter/i/Xo6XBm/nrk-en-siktet-etter-at-ettaaring-doede-i-rogaland?utm_medium=rss",
+          "date": "2026-12-29T09:56:29.000Z"
+        },
+        {
+          "title": "Millioner av griser kan ikke snu seg – EU vil endre reglene",
+          "link": "https://www.vg.no/nyheter/i/wd8zrd/eu-vil-fjerne-fikseringsbaasene-for-purker?utm_medium=rss",
+          "date": "2026-12-29T09:46:31.000Z"
+        },
+        {
+          "title": "Kamma-profil forlater klubben",
+          "link": "https://www.vg.no/sport/i/1v7lde/kamma-profil-snorre-strand-nilsen-forlater-klubben?utm_medium=rss",
+          "date": "2026-12-29T09:02:45.000Z"
+        },
+        {
+          "title": "Hyller Trump etter angrep: – Innfrir det han lovet",
+          "link": "https://www.vg.no/nyheter/i/aGWRaa/eksilcubanere-hyller-trump-etter-usas-angrep-mot-cuba-alt-har-en-ende?utm_medium=rss",
+          "date": "2026-12-29T08:59:36.000Z"
+        },
+        {
+          "title": "Naturfotograf fulgte isbjørnen Frost i ti år – nå kommer filmen på kino",
+          "link": "https://www.vg.no/rampelys/i/kM3nBa/naturfotograf-fulgte-isbjoernen-frost-i-ti-aar-naa-kommer-filmen-paa-kino?utm_medium=rss",
+          "date": "2026-12-29T08:34:06.000Z"
+        },
+        {
+          "title": "Disse idrettskjendisene tok verden farvel med i 2026",
+          "link": "https://www.vg.no/sport/i/ezPQGy/idrettsstjerner-som-doede-i-2026?utm_medium=rss",
+          "date": "2026-12-29T07:37:08.000Z"
+        },
+        {
+          "title": "VM-profilen Julián Quiñones har mistet kona",
+          "link": "https://www.vg.no/sport/i/ezPQJM/vm-profilen-julian-quinones-har-mistet-kona?utm_medium=rss",
+          "date": "2026-12-29T06:55:41.000Z"
+        },
+        {
+          "title": "Disse kjendisene gikk ut av tiden i 2026",
+          "link": "https://www.vg.no/rampelys/i/Br3Q30/disse-kjendisene-gikk-ut-av-tiden-i-2026?utm_medium=rss",
+          "date": "2026-12-29T06:23:35.000Z"
+        },
+        {
+          "title": "Jake Paul frykter følgene etter brutalt tap: – Kan jeg fortsette med dette?",
+          "link": "https://www.vg.no/sport/i/7P5av4/frykter-foelgene-etter-brutalt-boksetap?utm_medium=rss",
+          "date": "2026-12-29T06:14:13.000Z"
+        },
+        {
+          "title": "Tirsdag 29. desember: Dette har skjedd i natt",
+          "link": "https://www.vg.no/nyheter/i/8PB4ld/nyhetsoversikt-15-mars?utm_medium=rss",
+          "date": "2026-12-29T05:27:08.000Z"
+        },
+        {
+          "title": "«Hvis vi dør i natt, dør vi sammen»",
+          "link": "https://www.vg.no/nyheter/i/kM3J6B/syv-par-forteller-om-kjaerlighetslivet-i-krigens-ukraina?utm_medium=rss",
+          "date": "2026-12-29T04:59:05.000Z"
+        },
+        {
+          "title": "Cubas president: – Vi er klare til å svare med makt",
+          "link": "https://www.vg.no/nyheter/i/Oy3KLq/cubas-president-vi-er-klare-til-aa-svare-med-makt?utm_medium=rss",
+          "date": "2026-12-29T04:43:55.000Z"
+        },
+        {
+          "title": "DNA-spor ga gjennombrudd i 56 år gammel drapsgåte",
+          "link": "https://www.vg.no/nyheter/i/7P5aEo/dna-spor-ga-paagripelse-etter-56-aar?utm_medium=rss",
+          "date": "2026-12-29T04:41:44.000Z"
+        },
+        {
+          "title": "Kina fordømmer USAs angrep på Cuba",
+          "link": "https://www.vg.no/nyheter/i/R1yMkW/kina-fordoemmer-usas-angrep-paa-cuba?utm_medium=rss",
+          "date": "2026-12-29T03:13:24.000Z"
+        },
         {
           "title": "Fant levninger – ingen vet hvem hun var",
           "link": "https://www.vg.no/nyheter/i/wd8obd/fant-levninger-ingen-vet-hvem-hun-var?utm_medium=rss",
@@ -125,91 +210,6 @@
           "title": "Over ti drept i angrep mot havneby i Jemen",
           "link": "https://www.vg.no/nyheter/i/wd8oWA/over-ti-drept-i-angrep-mot-havneby-i-jemen?utm_medium=rss",
           "date": "2026-12-29T01:49:47.000Z"
-        },
-        {
-          "title": "Vært savnet i nesten et døgn: – Når vi har snudd hver eneste stein",
-          "link": "https://www.vg.no/nyheter/i/0v4aO0/bygning-kollapset-i-leverkusen-ti-savnet?utm_medium=rss",
-          "date": "2026-12-29T00:31:56.000Z"
-        },
-        {
-          "title": "Flere drept etter dødsdømt eksstatsministers returforsøk",
-          "link": "https://www.vg.no/nyheter/i/9BEJy9/bangladesh-statsminister-sheikh-hasina-forsoekte-aa-returnere?utm_medium=rss",
-          "date": "2026-12-29T00:09:11.000Z"
-        },
-        {
-          "title": "Mann døde etter skyting ved sikh-tempel i USA",
-          "link": "https://www.vg.no/nyheter/i/oM6ooB/mann-doede-etter-skyting-ved-sikh-tempel-i-usa?utm_medium=rss",
-          "date": "2026-12-28T23:30:58.000Z"
-        },
-        {
-          "title": "Ronaldo røper beskjed fra kona: – Da får du mer tid med meg",
-          "link": "https://www.vg.no/sport/i/Br3aK7/konas-fleip-til-ronaldo-saa-legger-du-opp?utm_medium=rss",
-          "date": "2026-12-28T21:52:41.000Z"
-        },
-        {
-          "title": "På gråten i retten",
-          "link": "https://tv.vg.no/video/422261?utm_medium=rss",
-          "date": "2026-12-28T21:24:05.000Z"
-        },
-        {
-          "title": "Trump viser frem «dødelige våpen»: – Kunne bygget dem i garasjen",
-          "link": "https://www.vg.no/nyheter/i/yz7BkA/usa-angrep-cuba-eksperter-tviler-paa-trumps-begrunnelse?utm_medium=rss",
-          "date": "2026-12-28T20:41:16.000Z"
-        },
-        {
-          "title": "19-åring søker overføring til Norge fra Storbritannia",
-          "link": "https://www.vg.no/nyheter/i/4EzaKg/19-aaring-soeker-overfoering-til-norge-fra-storbritannia?utm_medium=rss",
-          "date": "2026-12-28T20:10:17.000Z"
-        },
-        {
-          "title": "Pave Leo har fått hund: – Nonnene tar seg av den",
-          "link": "https://www.vg.no/nyheter/i/wd8oRA/pave-leo-har-faatt-seg-hund-nonnene-tar-seg-av-den?utm_medium=rss",
-          "date": "2026-12-28T19:41:28.000Z"
-        },
-        {
-          "title": "Henrik Ibsen vant kong Haralds pokal: – Ekstremt",
-          "link": "https://www.vg.no/sport/i/8PBaxd/henrik-ibsen-vant-kong-haralds-pokal?utm_medium=rss",
-          "date": "2026-12-28T19:32:26.000Z"
-        },
-        {
-          "title": "OL-vinneren: – Jeg er annerledes",
-          "link": "https://www.vg.no/sport/i/ExjL1G/ol-vinner-i-friski-tormod-frostad-jeg-er-annerledes?utm_medium=rss",
-          "date": "2026-12-28T18:59:22.000Z"
-        },
-        {
-          "title": "Narvik viste støtte til Kjølmoen: – Klart vi har ham i tankene",
-          "link": "https://www.vg.no/sport/i/8PBavw/narvik-viste-stoette-til-kjoelmoen-klart-vi-har-ham-i-tankene?utm_medium=rss",
-          "date": "2026-12-28T18:51:02.000Z"
-        },
-        {
-          "title": "Lindvik beholder favorittstempelet: – Setter standarden",
-          "link": "https://www.vg.no/sport/i/Oy3Kqb/lindvik-beholder-favorittstempelet-setter-standarden?utm_medium=rss",
-          "date": "2026-12-28T18:50:05.000Z"
-        },
-        {
-          "title": "UD: Gjeninnfører reiseadvarsel for hele Cuba",
-          "link": "https://www.vg.no/nyheter/i/GPQ75J/ud-gjeninnfoerer-reiseadvarsel-for-hele-cuba?utm_medium=rss",
-          "date": "2026-12-28T18:14:28.000Z"
-        },
-        {
-          "title": "Øyenvitne i Cuba til VG: – Hørte et kraftig drønn",
-          "link": "https://www.vg.no/nyheter/i/EbwPrA/usa-angrep-cuba-vitner-forteller-om-eksplosjoner-og-risting?utm_medium=rss",
-          "date": "2026-12-28T17:22:36.000Z"
-        },
-        {
-          "title": "Så du opp? Himmelfenomen danset over hele landet",
-          "link": "https://www.vg.no/nyheter/i/7P5a34/saa-du-opp-himmelfenomen-danset-over-hele-landet?utm_medium=rss",
-          "date": "2026-12-28T16:41:09.000Z"
-        },
-        {
-          "title": "Sola-gull: Herrem og Stegaviks drømmeavskjed i skandalefinale",
-          "link": "https://www.vg.no/sport/i/1v7aPK/sola-gull-herrem-og-stegaviks-droemmeavskjed-i-skandalefinale?utm_medium=rss",
-          "date": "2026-12-28T16:39:34.000Z"
-        },
-        {
-          "title": "Gullet glapp for Magnus Carlsen: – Utrolig surt",
-          "link": "https://www.vg.no/sport/i/8PBaPr/magnus-carlsen-tapte-vm-gullet?utm_medium=rss",
-          "date": "2026-12-28T16:33:19.000Z"
         }
       ]
     },
@@ -218,104 +218,104 @@
       "name": "Yahoo Finance",
       "items": [
         {
+          "title": "The Stock Market's Most Pessimistic Strategist Sees the S&P 500 Plunging by 33% in 2027 (and History Says He May Be Right!)",
+          "link": "https://www.fool.com/investing/2026/12/29/stock-market-most-pessimistic-strategist-sees-sp-500-plunging-33-in-2027-history-says-hes-right/?.tsrc=rss",
+          "date": "2026-12-29T10:21:01.000Z"
+        },
+        {
+          "title": "Are You Bullish on Small-Cap Stocks? Here's How Investing $275 Per Month in VB Could Take You From $0 to $100,000 in 15 Years.",
+          "link": "https://www.fool.com/investing/2026/12/29/are-you-bullish-on-small-cap-stocks-here-s-how-investing-usd275-per-month-in-vb-could-take-you-from-usd0-to-usd100-000-in-15-years/?.tsrc=rss",
+          "date": "2026-12-29T10:05:02.000Z"
+        },
+        {
+          "title": "Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
+          "link": "https://www.fool.com/investing/2026/12/29/prediction-if-the-s-and-p-500-crashes-in-2027-it-won-t-be-as-bad-as-these-5-historic-bear-markets/?.tsrc=rss",
+          "date": "2026-12-29T09:50:02.000Z"
+        },
+        {
+          "title": "Stock Market News for Dec 29, 2026",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html?.tsrc=rss",
+          "date": "2026-12-29T09:28:00.000Z"
+        },
+        {
+          "title": "Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/29/move-over-donald-trump-theres-a-new-stock-market-sheriff-in-2027/?.tsrc=rss",
+          "date": "2026-12-29T09:26:02.000Z"
+        },
+        {
+          "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
+          "link": "https://www.fool.com/investing/2026/12/29/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+          "date": "2026-12-29T09:22:02.000Z"
+        },
+        {
+          "title": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
+          "link": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/?.tsrc=rss",
+          "date": "2026-12-29T09:16:02.000Z"
+        },
+        {
+          "title": "Why I’d Rather Buy VIG and VYM Than VOO and Chill For 2027",
+          "link": "https://247wallst.com/investing/etf/2026/12/29/why-id-rather-buy-vig-and-vym-than-voo-and-chill-for-2027/?.tsrc=rss",
+          "date": "2026-12-29T09:07:32.000Z"
+        },
+        {
+          "title": "Investors Dumped Travel, Tourism, and Cruise Stocks Like Carnival After the Cuba Attack",
+          "link": "https://www.fool.com/investing/2026/12/29/investors-dumped-travel-tourism-and-cruise-stocks-like-carnival-after-the-cuba-attack/?.tsrc=rss",
+          "date": "2026-12-29T08:50:02.000Z"
+        },
+        {
+          "title": "If Stocks Fall Another 10%, This Is the ETF I'll Continue to Buy",
+          "link": "https://www.fool.com/investing/2026/12/29/if-stocks-fall-another-10-this-is-the-etf-i-ll-continue-to-buy/?.tsrc=rss",
+          "date": "2026-12-29T08:40:02.000Z"
+        },
+        {
+          "title": "Bitcoin Could Be Near The End Of Crypto Winter, But A Quantum Upgrade May Be Its Next Catalyst, Says VanEck’s Matthew Sigel",
+          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-catalyst-2023-banking-crisis-vaneck-matthew-sigel/cNdwmgsRaO4?.tsrc=rss",
+          "date": "2026-12-29T07:35:34.000Z"
+        },
+        {
+          "title": "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
+          "link": "https://www.tikr.com/blog/semis-should-drive-50-of-the-earnings-growth-for-the-sp-500-in-2027-one-nvidia-miss-moves-the-index?ref=yahoofinance&tlnk=yf-261229-3rvv5w63&.tsrc=rss",
+          "date": "2026-12-29T06:26:51.000Z"
+        },
+        {
+          "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
+          "link": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss",
+          "date": "2026-12-29T05:20:02.000Z"
+        },
+        {
+          "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html?.tsrc=rss",
+          "date": "2026-12-29T04:17:35.000Z"
+        },
+        {
+          "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+          "link": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai?.tsrc=rss",
+          "date": "2026-12-29T04:07:00.000Z"
+        },
+        {
+          "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+          "link": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/?.tsrc=rss",
+          "date": "2026-12-29T03:50:02.000Z"
+        },
+        {
+          "title": "Moderna (MRNA) Hits a Wall Before 2027 After an 858% Run",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-hits-wall-2027-033111399.html?.tsrc=rss",
+          "date": "2026-12-29T03:31:11.000Z"
+        },
+        {
+          "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+          "link": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
+          "date": "2026-12-29T03:03:00.000Z"
+        },
+        {
+          "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks — DIA, IONQ, USAR, AZN In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-cuba-attacks-fed-minutes-santa-rally/cNdwgGTRaaA?.tsrc=rss",
+          "date": "2026-12-29T02:59:35.000Z"
+        },
+        {
           "title": "Nasdaq Halts Megan Holdings Limited",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-halts-megan-holdings-limited-020000927.html?.tsrc=rss",
           "date": "2026-12-29T02:00:00.000Z"
-        },
-        {
-          "title": "‘The Easy Money in AI Has Been Made,’ Says ‘Big Short’ Investor Steve Eisman. Here’s What the Dot-Com Crash He Points To Did to a 62-Year-Old Retiree Living Off $1 Million in a Nasdaq Index Fund",
-          "link": "https://247wallst.com/investing/2026/12/28/the-easy-money-in-ai-has-been-made-says-big-short-investor-steve-eisman-heres-what-the-dot-com-crash-he-points-to-did-to-a-62-year-old-retiree-living-off-1-million-in-a-nasdaq-index-fund/?.tsrc=rss",
-          "date": "2026-12-29T01:17:00.000Z"
-        },
-        {
-          "title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-subdued-cuba-011211746.html?.tsrc=rss",
-          "date": "2026-12-29T01:12:11.000Z"
-        },
-        {
-          "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
-          "date": "2026-12-29T00:19:50.000Z"
-        },
-        {
-          "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
-          "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/?.tsrc=rss",
-          "date": "2026-12-29T00:07:17.000Z"
-        },
-        {
-          "title": "Options Trader Quits Their $100K-a-Year Job Cleaning Sewage Pipes After Making $200K in Two Weeks. Now They Want to Start a BBQ Business",
-          "link": "https://finance.yahoo.com/markets/options/articles/options-trader-quits-100k-job-000006158.html?.tsrc=rss",
-          "date": "2026-12-29T00:00:06.000Z"
-        },
-        {
-          "title": "Is It Too Late to Buy VOO? History Has Good and Bad News for Investors.",
-          "link": "https://www.fool.com/investing/2026/12/28/is-it-too-late-to-buy-voo-history-has-good-and-bad-news-for-investors/?.tsrc=rss",
-          "date": "2026-12-28T23:41:02.000Z"
-        },
-        {
-          "title": "Why Is IONQ Stock Up After Hours?",
-          "link": "https://stocktwits.com/news-articles/markets/equity/why-is-ionq-stock-up-after-hours/cNduRHERaa1?.tsrc=rss",
-          "date": "2026-12-28T23:34:58.000Z"
-        },
-        {
-          "title": "Why Vera Therapeutics Stock Topped the Market Today",
-          "link": "https://www.fool.com/investing/2026/12/28/why-vera-therapeutics-stock-topped-the-market-today/?.tsrc=rss",
-          "date": "2026-12-28T23:30:26.000Z"
-        },
-        {
-          "title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html?.tsrc=rss",
-          "date": "2026-12-28T23:02:32.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 28: UWM Holdings Rises but Remains Down 90% Since Its IPO. Could Lower Mortgage Rates Spark a Comeback?",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-uwm-holdings-rises-but-remains-down-90-since-its-ipo-could-lower-mortgage-rates-spark-a-comeback/?.tsrc=rss",
-          "date": "2026-12-28T22:57:52.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full-Year Earnings Next",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-grab-shares-slip-amid-tech-sector-decline-as-traders-eye-full-year-earnings-next/?.tsrc=rss",
-          "date": "2026-12-28T22:57:27.000Z"
-        },
-        {
-          "title": "Flex Set to Join S&P 500; IonQ to Join S&P MidCap 400; Others to Join S&P SmallCap 600",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html?.tsrc=rss",
-          "date": "2026-12-28T22:54:00.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 28: Stellantis Slides as Italy Asks for Updated National Investment Plan",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stellantis-slides-as-italy-asks-for-updated-national-investment-plan/?.tsrc=rss",
-          "date": "2026-12-28T22:40:02.000Z"
-        },
-        {
-          "title": "BC-Select Stock Indices",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223016338.html?.tsrc=rss",
-          "date": "2026-12-28T22:30:16.000Z"
-        },
-        {
-          "title": "Stock market sinks after U.S. airstrikes against Cuba",
-          "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
-          "date": "2026-12-28T22:22:30.000Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss",
-          "date": "2026-12-28T22:16:55.000Z"
-        },
-        {
-          "title": "Bruker's Sales Haven't Caught Up With Its Stock",
-          "link": "https://www.trefis.com/stock/brkr/articles/638979/bruker-s-sales-haven-t-caught-up-with-its-stock/2026-12-28?.tsrc=rss",
-          "date": "2026-12-28T22:09:57.000Z"
-        },
-        {
-          "title": "Update: Big-Tech Wobble Pushes US Equity Indexes Lower After Trump Acquiesces to Chip Control Legislation",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/big-tech-wobble-pushes-us-215828643.html?.tsrc=rss",
-          "date": "2026-12-28T21:58:28.000Z"
-        },
-        {
-          "title": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-china-chip-215645713.html?.tsrc=rss",
-          "date": "2026-12-28T21:56:45.000Z"
         }
       ]
     },
@@ -324,34 +324,54 @@
       "name": "WSJ",
       "items": [
         {
+          "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
+          "link": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+          "date": "2026-12-29T10:30:00.000Z"
+        },
+        {
+          "title": "The Misguided Government Rule Creating AI Blind Spots",
+          "link": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main",
+          "date": "2026-12-29T10:30:00.000Z"
+        },
+        {
+          "title": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Other Worries Persist",
+          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
+          "date": "2026-12-29T09:59:19.000Z"
+        },
+        {
+          "title": "Dollar, Treasury Yields Could Rise if Fed Minutes Back Further Rate Hikes",
+          "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
+          "date": "2026-12-29T09:25:00.000Z"
+        },
+        {
+          "title": "Nasdaq Futures Follow Asia, Europe Higher",
+          "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+          "date": "2026-12-29T09:17:00.000Z"
+        },
+        {
+          "title": "European Stock Markets Open Higher on Energy Sector Boost",
+          "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
+          "date": "2026-12-29T08:38:00.000Z"
+        },
+        {
+          "title": "Comex Gold Futures Retain Bullish Bias on Daily Chart",
+          "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+          "date": "2026-12-29T06:42:00.000Z"
+        },
+        {
+          "title": "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
+          "date": "2026-12-29T06:40:00.000Z"
+        },
+        {
+          "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate",
+          "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
+          "date": "2026-12-29T05:30:00.000Z"
+        },
+        {
           "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
           "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
           "date": "2026-12-29T03:00:00.000Z"
-        },
-        {
-          "title": "Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate",
-          "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
-          "date": "2026-12-29T02:09:00.000Z"
-        },
-        {
-          "title": "Oil Rises Amid Diminished Prospects of U.S.-Iran Talks to End Conflict",
-          "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
-          "date": "2026-12-29T01:53:00.000Z"
-        },
-        {
-          "title": "Gold Rises; Market Attention Turns to Fed Minutes",
-          "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
-          "date": "2026-12-29T01:44:00.000Z"
-        },
-        {
-          "title": "Asian Currencies Consolidate as Traders Assess U.S. Strike on Cuba",
-          "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
-          "date": "2026-12-29T01:27:00.000Z"
-        },
-        {
-          "title": "Nikkei Rises 0.7% on Hopes U.S. Strike on Cuba Won’t Escalate",
-          "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
-          "date": "2026-12-29T01:24:00.000Z"
         },
         {
           "title": "Basic Materials Roundup: Market Talk",
@@ -402,26 +422,6 @@
           "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
           "link": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main",
           "date": "2026-12-28T17:31:00.000Z"
-        },
-        {
-          "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
-          "link": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main",
-          "date": "2026-12-28T17:23:00.000Z"
-        },
-        {
-          "title": "Trivest Partners Sells LineBridge Stake to Gryphon Investors as Part of $835 Million Deal",
-          "link": "https://www.wsj.com/pro/private-equity/trivest-partners-sells-linebridge-stake-to-gryphon-investors-as-part-of-835-million-deal-7418f8c0?mod=rss_markets_main",
-          "date": "2026-12-28T15:00:00.000Z"
-        },
-        {
-          "title": "Profiting From Wild Swings in Asian Markets",
-          "link": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
-          "date": "2026-12-28T11:31:00.000Z"
-        },
-        {
-          "title": "Trump’s Military Attack on Cuba",
-          "link": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
-          "date": "2026-12-28T11:01:00.000Z"
         }
       ]
     }
