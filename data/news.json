@@ -1,109 +1,109 @@
 {
-  "updated": "2026-12-31T07:21:32.519Z",
+  "updated": "2026-12-31T15:33:38.244Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
         {
-          "title": "Såpeglatte vegar i Vestland",
-          "link": "https://www.nrk.no/artikkel/sapeglatte-vegar-i-vestland-1537289",
+          "title": "Bryter USA folkeretten? Dette sier ekspertene",
+          "link": "https://www.nrk.no/artikkel/bryter-usa-folkeretten-dette-sier-ekspertene-1537242",
+          "date": "2026-12-31T15:14:06.000Z"
+        },
+        {
+          "title": "Vil ha regimeskifte: – Jeg tror det er i hans DNA",
+          "link": "https://www.nrk.no/artikkel/vil-ha-regimeskifte-jeg-tror-det-er-i-hans-dna-1537231",
+          "date": "2026-12-31T15:13:45.000Z"
+        },
+        {
+          "title": "Varsler taxirush: – Kommer til å bli vanvittig trykk",
+          "link": "https://www.nrk.no/artikkel/varsler-taxirush-kommer-til-a-bli-vanvittig-trykk-1537290",
+          "date": "2026-12-31T14:23:20.000Z"
+        },
+        {
+          "title": "Mann flys til sykehus etter snøscooterulykke på Røros",
+          "link": "https://www.nrk.no/nyheter/mann-flys-til-sykehus-etter-snoscooterulykke-pa-roros-1.18099147",
+          "date": "2026-12-31T14:14:24.000Z"
+        },
+        {
+          "title": "Anna Odine Strøm med hoppuke-seier: – Hun er utrolig sterk",
+          "link": "https://www.nrk.no/artikkel/anna-odine-strom-med-hoppuke-seier-hun-er-utrolig-sterk-1537333",
+          "date": "2026-12-31T14:11:01.000Z"
+        },
+        {
+          "title": "Slik feires nyttårsaften bare ett sted i hele Norge",
+          "link": "https://www.nrk.no/artikkel/slik-feires-nyttarsaften-bare-ett-sted-i-hele-norge-1537194",
+          "date": "2026-12-31T13:33:36.000Z"
+        },
+        {
+          "title": "Slik feirer verden nyttår",
+          "link": "https://www.nrk.no/artikkel/slik-feirer-verden-nyttar-1537300",
+          "date": "2026-12-31T13:23:40.000Z"
+        },
+        {
+          "title": "Snøtrøbbel på Østlandet",
+          "link": "https://www.nrk.no/artikkel/snotrobbel-pa-ostlandet-1537327",
+          "date": "2026-12-31T12:23:03.000Z"
+        },
+        {
+          "title": "Kvalen som stranda i Øygarden: Framleis ikkje funnen",
+          "link": "https://www.nrk.no/artikkel/kvalen-som-stranda-i-oygarden-framleis-ikkje-funnen-1537323",
+          "date": "2026-12-31T12:05:27.000Z"
+        },
+        {
+          "title": "Warholm blir tvinga til å gjere endringar: – Leif har masa på meg i mange år",
+          "link": "https://www.nrk.no/artikkel/warholm-blir-tvinga-til-a-gjere-endringar-leif-har-masa-pa-meg-i-mange-ar-1536813",
+          "date": "2026-12-31T11:02:39.000Z"
+        },
+        {
+          "title": "Fullt snøkaos og kraftig vind flytter Tour de Ski: – Sikkerhet er det viktigste",
+          "link": "https://www.nrk.no/artikkel/fullt-snokaos-og-kraftig-vind-flytter-tour-de-ski-sikkerhet-er-det-viktigste-1537315",
+          "date": "2026-12-31T11:02:17.000Z"
+        },
+        {
+          "title": "Desse endringane slår ut i lommeboka di i 2027",
+          "link": "https://www.nrk.no/artikkel/desse-endringane-slar-ut-i-lommeboka-di-i-2027-1536754",
+          "date": "2026-12-31T10:57:56.000Z"
+        },
+        {
+          "title": "Jenny evakuerer hestane før rakettane smell",
+          "link": "https://www.nrk.no/artikkel/jenny-evakuerer-hestane-for-rakettane-smell-1537256",
+          "date": "2026-12-31T10:24:46.000Z"
+        },
+        {
+          "title": "Iran advarer USA: Mer klar for krig enn noensinne",
+          "link": "https://www.nrk.no/artikkel/iran-advarer-usa-mer-klar-for-krig-enn-noensinne-1537298",
+          "date": "2026-12-31T09:11:45.000Z"
+        },
+        {
+          "title": "Alvorleg valdshending på sjukeheim i Bergen – person sikta for drapsforsøk",
+          "link": "https://www.nrk.no/artikkel/alvorleg-valdshending-pa-sjukeheim-i-bergen-person-sikta-for-drapsforsok-1537301",
+          "date": "2026-12-31T08:41:49.000Z"
+        },
+        {
+          "title": "Er det slutt på «svenske tilstander»?",
+          "link": "https://www.nrk.no/artikkel/er-det-slutt-pa-svenske-tilstander-1537222",
+          "date": "2026-12-31T08:35:52.000Z"
+        },
+        {
+          "title": "Storbylegevaktene blir nedringt – KI får skylda",
+          "link": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
+          "date": "2026-12-31T07:19:05.000Z"
+        },
+        {
+          "title": "Dette nyttårsforsettet kan gi deg bedre søvn: – Et fint triks",
+          "link": "https://www.nrk.no/artikkel/dette-nyttarsforsettet-kan-gi-deg-bedre-sovn-et-fint-triks-1535962",
+          "date": "2026-12-31T07:18:49.000Z"
+        },
+        {
+          "title": "Såpeglatte vegar i Vestland – her strør gjengen på fotballtur E39",
+          "link": "https://www.nrk.no/artikkel/sapeglatte-vegar-i-vestland-her-stror-gjengen-pa-fotballtur-e39-1537289",
           "date": "2026-12-31T07:07:05.000Z"
         },
         {
           "title": "Kronikk: Kjære landsmenn!",
           "link": "https://www.nrk.no/artikkel/kjare-landsmenn-1535737",
           "date": "2026-12-31T06:48:55.000Z"
-        },
-        {
-          "title": "Al Jazeera: TV-fotograf drept i Sudan",
-          "link": "https://www.nrk.no/nyheter/al-jazeera_-tv-fotograf-drept-i-sudan-1.18099100",
-          "date": "2026-12-31T01:45:15.000Z"
-        },
-        {
-          "title": "Flere biler i brann ved bilbutikk",
-          "link": "https://www.nrk.no/artikkel/flere-biler-i-brann-ved-bilbutikk-1537284",
-          "date": "2026-12-31T00:16:30.000Z"
-        },
-        {
-          "title": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
-          "link": "https://www.nrk.no/artikkel/raknet-fullstendig-etter-utvisning-odelegger-for-laget-1537280",
-          "date": "2026-12-30T22:17:43.000Z"
-        },
-        {
-          "title": "Fikk oppdrettsanlegg til jul: – En stor sorg",
-          "link": "https://www.nrk.no/artikkel/fikk-oppdrettsanlegg-til-jul-en-stor-sorg-1537075",
-          "date": "2026-12-30T21:20:58.000Z"
-        },
-        {
-          "title": "Dovrebana open att",
-          "link": "https://www.nrk.no/artikkel/dovrebana-open-att-1537283",
-          "date": "2026-12-30T21:18:33.000Z"
-        },
-        {
-          "title": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
-          "link": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095",
-          "date": "2026-12-30T21:15:33.000Z"
-        },
-        {
-          "title": "Ukrainske Anastasiia rapporterer fra telt i egen stue: – Det er bisart",
-          "link": "https://www.nrk.no/artikkel/ukrainske-anastasiia-rapporterer-fra-telt-i-egen-stue-det-er-bisart-1537265",
-          "date": "2026-12-30T19:16:01.000Z"
-        },
-        {
-          "title": "Bråk i VM-finalen: – Det er en kjempeskandale",
-          "link": "https://www.nrk.no/artikkel/brak-i-vm-finalen-det-er-en-kjempeskandale-1537275",
-          "date": "2026-12-30T18:58:42.000Z"
-        },
-        {
-          "title": "Stranda kval i Øygarden – har slite seg",
-          "link": "https://www.nrk.no/artikkel/stranda-kval-i-oygarden-har-slite-seg-1537269",
-          "date": "2026-12-30T17:10:09.000Z"
-        },
-        {
-          "title": "Kronikk: Cubakrisen",
-          "link": "https://www.nrk.no/artikkel/cubakrisen-1537249",
-          "date": "2026-12-30T16:51:14.000Z"
-        },
-        {
-          "title": "Én pågrepet for milliontyveri fra Hermès",
-          "link": "https://www.nrk.no/artikkel/en-pagrepet-for-milliontyveri-fra-hermes-1537261",
-          "date": "2026-12-30T13:58:08.000Z"
-        },
-        {
-          "title": "Slik var kong Haralds siste år",
-          "link": "https://www.nrk.no/artikkel/slik-var-kong-haralds-siste-ar-1536464",
-          "date": "2026-12-30T13:56:11.000Z"
-        },
-        {
-          "title": "Dødsulykke på Strandafjellet",
-          "link": "https://www.nrk.no/artikkel/dodsulykke-pa-strandafjellet-1537259",
-          "date": "2026-12-30T13:36:03.000Z"
-        },
-        {
-          "title": "Alvorlig arbeidsulykke i Glomfjord",
-          "link": "https://www.nrk.no/artikkel/alvorlig-arbeidsulykke-i-glomfjord-1537247",
-          "date": "2026-12-30T11:36:35.000Z"
-        },
-        {
-          "title": "Fann plasttau i endetarmen på den døde kvalen",
-          "link": "https://www.nrk.no/artikkel/fann-plasttau-i-endetarmen-pa-den-dode-kvalen-1537233",
-          "date": "2026-12-30T11:10:30.000Z"
-        },
-        {
-          "title": "Frederik gikk ned i stilling for å bake brød: – Feil å si at jeg har fri",
-          "link": "https://www.nrk.no/artikkel/frederik-gikk-ned-i-stilling-for-a-bake-brod-feil-a-si-at-jeg-har-fri-1533363",
-          "date": "2026-12-30T10:53:27.000Z"
-        },
-        {
-          "title": "Carlsen forklarer tiraden: Fryktet sjokktap",
-          "link": "https://www.nrk.no/sport/carlsen-forklarer-tiraden_-fryktet-sjokktap-1.18098985",
-          "date": "2026-12-30T10:33:40.000Z"
-        },
-        {
-          "title": "Steinar Wangen dømt for oppfordring til selvmord i Sverige",
-          "link": "https://www.nrk.no/artikkel/steinar-wangen-domt-for-oppfordring-til-selvmord-i-sverige-1537239",
-          "date": "2026-12-30T10:20:34.000Z"
         }
       ]
     },
@@ -111,6 +111,86 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "KI-forsker: – Jeg er megabekymret",
+          "link": "https://www.vg.no/nyheter/i/AR3oxr/ki-toppen-spaar-dramatisk-2027?utm_medium=rss",
+          "date": "2026-12-31T15:15:01.000Z"
+        },
+        {
+          "title": "Golf-Hallvard hasteoperert i Thailand: – Kjedelig",
+          "link": "https://www.vg.no/rampelys/i/2v3EXv/golf-hallvard-hasteoperert-i-thailand-kjedelig?utm_medium=rss",
+          "date": "2026-12-31T15:12:50.000Z"
+        },
+        {
+          "title": "Historisk juvel fikk proffkontrakt med Arsenal på bursdagen",
+          "link": "https://www.vg.no/sport/i/Oy3wml/historisk-juvel-fikk-proffkontrakt-med-arsenal-paa-bursdagen?utm_medium=rss",
+          "date": "2026-12-31T14:34:26.000Z"
+        },
+        {
+          "title": "Suksessmanager i Premier League signerte ny kontrakt",
+          "link": "https://www.vg.no/sport/i/53n9yW/suksessmanager-i-premier-league-signerte-ny-kontrakt?utm_medium=rss",
+          "date": "2026-12-31T14:34:22.000Z"
+        },
+        {
+          "title": "Snøscooterulykke i Trøndelag: Fløyet til sykehus",
+          "link": "https://www.vg.no/nyheter/i/yz7QVa/snoescooterulykke-i-troendelag-floeyet-til-sykehus?utm_medium=rss",
+          "date": "2026-12-31T14:28:01.000Z"
+        },
+        {
+          "title": "Haaland røper julegave fra Beckham – har kobling til samboerens familie",
+          "link": "https://www.vg.no/sport/i/yz7Qxr/haaland-fikk-julegave-fra-beckham-gaven-han-ga-tilbake-fikk-negativ-respons?utm_medium=rss",
+          "date": "2026-12-31T13:46:36.000Z"
+        },
+        {
+          "title": "Vera mistet begge sine nærmeste før jul",
+          "link": "https://www.vg.no/nyheter/i/j3zQxb/til-jul-er-det-bare-vera-igjen?utm_medium=rss",
+          "date": "2026-12-31T12:57:14.000Z"
+        },
+        {
+          "title": "Snøkaos på Østlandet",
+          "link": "https://www.vg.no/nyheter/i/z0rvrv/busser-fast-i-oslo-sentrum-snoeen-laver-ned-over-oestlandet?utm_medium=rss",
+          "date": "2026-12-31T12:42:16.000Z"
+        },
+        {
+          "title": "Dette vil politikarane bli flinkare til i 2027",
+          "link": "https://www.vg.no/nyheter/i/kM3kgQ/dette-vil-politikarane-bli-flinkare-til-i-2027?utm_medium=rss",
+          "date": "2026-12-31T12:13:15.000Z"
+        },
+        {
+          "title": "OL-dronningen Strøm vant i Garmisch – Kvandal mistet ledelsen i hoppuken",
+          "link": "https://www.vg.no/sport/i/JnEkn8/hoppkvinnenes-kvalifisering-i-garmisch-utsett?utm_medium=rss",
+          "date": "2026-12-31T12:00:52.000Z"
+        },
+        {
+          "title": "Flere titalls mennesker tatt av snøskred i Kashmir",
+          "link": "https://www.vg.no/nyheter/i/Xo6Kx7/flere-titalls-mennesker-tatt-av-snoeskred-i-kashmir?utm_medium=rss",
+          "date": "2026-12-31T10:52:52.000Z"
+        },
+        {
+          "title": "– Hver konge er redd for at han ikke er like god som pappa",
+          "link": "https://www.vg.no/rampelys/i/r8WwJK/kong-haakon-viii-skal-holde-sin-foerste-nyttaarstale?utm_medium=rss",
+          "date": "2026-12-31T09:47:15.000Z"
+        },
+        {
+          "title": "Gjør grep etter værkaos - grytidlig Tour de Ski-start",
+          "link": "https://www.vg.no/sport/i/8PBner/tour-de-ski-verre-enn-verre-for-johannes-hoesflot-klaebo-og-de-andre?utm_medium=rss",
+          "date": "2026-12-31T09:14:25.000Z"
+        },
+        {
+          "title": "Kvinne i 90-årene kritisk skadet etter voldshendelse ved sykehjem",
+          "link": "https://www.vg.no/nyheter/i/3B6vrX/beboer-i-90-aarene-kritisk-skadet-etter-voldshendelse-paa-sykehjem-i-bergen?utm_medium=rss",
+          "date": "2026-12-31T08:42:50.000Z"
+        },
+        {
+          "title": "Vinmonopolet ligger an til å selge tre millioner liter mindre i år",
+          "link": "https://www.vg.no/nyheter/i/0v451o/vinmonopolet-svekket-kjoepekraft-kan-ha-truffet-salget?utm_medium=rss",
+          "date": "2026-12-31T08:17:14.000Z"
+        },
+        {
+          "title": "Lastebil kjørte ut: – Fryktelig glatt",
+          "link": "https://www.vg.no/nyheter/i/dJmyAJ/lastebil-kjoerte-ut-fryktelig-glatt?utm_medium=rss",
+          "date": "2026-12-31T07:48:27.000Z"
+        },
         {
           "title": "Over 20 døde i bussulykke i Tyrkia",
           "link": "https://www.vg.no/nyheter/i/bkzEPe/over-20-doede-i-bussulykke-i-tyrkia?utm_medium=rss",
@@ -130,86 +210,6 @@
           "title": "Torsdag 31. desember: Dette skjedde i natt",
           "link": "https://www.vg.no/nyheter/i/3B6vO9/torsdag-31-desember-dette-skjedde-i-natt?utm_medium=rss",
           "date": "2026-12-31T05:30:47.000Z"
-        },
-        {
-          "title": "Detektiven slo alarm om Epstein-ranchen – ingen fulgte opp",
-          "link": "https://www.vg.no/nyheter/i/KLpoKE/detektiven-slo-alarm-om-epstein-ranchen-ingen-fulgte-opp?utm_medium=rss",
-          "date": "2026-12-31T03:58:12.000Z"
-        },
-        {
-          "title": "Faren mener DNA-gåten kan løses",
-          "link": "https://www.vg.no/nyheter/i/GPQL4B/faren-mener-dna-gaaten-kan-loeses?utm_medium=rss",
-          "date": "2026-12-31T03:17:34.000Z"
-        },
-        {
-          "title": "Medier: Trump vurderer nye angrep mot Iran",
-          "link": "https://www.vg.no/nyheter/i/AR3eBq/medier-trump-vurderer-nye-angrep-mot-iran?utm_medium=rss",
-          "date": "2026-12-31T03:00:59.000Z"
-        },
-        {
-          "title": "Julie (18) ringte pappa – så forsvant hun",
-          "link": "https://www.vg.no/nyheter/i/GPQkzV/julie-barnyock-18-forsvant-i-1993-33-aar-senere-sitter-en-mann-i-fengsel?utm_medium=rss",
-          "date": "2026-12-31T02:34:47.000Z"
-        },
-        {
-          "title": "Ni år gammel romjente skutt og drept i Ungarn",
-          "link": "https://www.vg.no/nyheter/i/6PkLd3/ni-aar-gammel-romjente-skutt-og-drept-i-ungarn?utm_medium=rss",
-          "date": "2026-12-31T02:31:18.000Z"
-        },
-        {
-          "title": "Scott Caan: – Skulle ønske pappa fikk se den",
-          "link": "https://www.vg.no/rampelys/i/nLAXVa/the-further-mis-adventures-of-cliff-booth-skulle-oenske-pappa-fikk-se-den?utm_medium=rss",
-          "date": "2026-12-31T01:57:41.000Z"
-        },
-        {
-          "title": "Trondheim: Ni biler ødelagt i brann ved bilforretning",
-          "link": "https://www.vg.no/nyheter/i/wd8a44/trondheim-brann-ved-bilforretning?utm_medium=rss",
-          "date": "2026-12-31T00:04:35.000Z"
-        },
-        {
-          "title": "Norsk par strandet på Cuba: – Ingen hjelp å få",
-          "link": "https://www.vg.no/nyheter/i/Vx1Vkr/norskt-par-fast-paa-cuba-etter-amerikansk-angrep?utm_medium=rss",
-          "date": "2026-12-30T23:51:00.000Z"
-        },
-        {
-          "title": "Eksplosjon hørt i Saudi-Arabias hovedstad",
-          "link": "https://www.vg.no/nyheter/i/KLpoaM/eksplosjon-hoert-i-saudi-arabias-hovedstad?utm_medium=rss",
-          "date": "2026-12-30T23:19:46.000Z"
-        },
-        {
-          "title": "Liverpools usannsynlige helt: Chiesa startet festen mot Aston Villa",
-          "link": "https://www.vg.no/sport/i/qORjWE/federico-chiesa-scoret-paa-foerste-touch-og-sendte-liverpool-i-ledelsen?utm_medium=rss",
-          "date": "2026-12-30T22:17:44.000Z"
-        },
-        {
-          "title": "Fem avgjørende spørsmål: Dette avgjør Cubas fremtid",
-          "link": "https://www.vg.no/nyheter/i/0v425B/fem-spoersmaal-avgjoer-cubas-fremtid?utm_medium=rss",
-          "date": "2026-12-30T21:45:51.000Z"
-        },
-        {
-          "title": "Nytt tap for U20-landslaget i VM – må spille nedrykkskamp",
-          "link": "https://www.vg.no/sport/i/GPQpjq/nytt-tap-for-u20-landslaget-i-vm-maa-spille-nedrykkskamp?utm_medium=rss",
-          "date": "2026-12-30T21:38:25.000Z"
-        },
-        {
-          "title": "Arsenal snudde etter «utrolig» kontring – fikk større luke på tabelltopp",
-          "link": "https://www.vg.no/sport/i/53n1LW/arsenal-vendte-til-seier-mot-fulham-fikk-stoerre-luke-paa-tabelltopp?utm_medium=rss",
-          "date": "2026-12-30T21:22:39.000Z"
-        },
-        {
-          "title": "Straffesituasjon skaper reaksjoner i ny United-seier: – Teatralsk",
-          "link": "https://www.vg.no/sport/i/R1ykG5/manchester-united-sunderland-2-0?utm_medium=rss",
-          "date": "2026-12-30T21:22:23.000Z"
-        },
-        {
-          "title": "Russland sier at våpenhvilen er trådt i kraft",
-          "link": "https://www.vg.no/nyheter/i/z0raMw/russland-sier-at-vaapenhvilen-er-traadt-i-kraft?utm_medium=rss",
-          "date": "2026-12-30T21:11:04.000Z"
-        },
-        {
-          "title": "Dovrebanen: Feilen er rettet",
-          "link": "https://www.vg.no/nyheter/i/QrxGr8/dovrebanen-stengt?utm_medium=rss",
-          "date": "2026-12-30T20:51:57.000Z"
         }
       ]
     },
@@ -218,104 +218,104 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
-          "link": "https://www.fool.com/investing/2026/12/31/schwab-s-dividend-etf-is-beating-the-s-and-p-500-by-its-widest-annual-margin-ever-here-s-which-one-i-expect-to-win-in-2027/?.tsrc=rss",
-          "date": "2026-12-31T05:24:01.000Z"
+          "title": "Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next",
+          "link": "https://247wallst.com/investing/2026/12/31/bitcoin-btc-usd-today-what-the-cryptocurrencys-latest-rally-tells-investors-they-should-watch-next/?.tsrc=rss",
+          "date": "2026-12-31T15:14:24.000Z"
         },
         {
-          "title": "EigenQ Holdings (EIGQ) Joins The Nasdaq Composite, Is The Valuation Gap Too Wide?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/eigenq-holdings-eigq-joins-nasdaq-051055813.html?.tsrc=rss",
-          "date": "2026-12-31T05:10:55.000Z"
+          "title": "The Fund Modestly Trimmed Alphabet (GOOG) Weight While Retaining Core Key Holding Status",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fund-modestly-trimmed-alphabet-goog-151135270.html?.tsrc=rss",
+          "date": "2026-12-31T15:11:35.000Z"
         },
         {
-          "title": "Tom Lee Bets On Tech To Power S&P 500 To 8,500 By May 2027 — Ryan Detrick Sees 3 Sectors Stealing The Spotlight",
-          "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tech-sp500-8500-may-2027-ryan-detrick-3-sectors-stealing-spotlight/cN3GsC8RaXa?.tsrc=rss",
-          "date": "2026-12-31T03:24:17.000Z"
+          "title": "Here’s What Positions GE HealthCare (GEHC) for Strong Growth",
+          "link": "https://finance.yahoo.com/healthcare/articles/positions-ge-healthcare-gehc-strong-150848135.html?.tsrc=rss",
+          "date": "2026-12-31T15:08:48.000Z"
         },
         {
-          "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts",
-          "link": "https://www.fool.com/investing/2026/12/30/here-s-how-fast-you-could-get-usd100-000-with-the-s-and-p-500-vs-cash-savings-accounts/?.tsrc=rss",
-          "date": "2026-12-31T03:05:02.000Z"
+          "title": "Aging Population Tailwinds and AI Life-Expectancy Potential Anchor Boston Scientific’s (BSX) Growth Thesis",
+          "link": "https://finance.yahoo.com/healthcare/articles/aging-population-tailwinds-ai-life-150725538.html?.tsrc=rss",
+          "date": "2026-12-31T15:07:25.000Z"
         },
         {
-          "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
-          "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/?.tsrc=rss",
-          "date": "2026-12-31T01:46:28.000Z"
+          "title": "The S&P 500's P/E fell this year, but there's no stock clearance sale",
+          "link": "https://finance.yahoo.com/video/the-sp-500s-pe-fell-this-year-but-theres-no-stock-clearance-sale-150538685.html?.tsrc=rss",
+          "date": "2026-12-31T15:05:38.000Z"
         },
         {
-          "title": "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours Heading Into 2027",
-          "link": "https://stocktwits.com/news-articles/markets/equity/is-stock-market-open-new-year-eve-nyse-nasdaq-trading-hours-2027/cN3GYYLRaXd?.tsrc=rss",
-          "date": "2026-12-31T01:21:28.000Z"
+          "title": "Borr Drilling (BORR): Cash Flow Resilience and Insider Buying Reaffirm Bullish Fundamental Case",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/borr-drilling-borr-cash-flow-150504215.html?.tsrc=rss",
+          "date": "2026-12-31T15:05:04.000Z"
         },
         {
-          "title": "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt",
-          "link": "https://www.fool.com/investing/2026/12/30/prediction-a-usd1-5-trillion-bubble-will-burst-in-2027-and-bring-president-donald-trump-s-bull-market-to-a-screeching-halt/?.tsrc=rss",
-          "date": "2026-12-31T01:20:03.000Z"
+          "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
+          "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/?.tsrc=rss",
+          "date": "2026-12-31T15:02:57.000Z"
         },
         {
-          "title": "Cipher Digital Is No Longer Just A Bitcoin Miner",
-          "link": "https://www.trefis.com/stock/cifr/articles/639815/cipher-digital-is-no-longer-just-a-bitcoin-miner/2026-12-30?.tsrc=rss",
-          "date": "2026-12-31T01:04:46.000Z"
+          "title": "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?",
+          "link": "https://247wallst.com/investing/2026/12/31/palantir-stock-has-nearly-doubled-from-its-june-low-time-to-take-profits/?.tsrc=rss",
+          "date": "2026-12-31T14:42:57.000Z"
         },
         {
-          "title": "U.S. stock futures tick down after Wall Street’s third straight decline",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-010219634.html?.tsrc=rss",
-          "date": "2026-12-31T01:02:19.000Z"
+          "title": "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector",
+          "link": "https://uk.finance.yahoo.com/news/ftse-100-beats-wall-street-143352592.html?.tsrc=rss",
+          "date": "2026-12-31T14:33:52.000Z"
         },
         {
-          "title": "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish",
-          "link": "https://www.fool.com/investing/2026/12/30/if-a-stock-market-crash-does-hit-in-2027-history-says-how-this-kind-of-year-tends-to-finish/?.tsrc=rss",
-          "date": "2026-12-31T01:01:02.000Z"
+          "title": "4 S&P 500 Industrial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+          "link": "https://247wallst.com/investing/2026/12/31/4-sp-500-industrial-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
+          "date": "2026-12-31T14:27:38.000Z"
         },
         {
-          "title": "Why Rubrik Stock Crushed the Market on Wednesday",
-          "link": "https://www.fool.com/investing/2026/12/30/why-rubrik-stock-crushed-the-market-on-wednesday/?.tsrc=rss",
-          "date": "2026-12-31T00:37:05.000Z"
+          "title": "Geopolitical Strains Lower Pre-Markets on New Year's Eve",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/geopolitical-strains-lower-pre-markets-140800960.html?.tsrc=rss",
+          "date": "2026-12-31T14:08:00.000Z"
         },
         {
-          "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times",
-          "link": "https://www.fool.com/investing/2026/12/30/4-financial-stocks-to-buy-that-rose-in-2022-while-the-fed-raised-rates-7-times/?.tsrc=rss",
-          "date": "2026-12-31T00:05:01.000Z"
+          "title": "Wall Street set to finish challenging December on a cautious note",
+          "link": "https://www.proactiveinvestors.com/companies/news/1104176/wall-street-set-to-finish-challenging-december-on-a-cautious-note-1104176.html?.tsrc=rss",
+          "date": "2026-12-31T14:00:00.000Z"
         },
         {
-          "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
-          "date": "2026-12-30T23:51:20.000Z"
+          "title": "Nasdaq Approves Listing of Combined ClearOne–Cortigent Company",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html?.tsrc=rss",
+          "date": "2026-12-31T14:00:00.000Z"
         },
         {
-          "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
-          "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
-          "date": "2026-12-30T23:20:02.000Z"
+          "title": "Best Momentum Stocks to Buy for December 31st",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/best-momentum-stocks-buy-december-140000064.html?.tsrc=rss",
+          "date": "2026-12-31T14:00:00.000Z"
         },
         {
-          "title": "Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-opendoor-slides-as-rate-concerns-cloud-housing-outlook/?.tsrc=rss",
-          "date": "2026-12-30T22:59:35.000Z"
+          "title": "Should You Retain Quest Diagnostics Stock in Your Portfolio Now?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/retain-quest-diagnostics-stock-portfolio-140000671.html?.tsrc=rss",
+          "date": "2026-12-31T14:00:00.000Z"
         },
         {
-          "title": "What Did Rubrik Show Before Its Stock Took Off?",
-          "link": "https://www.trefis.com/stock/rbrk/articles/640228/what-did-rubrik-show-before-its-stock-took-off/2026-12-30?.tsrc=rss",
-          "date": "2026-12-30T22:46:50.000Z"
+          "title": "The stock market's easy-money era is over, and investors need a new game plan for 2027",
+          "link": "https://finance.yahoo.com/markets/article/the-stock-markets-easy-money-era-is-over-and-investors-need-a-new-game-plan-for-2027-135617097.html?.tsrc=rss",
+          "date": "2026-12-31T13:56:17.000Z"
         },
         {
-          "title": "What Moved SentinelOne Stock On Tuesday?",
-          "link": "https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30?.tsrc=rss",
-          "date": "2026-12-30T22:37:14.000Z"
+          "title": "Update: US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
+          "link": "https://finance.yahoo.com/markets/articles/us-equity-futures-decline-pre-135519912.html?.tsrc=rss",
+          "date": "2026-12-31T13:55:19.000Z"
         },
         {
-          "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/?.tsrc=rss",
-          "date": "2026-12-30T22:35:28.000Z"
+          "title": "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+          "link": "https://www.fool.com/investing/2026/12/31/sp-500-isnt-as-passive-as-most-investors-think-what-happens-behind-scenes/?.tsrc=rss",
+          "date": "2026-12-31T13:55:02.000Z"
         },
         {
-          "title": "Micron stock has a 2027 pricing problem",
-          "link": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce?.tsrc=rss",
-          "date": "2026-12-30T22:33:00.000Z"
+          "title": "Investors Urged to Go Beyond AI Trade in 2027 as Hawkish Monetary Policy Likely to Undermine Consumers",
+          "link": "https://finance.yahoo.com/economy/policy/articles/investors-urged-beyond-ai-trade-134523551.html?.tsrc=rss",
+          "date": "2026-12-31T13:45:23.000Z"
         },
         {
-          "title": "BC-Select Stock Indices",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223014195.html?.tsrc=rss",
-          "date": "2026-12-30T22:30:14.000Z"
+          "title": "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too",
+          "link": "https://247wallst.com/personal-finance/2026/12/31/jepi-paid-about-162700-on-500000-over-four-years-spyi-paid-about-264100-and-its-shares-grew-more-too/?.tsrc=rss",
+          "date": "2026-12-31T13:38:54.000Z"
         }
       ]
     },
@@ -324,14 +324,69 @@
       "name": "WSJ",
       "items": [
         {
-          "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
-          "link": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
-          "date": "2026-12-31T07:17:00.000Z"
+          "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
+          "link": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
+          "date": "2026-12-31T15:02:00.000Z"
         },
         {
-          "title": "Hong Kong Stocks End 2026 11% Lower, Breaking Two-Year Winning Streak",
+          "title": "Trump Drives Markets With Oil and Copper Jump",
+          "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+          "date": "2026-12-31T15:01:00.000Z"
+        },
+        {
+          "title": "Gold Futures Rise As Middle East Risk Lifts Oil",
+          "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+          "date": "2026-12-31T14:55:00.000Z"
+        },
+        {
+          "title": "U.S. Natural Gas Futures Fall Ahead of Storage Data",
+          "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
+          "date": "2026-12-31T14:39:00.000Z"
+        },
+        {
+          "title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+          "date": "2026-12-31T14:22:00.000Z"
+        },
+        {
+          "title": "U.S. Treasury Yields Rise as Oil Climbs",
+          "link": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+          "date": "2026-12-31T14:09:00.000Z"
+        },
+        {
+          "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
+          "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+          "date": "2026-12-31T13:05:00.000Z"
+        },
+        {
+          "title": "Democrats Taking Control of Congress to Put Critical Focus on Wall Street",
+          "link": "https://www.wsj.com/finance/investing/democrats-taking-control-of-congress-to-put-critical-focus-on-wall-street-5d2343ff?mod=rss_markets_main",
+          "date": "2026-12-31T11:33:00.000Z"
+        },
+        {
+          "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
+          "link": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+          "date": "2026-12-31T11:26:00.000Z"
+        },
+        {
+          "title": "Copper Jumps After U.S. Imposes New Tariff",
+          "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+          "date": "2026-12-31T11:15:00.000Z"
+        },
+        {
+          "title": "Bitcoin Has Flunked Every Test",
+          "link": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
+          "date": "2026-12-31T10:30:00.000Z"
+        },
+        {
+          "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+          "date": "2026-12-31T10:06:36.000Z"
+        },
+        {
+          "title": "European Stock Indexes Mixed at Open",
           "link": "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
-          "date": "2026-12-31T07:06:00.000Z"
+          "date": "2026-12-31T08:32:00.000Z"
         },
         {
           "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
@@ -344,11 +399,6 @@
           "date": "2026-12-31T03:45:00.000Z"
         },
         {
-          "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
-          "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-          "date": "2026-12-31T02:43:00.000Z"
-        },
-        {
           "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
           "link": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
           "date": "2026-12-31T02:00:00.000Z"
@@ -359,19 +409,9 @@
           "date": "2026-12-31T02:00:00.000Z"
         },
         {
-          "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
-          "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
-          "date": "2026-12-31T01:31:00.000Z"
-        },
-        {
           "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
           "link": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_markets_main",
           "date": "2026-12-31T00:50:00.000Z"
-        },
-        {
-          "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
-          "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
-          "date": "2026-12-31T00:05:00.000Z"
         },
         {
           "title": "WSJ Dollar Index Rises 0.08% to 100.87",
@@ -382,46 +422,6 @@
           "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
           "link": "https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main",
           "date": "2026-12-30T22:26:00.000Z"
-        },
-        {
-          "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
-          "link": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
-          "date": "2026-12-30T22:01:00.000Z"
-        },
-        {
-          "title": "Financial Services Roundup: Market Talk",
-          "link": "https://www.wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main",
-          "date": "2026-12-30T21:59:00.000Z"
-        },
-        {
-          "title": "Energy & Utilities Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main",
-          "date": "2026-12-30T21:54:00.000Z"
-        },
-        {
-          "title": "U.S. Natural Gas Futures Slip Ahead of Storage Data",
-          "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
-          "date": "2026-12-30T21:27:00.000Z"
-        },
-        {
-          "title": "Oil Futures Fall Further On Large Build in U.S. Inventories",
-          "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
-          "date": "2026-12-30T20:52:00.000Z"
-        },
-        {
-          "title": "Oura Removes Pricing, Size from IPO Filing",
-          "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=rss_markets_main",
-          "date": "2026-12-30T18:39:00.000Z"
-        },
-        {
-          "title": "How the Democrats Plan to Level Their Sights on Wall Street",
-          "link": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
-          "date": "2026-12-30T16:29:00.000Z"
-        },
-        {
-          "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
-          "link": "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
-          "date": "2026-12-30T11:31:00.000Z"
         }
       ]
     }
