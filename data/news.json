@@ -1,10 +1,35 @@
 {
-  "updated": "2026-12-30T19:28:03.983Z",
+  "updated": "2026-12-31T00:35:17.892Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Trondheim: Bilbrann ved bilforretning",
+          "link": "https://www.nrk.no/artikkel/trondheim-bilbrann-ved-bilforretning-1537284",
+          "date": "2026-12-31T00:16:30.000Z"
+        },
+        {
+          "title": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
+          "link": "https://www.nrk.no/artikkel/raknet-fullstendig-etter-utvisning-odelegger-for-laget-1537280",
+          "date": "2026-12-30T22:17:43.000Z"
+        },
+        {
+          "title": "Fikk oppdrettsanlegg til jul: – En stor sorg",
+          "link": "https://www.nrk.no/artikkel/fikk-oppdrettsanlegg-til-jul-en-stor-sorg-1537075",
+          "date": "2026-12-30T21:20:58.000Z"
+        },
+        {
+          "title": "Dovrebana open att",
+          "link": "https://www.nrk.no/artikkel/dovrebana-open-att-1537283",
+          "date": "2026-12-30T21:18:33.000Z"
+        },
+        {
+          "title": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
+          "link": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095",
+          "date": "2026-12-30T21:15:33.000Z"
+        },
         {
           "title": "Ukrainske Anastasiia rapporterer fra telt i egen stue: – Det er bisart",
           "link": "https://www.nrk.no/artikkel/ukrainske-anastasiia-rapporterer-fra-telt-i-egen-stue-det-er-bisart-1537265",
@@ -79,31 +104,6 @@
           "title": "Metas KI-sjef: Mennesker er «tilbakestående»",
           "link": "https://www.nrk.no/artikkel/metas-ki-sjef-mennesker-er-tilbakestaende-1537213",
           "date": "2026-12-30T08:28:38.000Z"
-        },
-        {
-          "title": "Forsker med tydelig beskjed til treningssentrene: – Kompetansen må opp",
-          "link": "https://www.nrk.no/nordland/forsker-ved-nih-menet-treningssentrene-ma-oke-kompetansen-for-a-ta-vare-pa-folkehelsa-1.18087047",
-          "date": "2026-12-30T05:37:52.000Z"
-        },
-        {
-          "title": "Trump: USAs tålmodighet er ikke ubegrenset",
-          "link": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
-          "date": "2026-12-30T04:50:27.000Z"
-        },
-        {
-          "title": "Storm (17) pendlar med heile familien til Tyskland: – Ein ofrar jo mykje",
-          "link": "https://www.nrk.no/artikkel/storm-17-pendlar-med-heile-familien-til-tyskland-ein-ofrar-jo-mykje-1534025",
-          "date": "2026-12-30T04:17:23.000Z"
-        },
-        {
-          "title": "Angrep mot Ukraina kort tid før våpenhvile",
-          "link": "https://www.nrk.no/artikkel/angrep-mot-ukraina-kort-tid-for-vapenhvile-1537205",
-          "date": "2026-12-30T00:31:00.000Z"
-        },
-        {
-          "title": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
-          "link": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202",
-          "date": "2026-12-29T22:57:12.000Z"
         }
       ]
     },
@@ -111,6 +111,76 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Trondheim: Brann ved bilforretning",
+          "link": "https://www.vg.no/nyheter/i/wd8a44/trondheim-brann-ved-bilforretning?utm_medium=rss",
+          "date": "2026-12-31T00:04:35.000Z"
+        },
+        {
+          "title": "Norsk par strandet på Cuba: – Ingen hjelp å få",
+          "link": "https://www.vg.no/nyheter/i/Vx1Vkr/norskt-par-fast-paa-cuba-etter-amerikansk-angrep?utm_medium=rss",
+          "date": "2026-12-30T23:51:00.000Z"
+        },
+        {
+          "title": "Eksplosjon hørt i Saudi-Arabias hovedstad",
+          "link": "https://www.vg.no/nyheter/i/KLpoaM/eksplosjon-hoert-i-saudi-arabias-hovedstad?utm_medium=rss",
+          "date": "2026-12-30T23:19:46.000Z"
+        },
+        {
+          "title": "Liverpools usannsynlige helt: Chiesa startet festen mot Aston Villa",
+          "link": "https://www.vg.no/sport/i/qORjWE/federico-chiesa-scoret-paa-foerste-touch-og-sendte-liverpool-i-ledelsen?utm_medium=rss",
+          "date": "2026-12-30T22:17:44.000Z"
+        },
+        {
+          "title": "Fem avgjørende spørsmål: Dette avgjør Cubas fremtid",
+          "link": "https://www.vg.no/nyheter/i/0v425B/fem-spoersmaal-avgjoer-cubas-fremtid?utm_medium=rss",
+          "date": "2026-12-30T21:45:51.000Z"
+        },
+        {
+          "title": "Nytt tap for U20-landslaget i VM – må spille nedrykkskamp",
+          "link": "https://www.vg.no/sport/i/GPQpjq/nytt-tap-for-u20-landslaget-i-vm-maa-spille-nedrykkskamp?utm_medium=rss",
+          "date": "2026-12-30T21:38:25.000Z"
+        },
+        {
+          "title": "Arsenal snudde etter «utrolig» kontring – fikk større luke på tabelltopp",
+          "link": "https://www.vg.no/sport/i/53n1LW/arsenal-vendte-til-seier-mot-fulham-fikk-stoerre-luke-paa-tabelltopp?utm_medium=rss",
+          "date": "2026-12-30T21:22:39.000Z"
+        },
+        {
+          "title": "Straffesituasjon skaper reaksjoner i ny United-seier: – Teatralsk",
+          "link": "https://www.vg.no/sport/i/R1ykG5/manchester-united-sunderland-2-0?utm_medium=rss",
+          "date": "2026-12-30T21:22:23.000Z"
+        },
+        {
+          "title": "Russland sier at våpenhvilen er trådt i kraft",
+          "link": "https://www.vg.no/nyheter/i/z0raMw/russland-sier-at-vaapenhvilen-er-traadt-i-kraft?utm_medium=rss",
+          "date": "2026-12-30T21:11:04.000Z"
+        },
+        {
+          "title": "Dovrebanen: Feilen er rettet",
+          "link": "https://www.vg.no/nyheter/i/QrxGr8/dovrebanen-stengt?utm_medium=rss",
+          "date": "2026-12-30T20:51:57.000Z"
+        },
+        {
+          "title": "Vålerenga vant storkampen – supporterleder reagerer etter situasjon",
+          "link": "https://www.vg.no/sport/i/8PBnGQ/vaalerenga-vant-storkampen-supporterleder-reagerer-etter-situasjon?utm_medium=rss",
+          "date": "2026-12-30T20:34:19.000Z"
+        },
+        {
+          "title": "Kong Frederik bryter med farens regime",
+          "link": "https://www.vg.no/rampelys/i/JnEjQP/kong-frederik-broet-med-farens-matregime?utm_medium=rss",
+          "date": "2026-12-30T20:28:51.000Z"
+        },
+        {
+          "title": "Nesten hele Kyiv uten strøm",
+          "link": "https://www.vg.no/nyheter/i/Vx10zJ/nesten-hele-kyiv-uten-stroem?utm_medium=rss",
+          "date": "2026-12-30T20:17:36.000Z"
+        },
+        {
+          "title": "Sergio (1) og Habibi (2) har vært borte i over et døgn: – Grusomt",
+          "link": "https://www.vg.no/nyheter/i/aGW6ga/sergio-1-og-habibi-2-har-vaert-borte-i-over-et-doegn-grusomt?utm_medium=rss",
+          "date": "2026-12-30T20:05:26.000Z"
+        },
         {
           "title": "Forbudet tok knekken på dem: – Blir bare verre og verre",
           "link": "https://www.vg.no/nyheter/i/KLyjl7/fiskeforbudet-tok-knekken-paa-dem-blir-bare-verre-og-verre?utm_medium=rss",
@@ -140,76 +210,6 @@
           "title": "Kalte Seth Rogen middelaldrende og uattraktiv",
           "link": "https://www.vg.no/rampelys/i/KLp0VM/joyce-carol-oates-kalte-seth-rogen-grundig-lite-attraktiv-mammaen-hans-svarte?utm_medium=rss",
           "date": "2026-12-30T17:01:20.000Z"
-        },
-        {
-          "title": "Gucci-eier om kunder: – Vi melker dem som kyr",
-          "link": "https://www.vg.no/rampelys/i/vkOMql/kering-sjef-luca-de-meo-veldig-viktige-kunder-maa-ha-en-slags-sykdom?utm_medium=rss",
-          "date": "2026-12-30T16:31:05.000Z"
-        },
-        {
-          "title": "11-åring tapte VM-finale etter mulig dommerskandale: – Helt absurd",
-          "link": "https://www.vg.no/sport/i/aGW6BM/11-aaring-sjokkerer-i-lynsjakk-vm-kjemper-om-tittelen?utm_medium=rss",
-          "date": "2026-12-30T14:32:13.000Z"
-        },
-        {
-          "title": "Familien får frem tårene hos Patrick Berg: – Ofrer mye av sine liv",
-          "link": "https://www.vg.no/sport/i/8PBG4A/patrick-berg-om-aaret-som-forandre-livet-hans?utm_medium=rss",
-          "date": "2026-12-30T13:59:41.000Z"
-        },
-        {
-          "title": "TV 2: Person pågrepet etter Hermés-brekket i Oslo",
-          "link": "https://www.vg.no/nyheter/i/qOR0xO/tv-2-person-paagrepet-etter-ran-av-hermes-butikk-i-oslo?utm_medium=rss",
-          "date": "2026-12-30T13:56:09.000Z"
-        },
-        {
-          "title": "Gutt (16) døde i skiulykke på Stranda",
-          "link": "https://www.vg.no/nyheter/i/Vx1mpW/skiulykke-i-moere-og-romsdal-en-mindreaarig-svaert-alvorlig-skadd?utm_medium=rss",
-          "date": "2026-12-30T13:33:57.000Z"
-        },
-        {
-          "title": "Santos-keeper (25) døde etter båttur",
-          "link": "https://www.vg.no/sport/i/KLp0W4/santos-keeper-25-doede-i-baatulykke?utm_medium=rss",
-          "date": "2026-12-30T12:36:58.000Z"
-        },
-        {
-          "title": "Finsk varetektsfengslet mann tar pause i sultestreik",
-          "link": "https://www.vg.no/nyheter/i/2v3rqG/finsk-varetektsfengslet-mann-tar-pause-i-sultestreik?utm_medium=rss",
-          "date": "2026-12-30T12:33:15.000Z"
-        },
-        {
-          "title": "Koblet til Manchester United – nå er han ferdig i Saudi-Arabia",
-          "link": "https://www.vg.no/sport/i/2v3rmG/dougie-freedman-forlater-diriyah?utm_medium=rss",
-          "date": "2026-12-30T12:25:03.000Z"
-        },
-        {
-          "title": "Arbeidsulykke i Nordland: – Fremstår alvorlig",
-          "link": "https://www.vg.no/nyheter/i/wd81g1/arbeidsulykke-i-nordland-fremstaar-alvorlig?utm_medium=rss",
-          "date": "2026-12-30T11:33:37.000Z"
-        },
-        {
-          "title": "Brandsegg-Nygård tilbake med assist i bortetap for Detroit",
-          "link": "https://www.vg.no/sport/i/mM1kRL/michael-brandsegg-nygaard-noterte-seg-for-nok-en-assist-i-nhl?utm_medium=rss",
-          "date": "2026-12-30T11:25:08.000Z"
-        },
-        {
-          "title": "Magnus Carlsen vant nytt VM-gull etter utbrudd: – Mange år med frustrasjon",
-          "link": "https://www.vg.no/sport/i/dJmXwz/carlsen-innledet-vm-skjebnedag-med-remis-frikjennes-etter-niemann-anklager?utm_medium=rss",
-          "date": "2026-12-30T11:22:12.000Z"
-        },
-        {
-          "title": "Ole Rolfsrud om siste NRK-sending: – Litt vemodig",
-          "link": "https://www.vg.no/sport/i/Oy3MLE/ole-rolfsrud-foer-siste-nrk-sending-litt-vemodig?utm_medium=rss",
-          "date": "2026-12-30T10:45:30.000Z"
-        },
-        {
-          "title": "Bytte-bonanza: – Starter med minus nesten hver dag",
-          "link": "https://www.vg.no/forbruker/i/kM3nea/bytte-bonanza-starter-med-minus-nesten-hver-dag?utm_medium=rss",
-          "date": "2026-12-30T10:26:50.000Z"
-        },
-        {
-          "title": "Kaller seg «dødshjelpsaktivist» – nå er Wangen dømt i Sverige",
-          "link": "https://www.vg.no/nyheter/i/Wmqr9Q/kaller-seg-doedshjelpsaktivist-naa-er-wangen-doemt-i-sverige?utm_medium=rss",
-          "date": "2026-12-30T10:16:51.000Z"
         }
       ]
     },
@@ -218,104 +218,104 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "50 Years on Top Isn’t Saving Ford Stock",
-          "link": "https://247wallst.com/investing/2026/12/30/50-years-on-top-isnt-saving-ford-stock/?.tsrc=rss",
-          "date": "2026-12-30T19:02:55.000Z"
+          "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times",
+          "link": "https://www.fool.com/investing/2026/12/30/4-financial-stocks-to-buy-that-rose-in-2022-while-the-fed-raised-rates-7-times/?.tsrc=rss",
+          "date": "2026-12-31T00:05:01.000Z"
         },
         {
-          "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
-          "link": "https://finance.yahoo.com/healthcare/articles/european-medtech-stocks-valuation-map-185911972.html?.tsrc=rss",
-          "date": "2026-12-30T18:59:11.000Z"
+          "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+          "date": "2026-12-30T23:51:20.000Z"
         },
         {
-          "title": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
-          "link": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/?.tsrc=rss",
-          "date": "2026-12-30T18:53:32.000Z"
+          "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
+          "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
+          "date": "2026-12-30T23:20:02.000Z"
         },
         {
-          "title": "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-markets-184945804.html?.tsrc=rss",
-          "date": "2026-12-30T18:49:45.000Z"
+          "title": "Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-opendoor-slides-as-rate-concerns-cloud-housing-outlook/?.tsrc=rss",
+          "date": "2026-12-30T22:59:35.000Z"
         },
         {
-          "title": "Sector Update: Energy Stocks Decline in Afternoon Trading",
-          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-184436023.html?.tsrc=rss",
-          "date": "2026-12-30T18:44:36.000Z"
+          "title": "What Did Rubrik Show Before Its Stock Took Off?",
+          "link": "https://www.trefis.com/stock/rbrk/articles/640228/what-did-rubrik-show-before-its-stock-took-off/2026-12-30?.tsrc=rss",
+          "date": "2026-12-30T22:46:50.000Z"
         },
         {
-          "title": "Could 2027 be the year for industrials and pharma stocks?",
-          "link": "https://finance.yahoo.com/video/could-2027-be-the-year-for-industrials-and-pharma-stocks-182825618.html?.tsrc=rss",
-          "date": "2026-12-30T18:28:25.000Z"
+          "title": "What Moved SentinelOne Stock On Tuesday?",
+          "link": "https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30?.tsrc=rss",
+          "date": "2026-12-30T22:37:14.000Z"
         },
         {
-          "title": "Equities Fall Intraday as Markets Await Fed Minutes",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-markets-await-182522336.html?.tsrc=rss",
-          "date": "2026-12-30T18:25:22.000Z"
+          "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/?.tsrc=rss",
+          "date": "2026-12-30T22:35:28.000Z"
         },
         {
-          "title": "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'",
-          "link": "https://finance.yahoo.com/markets/article/bitcoin-is-headed-for-its-first-back-to-back-losing-years-ever--the-depths-of-despair-182345963.html?.tsrc=rss",
-          "date": "2026-12-30T18:23:45.000Z"
+          "title": "Micron stock has a 2027 pricing problem",
+          "link": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce?.tsrc=rss",
+          "date": "2026-12-30T22:33:00.000Z"
         },
         {
-          "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
-          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-          "date": "2026-12-30T18:23:19.000Z"
+          "title": "BC-Select Stock Indices",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223014195.html?.tsrc=rss",
+          "date": "2026-12-30T22:30:14.000Z"
         },
         {
-          "title": "Southern's Data Center Growth Faces Dilution Risk",
-          "link": "https://www.trefis.com/stock/so/articles/640234/southern-so-could-gain-a-third-if-sales-grow/2026-12-30?.tsrc=rss",
-          "date": "2026-12-30T18:20:50.000Z"
+          "title": "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-ppl-falls-more-steeply-221505585.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:05.000Z"
         },
         {
-          "title": "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980",
-          "link": "https://www.fool.com/investing/2026/12/30/if-you-d-invested-usd10-000-in-the-s-and-p-500-on-the-last-day-of-2025-you-d-have-usd10-980/?.tsrc=rss",
-          "date": "2026-12-30T18:20:02.000Z"
+          "title": "Dominion Energy (D) Suffers a Larger Drop Than the General Market: Key Insights",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dominion-energy-d-suffers-larger-221505358.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:05.000Z"
         },
         {
-          "title": "Cleveland-Cliffs Stock Jumped 36% in 10 Days as the CEO’s Son Takes the Top Job",
-          "link": "https://247wallst.com/investing/2026/12/30/cleveland-cliffs-stock-jumped-36-in-10-days-as-the-ceos-son-takes-the-top-job/?.tsrc=rss",
-          "date": "2026-12-30T18:17:31.000Z"
+          "title": "Waste Management (WM) Declines More Than Market: Some Information for Investors",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-declines-more-221505079.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:05.000Z"
         },
         {
-          "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
-          "link": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
-          "date": "2026-12-30T18:11:53.000Z"
+          "title": "Why the Market Dipped But Tilray Brands, Inc. (TLRY) Gained Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-tilray-brands-221505138.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:05.000Z"
         },
         {
-          "title": "Did The Market Get Marvell Stock Right?",
-          "link": "https://www.trefis.com/stock/mrvl/articles/640161/did-the-market-get-marvell-stock-right/2026-12-30?.tsrc=rss",
-          "date": "2026-12-30T18:10:04.000Z"
+          "title": "Why M/I Homes (MHO) Dipped More Than Broader Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-m-homes-mho-dipped-221504518.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:04.000Z"
         },
         {
-          "title": "45 Years of History Shows: It's Almost Never 'Too Late' to Buy SPY -- if You Can Do This One Thing",
-          "link": "https://www.fool.com/investing/2026/12/30/45-years-of-history-shows-it-s-almost-never-too-late-to-buy-spy-if-you-can-do-this-one-thing/?.tsrc=rss",
-          "date": "2026-12-30T17:50:01.000Z"
+          "title": "Here's Why Paccar (PCAR) Fell More Than Broader Market",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-paccar-pcar-fell-221504768.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:04.000Z"
         },
         {
-          "title": "Netflix Is Down Over 30% This Year but Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
-          "link": "https://247wallst.com/investing/2026/12/30/netflix-is-down-over-30-this-year-but-heres-what-1000-invested-10-years-ago-is-worth-today/?.tsrc=rss",
-          "date": "2026-12-30T17:47:09.000Z"
+          "title": "Kraft Heinz (KHC) Suffers a Larger Drop Than the General Market: Key Insights",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/kraft-heinz-khc-suffers-larger-221504913.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:04.000Z"
         },
         {
-          "title": "The S&P 500 and Dow just logged ’death crosses.’ Can Santa still deliver a rally?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-just-logged-172950013.html?.tsrc=rss",
-          "date": "2026-12-30T17:29:50.000Z"
+          "title": "HP (HPQ) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/hp-hpq-falls-more-steeply-221504315.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:04.000Z"
         },
         {
-          "title": "Haoxin Holdings Limited Regains Compliance with Nasdaq's Minimum Bid Price Requirement",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/haoxin-holdings-limited-regains-compliance-172300993.html?.tsrc=rss",
-          "date": "2026-12-30T17:23:00.000Z"
+          "title": "Hercules Capital (HTGC) Declines More Than Market: Some Information for Investors",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/hercules-capital-htgc-declines-more-221504098.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:04.000Z"
         },
         {
-          "title": "What Did SentinelOne Tell You Before Its Stock Ran?",
-          "link": "https://www.trefis.com/stock/s/articles/640248/what-did-sentinelone-tell-you-before-its-stock-ran/2026-12-30?.tsrc=rss",
-          "date": "2026-12-30T17:22:25.000Z"
+          "title": "Hershey (HSY) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/hershey-hsy-falls-more-steeply-221504555.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:04.000Z"
         },
         {
-          "title": "Charles River Laboratories International (CRL), What Is Driving The Attention Now?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/charles-river-laboratories-international-crl-170918917.html?.tsrc=rss",
-          "date": "2026-12-30T17:09:18.000Z"
+          "title": "AppFolio (APPF) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/appfolio-appf-falls-more-steeply-221503392.html?.tsrc=rss",
+          "date": "2026-12-30T22:15:03.000Z"
         }
       ]
     },
@@ -324,44 +324,59 @@
       "name": "WSJ",
       "items": [
         {
+          "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+          "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+          "date": "2026-12-31T00:05:00.000Z"
+        },
+        {
+          "title": "WSJ Dollar Index Rises 0.08% to 100.87",
+          "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+          "date": "2026-12-30T22:28:00.000Z"
+        },
+        {
+          "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
+          "link": "https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main",
+          "date": "2026-12-30T22:26:00.000Z"
+        },
+        {
+          "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+          "link": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+          "date": "2026-12-30T22:01:00.000Z"
+        },
+        {
+          "title": "Financial Services Roundup: Market Talk",
+          "link": "https://www.wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main",
+          "date": "2026-12-30T21:59:00.000Z"
+        },
+        {
+          "title": "Energy & Utilities Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main",
+          "date": "2026-12-30T21:54:00.000Z"
+        },
+        {
+          "title": "U.S. Natural Gas Futures Slip Ahead of Storage Data",
+          "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
+          "date": "2026-12-30T21:27:00.000Z"
+        },
+        {
+          "title": "Oil Futures Fall Further On Large Build in U.S. Inventories",
+          "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
+          "date": "2026-12-30T20:52:00.000Z"
+        },
+        {
+          "title": "Gold Futures Settle Lower as Dollar Gains",
+          "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+          "date": "2026-12-30T19:53:00.000Z"
+        },
+        {
           "title": "Oura Removes Pricing, Size from IPO Filing",
           "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=rss_markets_main",
           "date": "2026-12-30T18:39:00.000Z"
         },
         {
-          "title": "Financial Services Roundup: Market Talk",
-          "link": "https://www.wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main",
-          "date": "2026-12-30T17:34:00.000Z"
-        },
-        {
-          "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
-          "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
-          "date": "2026-12-30T16:58:00.000Z"
-        },
-        {
           "title": "How the Democrats Plan to Level Their Sights on Wall Street",
           "link": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
           "date": "2026-12-30T16:29:00.000Z"
-        },
-        {
-          "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
-          "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
-          "date": "2026-12-30T16:11:00.000Z"
-        },
-        {
-          "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High",
-          "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
-          "date": "2026-12-30T15:42:00.000Z"
-        },
-        {
-          "title": "Oil Futures Fall on Reported Build in U.S. Inventories",
-          "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
-          "date": "2026-12-30T14:47:00.000Z"
-        },
-        {
-          "title": "U.S. Natural Gas Futures Steady With February As Front Month",
-          "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
-          "date": "2026-12-30T14:30:00.000Z"
         },
         {
           "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
@@ -379,7 +394,7 @@
           "date": "2026-12-30T10:30:00.000Z"
         },
         {
-          "title": "Stock Market Today: Stocks Drop to Session Lows",
+          "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes",
           "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
           "date": "2026-12-30T10:08:56.000Z"
         },
@@ -399,11 +414,6 @@
           "date": "2026-12-30T06:09:00.000Z"
         },
         {
-          "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
-          "link": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
-          "date": "2026-12-30T03:00:00.000Z"
-        },
-        {
           "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
           "link": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main",
           "date": "2026-12-30T02:00:00.000Z"
@@ -412,16 +422,6 @@
           "title": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
           "link": "https://www.wsj.com/personal-finance/is-a-100-000-a-year-college-degree-worth-it-how-one-family-made-the-decision-96efc342?mod=rss_markets_main",
           "date": "2026-12-30T00:00:00.000Z"
-        },
-        {
-          "title": "WSJ Dollar Index Rises 0.19% to 100.78",
-          "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
-          "date": "2026-12-29T22:46:00.000Z"
-        },
-        {
-          "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-          "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
-          "date": "2026-12-29T21:35:00.000Z"
         }
       ]
     }
