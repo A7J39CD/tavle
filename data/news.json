@@ -1,13 +1,23 @@
 {
-  "updated": "2026-12-31T21:32:02.891Z",
+  "updated": "2027-01-01T02:08:00.577Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
         {
-          "title": "Her «regner» fellesfyrverkeriet i Bodø over publikum",
-          "link": "https://www.nrk.no/artikkel/her-regner-fellesfyrverkeriet-i-bodo-over-publikum-1537341",
+          "title": "Politiet: Person skal ha blitt knivstukket i Vadsø",
+          "link": "https://www.nrk.no/nyheter/politiet_-person-skal-ha-blitt-knivstukket-i-vadso-1.18099167",
+          "date": "2027-01-01T01:44:36.000Z"
+        },
+        {
+          "title": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
+          "link": "https://www.nrk.no/nyheter/politiet_-tenaring_pakjort-av-beltevogn-i-flesberg-1.18099162",
+          "date": "2026-12-31T22:27:33.000Z"
+        },
+        {
+          "title": "Her «regner» fellesfyrverkeriet i Bodø over publikum: – Kom i sinnssyk fart",
+          "link": "https://www.nrk.no/artikkel/her-regner-fellesfyrverkeriet-i-bodo-over-publikum-kom-i-sinnssyk-fart-1537341",
           "date": "2026-12-31T19:37:07.000Z"
         },
         {
@@ -94,16 +104,6 @@
           "title": "Warholm blir tvinga til å gjere endringar: – Leif har masa på meg i mange år",
           "link": "https://www.nrk.no/artikkel/warholm-blir-tvinga-til-a-gjere-endringar-leif-har-masa-pa-meg-i-mange-ar-1536813",
           "date": "2026-12-31T11:02:39.000Z"
-        },
-        {
-          "title": "Fullt snøkaos og kraftig vind flytter Tour de Ski: – Sikkerhet er det viktigste",
-          "link": "https://www.nrk.no/artikkel/fullt-snokaos-og-kraftig-vind-flytter-tour-de-ski-sikkerhet-er-det-viktigste-1537315",
-          "date": "2026-12-31T11:02:17.000Z"
-        },
-        {
-          "title": "Desse endringane slår ut i lommeboka di i 2027",
-          "link": "https://www.nrk.no/artikkel/desse-endringane-slar-ut-i-lommeboka-di-i-2027-1536754",
-          "date": "2026-12-31T10:57:56.000Z"
         }
       ]
     },
@@ -112,12 +112,42 @@
       "name": "VG",
       "items": [
         {
+          "title": "Nyttårsbarnet på Sørlandet sykehus er ei jente",
+          "link": "https://www.vg.no/nyheter/i/2v3LG4/nyttaarsbarnet-paa-soerlandet-sykehus-er-ei-jente?utm_medium=rss",
+          "date": "2027-01-01T01:41:39.000Z"
+        },
+        {
+          "title": "Flere tusen tar kontakt: – Ikke la telefonen ligge",
+          "link": "https://www.vg.no/nyheter/i/PvyKab/kaass-furuseth-om-jul-og-nyttaar-hoeytiden-kan-forsterke-foelelsen-av-ensomhet?utm_medium=rss",
+          "date": "2027-01-01T01:36:50.000Z"
+        },
+        {
+          "title": "Person knivstukket i Vadsø",
+          "link": "https://www.vg.no/nyheter/i/4Ez5de/person-knivstukket-i-vadsoe?utm_medium=rss",
+          "date": "2027-01-01T01:01:37.000Z"
+        },
+        {
+          "title": "Bruce Willis’ kone: – Mitt livs største kjærlighet",
+          "link": "https://www.vg.no/rampelys/i/wd8wl5/emma-heming-willis-bruce-willis-kan-ikke-si-yippee-ki-yay-lenger?utm_medium=rss",
+          "date": "2027-01-01T00:32:14.000Z"
+        },
+        {
+          "title": "Her hyller Tromsø kong Harald",
+          "link": "https://www.vg.no/rampelys/i/R1yvL8/fjellsiden-i-tromsoe-er-brennende-h8-i-stedet-for-brennende-h5?utm_medium=rss",
+          "date": "2026-12-31T22:43:51.000Z"
+        },
+        {
+          "title": "Gutt alvorlig skadd i beltevogn-påkjørsel",
+          "link": "https://www.vg.no/nyheter/i/kM32kA/gutt-paakjoert-av-beltevogn-i-buskrud?utm_medium=rss",
+          "date": "2026-12-31T22:21:03.000Z"
+        },
+        {
           "title": "Klæbo og Iversen på tour: Stiller med egen privatsjåfør",
           "link": "https://www.vg.no/sport/i/Oy3wXw/groetting-om-klaebo-og-iversen-primadonnaer-begge-to?utm_medium=rss",
           "date": "2026-12-31T21:26:32.000Z"
         },
         {
-          "title": "Mindreårig anmeldt for fyrverkeri mot syklist",
+          "title": "Fyll og fyrverkeri: – Ungdom skyter mot biler, bygg og hverandre",
           "link": "https://www.vg.no/nyheter/i/dJm6Wj/fyrverkeritroebbel-flere-steder-i-landet?utm_medium=rss",
           "date": "2026-12-31T20:37:29.000Z"
         },
@@ -180,36 +210,6 @@
           "title": "Nyttårs-smell for stjernekeeperen",
           "link": "https://www.vg.no/sport/i/z0rvbq/courtois-fikk-en-uheldig-avslutning-paa-aaret?utm_medium=rss",
           "date": "2026-12-31T15:58:10.000Z"
-        },
-        {
-          "title": "KI-forsker: – Jeg er megabekymret",
-          "link": "https://www.vg.no/nyheter/i/AR3oxr/ki-toppen-spaar-dramatisk-2027?utm_medium=rss",
-          "date": "2026-12-31T15:15:01.000Z"
-        },
-        {
-          "title": "Golf-Hallvard hasteoperert i Thailand: – Kjedelig",
-          "link": "https://www.vg.no/rampelys/i/2v3EXv/golf-hallvard-hasteoperert-i-thailand-kjedelig?utm_medium=rss",
-          "date": "2026-12-31T15:12:50.000Z"
-        },
-        {
-          "title": "Historisk juvel fikk proffkontrakt med Arsenal på bursdagen",
-          "link": "https://www.vg.no/sport/i/Oy3wml/historisk-juvel-fikk-proffkontrakt-med-arsenal-paa-bursdagen?utm_medium=rss",
-          "date": "2026-12-31T14:34:26.000Z"
-        },
-        {
-          "title": "Suksessmanager i Premier League signerte ny kontrakt",
-          "link": "https://www.vg.no/sport/i/53n9yW/suksessmanager-i-premier-league-signerte-ny-kontrakt?utm_medium=rss",
-          "date": "2026-12-31T14:34:22.000Z"
-        },
-        {
-          "title": "Snøscooterulykke i Trøndelag: Fløyet til sykehus",
-          "link": "https://www.vg.no/nyheter/i/yz7QVa/snoescooterulykke-i-troendelag-floeyet-til-sykehus?utm_medium=rss",
-          "date": "2026-12-31T14:28:01.000Z"
-        },
-        {
-          "title": "Haaland ga julegave til Beckham: - Han var ikke særlig fornøyd",
-          "link": "https://www.vg.no/sport/i/yz7Qxr/haaland-fikk-julegave-fra-beckham-gaven-han-ga-tilbake-fikk-negativ-respons?utm_medium=rss",
-          "date": "2026-12-31T13:46:36.000Z"
         }
       ]
     },
@@ -218,104 +218,99 @@
       "name": "Yahoo Finance",
       "items": [
         {
-          "title": "US Equity Indexes End Lower This Week as Geopolitical Risks, Rate Concerns Mount",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212454435.html?.tsrc=rss",
-          "date": "2026-12-31T21:24:54.000Z"
+          "title": "Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own",
+          "link": "https://www.fool.com/investing/2026/12/31/want-1000-in-annual-dividend-income-heres-how-much-abbvie-stock-youd-need-to-own/?.tsrc=rss",
+          "date": "2027-01-01T01:20:02.000Z"
         },
         {
-          "title": "Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year.",
-          "link": "https://www.ibtimes.com/stocks-fall-renewed-iran-strikes-push-oil-above-90-3811481?.tsrc=rss",
-          "date": "2026-12-31T21:07:47.000Z"
+          "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/?.tsrc=rss",
+          "date": "2026-12-31T23:19:46.000Z"
         },
         {
-          "title": "EuroDry Ltd. Announces Publication of 2025 Environmental, Social and Governance (ESG) Report",
-          "link": "https://finance.yahoo.com/energy/articles/eurodry-ltd-announces-publication-2025-210500619.html?.tsrc=rss",
-          "date": "2026-12-31T21:05:00.000Z"
+          "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+          "link": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss",
+          "date": "2026-12-31T22:53:01.000Z"
         },
         {
-          "title": "A Sobering New Year’s Toast: $1,000 in the Maker of Jack Daniel’s Five Years Ago Is Worth Less Than $500",
-          "link": "https://247wallst.com/investing/2026/12/31/a-sobering-new-years-toast-1000-in-the-maker-of-jack-daniels-five-years-ago-is-worth-less-than-500/?.tsrc=rss",
-          "date": "2026-12-31T21:03:31.000Z"
+          "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
+          "date": "2026-12-31T22:39:21.000Z"
         },
         {
-          "title": "He Moves His $1.1 Million 401(k) to Cash at 62 After the S&P 500 Flashes a “Death Cross.” That Same Move Last Time Meant Walking Away From $333,000 in a Single Year",
-          "link": "https://247wallst.com/personal-finance/2026/12/31/he-moves-his-1-1-million-401k-to-cash-at-62-after-the-sp-500-flashes-a-death-cross-that-same-move-last-time-meant-walking-away-from-333000-in-a-single-year/?.tsrc=rss",
-          "date": "2026-12-31T21:02:07.000Z"
+          "title": "BC-Select Stock Indices",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223015423.html?.tsrc=rss",
+          "date": "2026-12-31T22:30:15.000Z"
         },
         {
-          "title": "Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-202608376.html?.tsrc=rss",
-          "date": "2026-12-31T20:26:08.000Z"
+          "title": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-vici-properties-inc-vici-221505580.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:05.000Z"
         },
         {
-          "title": "Is Dell Stock A Real Bargain After Its Drop?",
-          "link": "https://www.trefis.com/stock/dell/articles/640643/is-dell-stock-a-real-bargain-after-its-drop/2026-12-31?.tsrc=rss",
-          "date": "2026-12-31T20:25:07.000Z"
+          "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:04.000Z"
         },
         {
-          "title": "How the Mag 7 became the Lag 7 in 2026",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
-          "date": "2026-12-31T20:00:52.000Z"
+          "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:04.000Z"
         },
         {
-          "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
-          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html?.tsrc=rss",
-          "date": "2026-12-31T20:00:37.000Z"
+          "title": "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-clearway-energy-cwen-dipped-221504655.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:04.000Z"
         },
         {
-          "title": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
-          "link": "https://247wallst.com/investing/2026/12/31/applied-optoelectronics-falls-4-as-it-sets-a-shareholder-vote-to-raise-its-authorized-share-count-extending-a-31-monthly-slide/?.tsrc=rss",
-          "date": "2026-12-31T19:53:37.000Z"
+          "title": "Oneok Inc. (OKE) Dips More Than Broader Market: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/oneok-inc-oke-dips-more-221504869.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:04.000Z"
         },
         {
-          "title": "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It’s Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026",
-          "link": "https://247wallst.com/investing/2026/12/31/cathie-wood-holds-rocket-lab-in-three-ark-funds-today-its-dropping-4-as-space-stocks-retreat-leaving-it-down-26-for-2026/?.tsrc=rss",
-          "date": "2026-12-31T19:51:50.000Z"
+          "title": "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-pacific-biosciences-california-pacb-221504044.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:04.000Z"
         },
         {
-          "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
-          "link": "https://beincrypto.com/anthropic-stock-claude-privacy-claims-sift/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "date": "2026-12-31T19:42:31.000Z"
+          "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:04.000Z"
         },
         {
-          "title": "In 2026, geopolitics took a front seat for investors",
-          "link": "https://finance.yahoo.com/markets/article/in-2026-geopolitics-took-a-front-seat-for-investors-193155610.html?.tsrc=rss",
-          "date": "2026-12-31T19:31:55.000Z"
+          "title": "Why ATI (ATI) Dipped More Than Broader Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-ati-ati-dipped-more-221504104.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:04.000Z"
         },
         {
-          "title": "What Moved BlackBerry Stock On Wednesday?",
-          "link": "https://www.trefis.com/stock/bb/articles/640807/what-moved-blackberry-stock-on-wednesday/2026-12-31?.tsrc=rss",
-          "date": "2026-12-31T19:25:02.000Z"
+          "title": "Dropbox (DBX) Suffers a Larger Drop Than the General Market: Key Insights",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dropbox-dbx-suffers-larger-drop-221503978.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:03.000Z"
         },
         {
-          "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
-          "link": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html?.tsrc=rss",
-          "date": "2026-12-31T19:09:36.000Z"
+          "title": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:03.000Z"
         },
         {
-          "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
-          "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/?.tsrc=rss",
-          "date": "2026-12-31T19:07:01.000Z"
+          "title": "Dynatrace (DT) Dips More Than Broader Market: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dynatrace-dt-dips-more-broader-221503223.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:03.000Z"
         },
         {
-          "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
-          "link": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
-          "date": "2026-12-31T19:02:05.000Z"
+          "title": "Innovative Industrial Properties (IIPR) Dips More Than Broader Market: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/innovative-industrial-properties-iipr-dips-221503590.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:03.000Z"
         },
         {
-          "title": "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade",
-          "link": "https://247wallst.com/investing/2026/12/31/the-company-behind-your-credit-score-is-2026s-worst-sp-500-stock-it-still-turned-1000-into-more-than-4500-in-a-decade/?.tsrc=rss",
-          "date": "2026-12-31T18:38:59.000Z"
+          "title": "Equinix (EQIX) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-falls-more-steeply-221503013.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:03.000Z"
         },
         {
-          "title": "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes",
-          "link": "https://finance.yahoo.com/markets/articles/equities-fall-intraday-oil-jumps-183531461.html?.tsrc=rss",
-          "date": "2026-12-31T18:35:31.000Z"
-        },
-        {
-          "title": "Investing in the Stock Market in 2027? Make This Move First.",
-          "link": "https://www.fool.com/investing/2026/12/31/investing-in-the-stock-market-in-2027-make-this-move-first/?.tsrc=rss",
-          "date": "2026-12-31T18:35:01.000Z"
+          "title": "Griffon (GFF) Declines More Than Market: Some Information for Investors",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/griffon-gff-declines-more-market-221503033.html?.tsrc=rss",
+          "date": "2026-12-31T22:15:03.000Z"
         }
       ]
     },
@@ -324,14 +319,39 @@
       "name": "WSJ",
       "items": [
         {
-          "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-          "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
-          "date": "2026-12-31T21:26:00.000Z"
+          "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
+          "link": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
+          "date": "2027-01-01T02:00:00.000Z"
+        },
+        {
+          "title": "WSJ Dollar Index Rises 5.50% This Year to 101.20",
+          "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+          "date": "2027-01-01T00:05:00.000Z"
+        },
+        {
+          "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+          "link": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
+          "date": "2026-12-31T22:14:00.000Z"
         },
         {
           "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
           "link": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
-          "date": "2026-12-31T21:18:00.000Z"
+          "date": "2026-12-31T22:04:00.000Z"
+        },
+        {
+          "title": "Energy & Utilities Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main",
+          "date": "2026-12-31T21:56:00.000Z"
+        },
+        {
+          "title": "Tech, Media & Telecom Roundup: Market Talk",
+          "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-e7ef4ce0?mod=rss_markets_main",
+          "date": "2026-12-31T21:54:00.000Z"
+        },
+        {
+          "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+          "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
+          "date": "2026-12-31T21:26:00.000Z"
         },
         {
           "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
@@ -374,19 +394,9 @@
           "date": "2026-12-31T19:17:00.000Z"
         },
         {
-          "title": "Energy & Utilities Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main",
-          "date": "2026-12-31T17:32:00.000Z"
-        },
-        {
           "title": "Auto & Transport Roundup: Market Talk",
           "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-cc25a70e?mod=rss_markets_main",
           "date": "2026-12-31T17:25:00.000Z"
-        },
-        {
-          "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
-          "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-          "date": "2026-12-31T13:05:00.000Z"
         },
         {
           "title": "Bitcoin Has Flunked Every Test",
@@ -394,7 +404,7 @@
           "date": "2026-12-31T10:30:00.000Z"
         },
         {
-          "title": "Stock Market Today: Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+          "title": "Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran",
           "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
           "date": "2026-12-31T10:06:36.000Z"
         },
@@ -407,21 +417,6 @@
           "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
           "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
           "date": "2026-12-31T06:47:00.000Z"
-        },
-        {
-          "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
-          "link": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
-          "date": "2026-12-31T03:45:00.000Z"
-        },
-        {
-          "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
-          "link": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
-          "date": "2026-12-31T02:00:00.000Z"
-        },
-        {
-          "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
-          "link": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
-          "date": "2026-12-31T02:00:00.000Z"
         }
       ]
     }
