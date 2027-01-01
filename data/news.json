@@ -1,10 +1,45 @@
 {
-  "updated": "2027-01-01T02:08:00.577Z",
+  "updated": "2027-01-01T09:42:28.803Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Hektisk nyttårsnatt for politiet: – Ein del har nok ikkje hatt den beste starten på 2027",
+          "link": "https://www.nrk.no/artikkel/hektisk-nyttarsnatt-for-politiet-ein-del-har-nok-ikkje-hatt-den-beste-starten-pa-2027-1537353",
+          "date": "2027-01-01T09:28:22.000Z"
+        },
+        {
+          "title": "Ukraina: Seks sivile drept under nyttårsvåpenhvilen",
+          "link": "https://www.nrk.no/artikkel/ukraina-seks-sivile-drept-under-nyttarsvapenhvilen-1537361",
+          "date": "2027-01-01T08:39:05.000Z"
+        },
+        {
+          "title": "Johaug møtte på løpetur i bakrus: «Farsken, det lukter fyll her»",
+          "link": "https://www.nrk.no/artikkel/johaug-motte-pa-lopetur-i-bakrus-farsken-det-lukter-fyll-her-1535423",
+          "date": "2027-01-01T07:56:26.000Z"
+        },
+        {
+          "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
+          "link": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
+          "date": "2027-01-01T07:55:44.000Z"
+        },
+        {
+          "title": "Sykdomssmell for norsk favoritt – Klæbo startet året med et brak",
+          "link": "https://www.nrk.no/artikkel/sykdomssmell-for-norsk-favoritt-klabo-startet-aret-med-et-brak-1537356",
+          "date": "2027-01-01T07:21:05.000Z"
+        },
+        {
+          "title": "No kan du stemme på årets idrettsnamn i Noreg",
+          "link": "https://www.nrk.no/artikkel/no-kan-du-stemme-pa-arets-idrettsnamn-i-noreg-1536207",
+          "date": "2027-01-01T05:00:00.000Z"
+        },
+        {
+          "title": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
+          "link": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193",
+          "date": "2027-01-01T04:36:25.000Z"
+        },
         {
           "title": "Politiet: Person skal ha blitt knivstukket i Vadsø",
           "link": "https://www.nrk.no/nyheter/politiet_-person-skal-ha-blitt-knivstukket-i-vadso-1.18099167",
@@ -69,41 +104,6 @@
           "title": "Varsler taxirush: – Kommer til å bli vanvittig trykk",
           "link": "https://www.nrk.no/artikkel/varsler-taxirush-kommer-til-a-bli-vanvittig-trykk-1537290",
           "date": "2026-12-31T14:23:20.000Z"
-        },
-        {
-          "title": "Mann flys til sykehus etter snøscooterulykke på Røros",
-          "link": "https://www.nrk.no/nyheter/mann-flys-til-sykehus-etter-snoscooterulykke-pa-roros-1.18099147",
-          "date": "2026-12-31T14:14:24.000Z"
-        },
-        {
-          "title": "Anna Odine Strøm med hoppuke-seier: – Hun er utrolig sterk",
-          "link": "https://www.nrk.no/artikkel/anna-odine-strom-med-hoppuke-seier-hun-er-utrolig-sterk-1537333",
-          "date": "2026-12-31T14:11:01.000Z"
-        },
-        {
-          "title": "Slik feires nyttårsaften bare ett sted i hele Norge",
-          "link": "https://www.nrk.no/artikkel/slik-feires-nyttarsaften-bare-ett-sted-i-hele-norge-1537194",
-          "date": "2026-12-31T13:33:36.000Z"
-        },
-        {
-          "title": "Slik feirer verden nyttår",
-          "link": "https://www.nrk.no/artikkel/slik-feirer-verden-nyttar-1537300",
-          "date": "2026-12-31T13:23:40.000Z"
-        },
-        {
-          "title": "Snøtrøbbel på Østlandet",
-          "link": "https://www.nrk.no/artikkel/snotrobbel-pa-ostlandet-1537327",
-          "date": "2026-12-31T12:23:03.000Z"
-        },
-        {
-          "title": "Kvalen som stranda i Øygarden: Framleis ikkje funnen",
-          "link": "https://www.nrk.no/artikkel/kvalen-som-stranda-i-oygarden-framleis-ikkje-funnen-1537323",
-          "date": "2026-12-31T12:05:27.000Z"
-        },
-        {
-          "title": "Warholm blir tvinga til å gjere endringar: – Leif har masa på meg i mange år",
-          "link": "https://www.nrk.no/artikkel/warholm-blir-tvinga-til-a-gjere-endringar-leif-har-masa-pa-meg-i-mange-ar-1536813",
-          "date": "2026-12-31T11:02:39.000Z"
         }
       ]
     },
@@ -112,7 +112,62 @@
       "name": "VG",
       "items": [
         {
-          "title": "Nyttårsbarnet på Sørlandet sykehus er ei jente",
+          "title": "Ole Kvalsvik Settemsdal (16) omkom i skiulykken på Strandafjellet",
+          "link": "https://www.vg.no/nyheter/i/WmqQaQ/ole-kvalsvik-settemsdal-16-omkom-i-skiulykken-paa-strandafjellet?utm_medium=rss",
+          "date": "2027-01-01T09:30:57.000Z"
+        },
+        {
+          "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+          "link": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+          "date": "2027-01-01T08:31:27.000Z"
+        },
+        {
+          "title": "Råsterk start av de norske herrene – Emil Iversen slått ut",
+          "link": "https://www.vg.no/sport/i/Lo18j9/raasterk-start-av-de-norske-herrene-men-emil-iversen-slaatt-ut?utm_medium=rss",
+          "date": "2027-01-01T08:19:49.000Z"
+        },
+        {
+          "title": "Norske håp sjanseløse i vindfull Tour de Ski-prolog – italiensk sjokk",
+          "link": "https://www.vg.no/sport/i/6PkmXQ/norske-haap-sjanseloese-i-vindfull-tour-de-ski-prolog-italiensk-sjokk?utm_medium=rss",
+          "date": "2027-01-01T07:54:40.000Z"
+        },
+        {
+          "title": "Norges ukjente krigshelt",
+          "link": "https://www.vg.no/nyheter/i/0v44zE/norges-ukjente-krigshelt?utm_medium=rss",
+          "date": "2027-01-01T07:32:04.000Z"
+        },
+        {
+          "title": "Se bildene: Slik feiret verden nyttår",
+          "link": "https://www.vg.no/nyheter/i/ezPbzO/se-bildene-slik-feiret-verden-nyttaar?utm_medium=rss",
+          "date": "2027-01-01T06:37:14.000Z"
+        },
+        {
+          "title": "Oskar Opstad Vike står over Tour de Ski",
+          "link": "https://www.vg.no/sport/i/Oy3GyO/oskar-opstad-vike-staar-over-tour-de-ski?utm_medium=rss",
+          "date": "2027-01-01T06:26:36.000Z"
+        },
+        {
+          "title": "Flest omkomne fotgjengere siden 2016",
+          "link": "https://www.vg.no/nyheter/i/pMpoMX/flest-omkomne-fotgjengere-siden-2016?utm_medium=rss",
+          "date": "2027-01-01T06:20:23.000Z"
+        },
+        {
+          "title": "Langrennsstjerner raser mot nytt system: – Det er jo skremmende",
+          "link": "https://www.vg.no/sport/i/M51VoR/nytt-meldesystem-for-antidoping-faar-musgrave-til-aa-ville-legge-opp-flere-norske-stjerner-reagerer-kraftig?utm_medium=rss",
+          "date": "2027-01-01T03:56:32.000Z"
+        },
+        {
+          "title": "TMZ: Elvis tilbake på scenen – 50 år etter sin død",
+          "link": "https://www.vg.no/rampelys/i/oM64O0/elvis-presley-skal-vekkes-til-live-i-las-vegas?utm_medium=rss",
+          "date": "2027-01-01T03:52:23.000Z"
+        },
+        {
+          "title": "Trump ble fortalt at cubanske droner kunne sendes mot Mar-a-Lago",
+          "link": "https://www.vg.no/nyheter/i/KLpOpM/trump-ble-fortalt-at-cubanske-droner-kunne-sendes-mot-mar-a-lago?utm_medium=rss",
+          "date": "2027-01-01T02:48:01.000Z"
+        },
+        {
+          "title": "Årets nyttårsbarn: Fabian født kl. 00.01",
           "link": "https://www.vg.no/nyheter/i/2v3LG4/nyttaarsbarnet-paa-soerlandet-sykehus-er-ei-jente?utm_medium=rss",
           "date": "2027-01-01T01:41:39.000Z"
         },
@@ -155,61 +210,6 @@
           "title": "Kjendisene tar farvel med 2026: Isabelle Eriksen håper på en bedre start enn slutt på året",
           "link": "https://www.vg.no/rampelys/i/M51zmr/kjendisene-tar-farvel-med-2026-isabelle-eriksen-haaper-paa-en-bedre-start-enn-slutt-paa-aaret?utm_medium=rss",
           "date": "2026-12-31T20:16:47.000Z"
-        },
-        {
-          "title": "Slik unngår du å starte 2027 med bakrussmell",
-          "link": "https://www.vg.no/forbruker/i/KLpd74/slik-kan-du-faa-en-mildere-nyttaarsdag?utm_medium=rss",
-          "date": "2026-12-31T20:04:53.000Z"
-        },
-        {
-          "title": "OL-sensasjon åpner opp – ble tvangsinnlagt med spiseforstyrrelse",
-          "link": "https://www.vg.no/sport/i/mM1O2p/ol-sensasjon-aapner-opp-ble-tvangsinnlagt-med-spiseforstyrrelse?utm_medium=rss",
-          "date": "2026-12-31T19:43:52.000Z"
-        },
-        {
-          "title": "Kontroll på brann i parkeringskjeller i Drammen",
-          "link": "https://www.vg.no/nyheter/i/oM64am/politiet-kraftig-brann-i-parkeringskjeller-i-drammen?utm_medium=rss",
-          "date": "2026-12-31T18:56:23.000Z"
-        },
-        {
-          "title": "Ekspert om kongens nyttårstale: – Litt lite vågalt",
-          "link": "https://www.vg.no/rampelys/i/kM32Bv/kong-haakon-viii-holder-sin-foerste-nyttaarstale-som-norges-konge?utm_medium=rss",
-          "date": "2026-12-31T18:29:08.000Z"
-        },
-        {
-          "title": "Marius Lindvik imponerte i Garmisch – samtlige norske klare for nyttårshopprennet",
-          "link": "https://www.vg.no/sport/i/KLpdKe/marius-lindvik-imponerte-i-garmisch-samtlige-norske-klare-for-nyttaarshopprennet?utm_medium=rss",
-          "date": "2026-12-31T16:58:39.000Z"
-        },
-        {
-          "title": "Dommerpanel: Manchester United skulle aldri hatt straffe mot Arsenal",
-          "link": "https://www.vg.no/sport/i/kM32Pa/dommerpanel-manchester-united-skulle-aldri-hatt-straffe-mot-arsenal?utm_medium=rss",
-          "date": "2026-12-31T16:56:07.000Z"
-        },
-        {
-          "title": "Trondheim sentrum: – Skyter fyrverkeri i flere retninger",
-          "link": "https://www.vg.no/nyheter/i/dJm6QO/trondheim-sentrum-skyter-fyrverkeri-i-flere-retninger?utm_medium=rss",
-          "date": "2026-12-31T16:52:57.000Z"
-        },
-        {
-          "title": "Gutten som overlevde",
-          "link": "https://www.vg.no/nyheter/i/Oy3qvb/krigen-i-gaza-gutten-som-overlevde?utm_medium=rss",
-          "date": "2026-12-31T16:52:12.000Z"
-        },
-        {
-          "title": "Meta-topp beklager etter lekket lydopptak",
-          "link": "https://www.vg.no/nyheter/i/aGWgeA/meta-topp-beklager-etter-lekket-lydopptak?utm_medium=rss",
-          "date": "2026-12-31T16:49:21.000Z"
-        },
-        {
-          "title": "Norge får formannskapet i OSSE",
-          "link": "https://www.vg.no/nyheter/i/M51zJ5/norge-faar-formannsskapet-i-osse?utm_medium=rss",
-          "date": "2026-12-31T16:08:38.000Z"
-        },
-        {
-          "title": "Nyttårs-smell for stjernekeeperen",
-          "link": "https://www.vg.no/sport/i/z0rvbq/courtois-fikk-en-uheldig-avslutning-paa-aaret?utm_medium=rss",
-          "date": "2026-12-31T15:58:10.000Z"
         }
       ]
     },
@@ -218,9 +218,44 @@
       "name": "Yahoo Finance",
       "items": [
         {
+          "title": "Alphabet Took Verizon's Place in the Dow in June. Here's Which Stock I Like Better for 2027.",
+          "link": "https://www.fool.com/investing/2027/01/01/alphabet-took-verizon-s-place-in-the-dow-in-june-here-s-which-stock-i-like-better-for-2027/?.tsrc=rss",
+          "date": "2027-01-01T08:54:01.000Z"
+        },
+        {
+          "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+          "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+          "date": "2027-01-01T08:35:01.000Z"
+        },
+        {
+          "title": "PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-holdings-pypl-could-18-081028958.html?.tsrc=rss",
+          "date": "2027-01-01T08:10:28.000Z"
+        },
+        {
+          "title": "Our five-step guide to smart investing in 2027",
+          "link": "https://uk.finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html?.tsrc=rss",
+          "date": "2027-01-01T06:00:00.000Z"
+        },
+        {
+          "title": "Why Everyone Is Watching Home Depot (HD) Right Now",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-everyone-watching-home-depot-031440050.html?.tsrc=rss",
+          "date": "2027-01-01T03:14:40.000Z"
+        },
+        {
+          "title": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There.",
+          "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-is-showing-something-it-has-shown-only-4-other-times-in-almost-a-century-history-says-how-stocks-fared-from-there/?.tsrc=rss",
+          "date": "2027-01-01T02:57:02.000Z"
+        },
+        {
           "title": "Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own",
           "link": "https://www.fool.com/investing/2026/12/31/want-1000-in-annual-dividend-income-heres-how-much-abbvie-stock-youd-need-to-own/?.tsrc=rss",
           "date": "2027-01-01T01:20:02.000Z"
+        },
+        {
+          "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
+          "link": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027?.tsrc=rss",
+          "date": "2027-01-01T00:30:03.000Z"
         },
         {
           "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
@@ -271,46 +306,6 @@
           "title": "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today",
           "link": "https://finance.yahoo.com/markets/stocks/articles/why-pacific-biosciences-california-pacb-221504044.html?.tsrc=rss",
           "date": "2026-12-31T22:15:04.000Z"
-        },
-        {
-          "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
-          "date": "2026-12-31T22:15:04.000Z"
-        },
-        {
-          "title": "Why ATI (ATI) Dipped More Than Broader Market Today",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-ati-ati-dipped-more-221504104.html?.tsrc=rss",
-          "date": "2026-12-31T22:15:04.000Z"
-        },
-        {
-          "title": "Dropbox (DBX) Suffers a Larger Drop Than the General Market: Key Insights",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/dropbox-dbx-suffers-larger-drop-221503978.html?.tsrc=rss",
-          "date": "2026-12-31T22:15:03.000Z"
-        },
-        {
-          "title": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
-          "date": "2026-12-31T22:15:03.000Z"
-        },
-        {
-          "title": "Dynatrace (DT) Dips More Than Broader Market: What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/dynatrace-dt-dips-more-broader-221503223.html?.tsrc=rss",
-          "date": "2026-12-31T22:15:03.000Z"
-        },
-        {
-          "title": "Innovative Industrial Properties (IIPR) Dips More Than Broader Market: What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/innovative-industrial-properties-iipr-dips-221503590.html?.tsrc=rss",
-          "date": "2026-12-31T22:15:03.000Z"
-        },
-        {
-          "title": "Equinix (EQIX) Falls More Steeply Than Broader Market: What Investors Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-falls-more-steeply-221503013.html?.tsrc=rss",
-          "date": "2026-12-31T22:15:03.000Z"
-        },
-        {
-          "title": "Griffon (GFF) Declines More Than Market: Some Information for Investors",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/griffon-gff-declines-more-market-221503033.html?.tsrc=rss",
-          "date": "2026-12-31T22:15:03.000Z"
         }
       ]
     },
@@ -404,11 +399,6 @@
           "date": "2026-12-31T10:30:00.000Z"
         },
         {
-          "title": "Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
-          "date": "2026-12-31T10:06:36.000Z"
-        },
-        {
           "title": "European Stock Indexes Mixed at Open",
           "link": "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
           "date": "2026-12-31T08:32:00.000Z"
@@ -417,6 +407,11 @@
           "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
           "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
           "date": "2026-12-31T06:47:00.000Z"
+        },
+        {
+          "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
+          "link": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
+          "date": "2026-12-31T03:45:00.000Z"
         }
       ]
     }
