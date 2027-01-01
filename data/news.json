@@ -1,10 +1,45 @@
 {
-  "updated": "2027-01-01T17:44:20.775Z",
+  "updated": "2027-01-01T22:55:05.175Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Eksplosjoner i Iran",
+          "link": "https://www.nrk.no/artikkel/eksplosjoner-i-iran-1537395",
+          "date": "2027-01-01T22:51:36.000Z"
+        },
+        {
+          "title": "AFP: Eksplosjoner i Teheran",
+          "link": "https://www.nrk.no/nyheter/afp_-eksplosjoner-i-teheran-1.18099211",
+          "date": "2027-01-01T22:45:51.000Z"
+        },
+        {
+          "title": "Gucci-eier kasserte 157.000 vesker og andre lærprodukter i 2025",
+          "link": "https://www.nrk.no/artikkel/gucci-eier-kasserte-157000-vesker-og-andre-larprodukter-i-2025-1537354",
+          "date": "2027-01-01T21:37:16.000Z"
+        },
+        {
+          "title": "Frankrike: Kopiar av 70.000 ID-kort kan vera på avvegar",
+          "link": "https://www.nrk.no/artikkel/frankrike-kopiar-av-70000-id-kort-kan-vera-pa-avvegar-1534899",
+          "date": "2027-01-01T21:36:03.000Z"
+        },
+        {
+          "title": "Støre skroter «eldrebølgen»: – Jeg vil heller kalle det «eldrekraften»",
+          "link": "https://www.nrk.no/artikkel/store-skroter-eldrebolgen-jeg-vil-heller-kalle-det-eldrekraften-1537385",
+          "date": "2027-01-01T18:21:18.000Z"
+        },
+        {
+          "title": "Redningsaksjon på Voss: Far og sønn reddet ned fra fjellet",
+          "link": "https://www.nrk.no/artikkel/redningsaksjon-pa-voss-far-og-sonn-reddet-ned-fra-fjellet-1537391",
+          "date": "2027-01-01T18:04:25.000Z"
+        },
+        {
+          "title": "Sametings­‡presidenten i nyttårstalen: – 50.000 flere samisktalende",
+          "link": "https://www.nrk.no/artikkel/sametingspresidenten-i-nyttarstalen-50000-flere-samisktalende-1537080",
+          "date": "2027-01-01T17:50:06.000Z"
+        },
         {
           "title": "Mehl om framtida: – Absolutt klar for store oppgåver",
           "link": "https://www.nrk.no/artikkel/mehl-om-framtida-absolutt-klar-for-store-oppgaver-1537386",
@@ -69,41 +104,6 @@
           "title": "Ole (16) omkom på Strandafjellet",
           "link": "https://www.nrk.no/artikkel/ole-16-omkom-pa-strandafjellet-1537366",
           "date": "2027-01-01T09:45:13.000Z"
-        },
-        {
-          "title": "Hektisk nyttårsnatt for politiet: – Ein del har nok ikkje hatt den beste starten på 2027",
-          "link": "https://www.nrk.no/artikkel/hektisk-nyttarsnatt-for-politiet-ein-del-har-nok-ikkje-hatt-den-beste-starten-pa-2027-1537353",
-          "date": "2027-01-01T09:28:22.000Z"
-        },
-        {
-          "title": "Ukraina: Seks sivile drept under nyttårsvåpenhvilen",
-          "link": "https://www.nrk.no/artikkel/ukraina-seks-sivile-drept-under-nyttarsvapenhvilen-1537361",
-          "date": "2027-01-01T08:39:05.000Z"
-        },
-        {
-          "title": "Johaug møtte på løpetur i bakrus: «Farsken, det lukter fyll her»",
-          "link": "https://www.nrk.no/artikkel/johaug-motte-pa-lopetur-i-bakrus-farsken-det-lukter-fyll-her-1535423",
-          "date": "2027-01-01T07:56:26.000Z"
-        },
-        {
-          "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
-          "link": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
-          "date": "2027-01-01T07:55:44.000Z"
-        },
-        {
-          "title": "Klæbo forklarer TV-bildene: – Kan tolkes på alle mulige måter",
-          "link": "https://www.nrk.no/artikkel/klabo-forklarer-tv-bildene-kan-tolkes-pa-alle-mulige-mater-1537356",
-          "date": "2027-01-01T07:21:05.000Z"
-        },
-        {
-          "title": "No kan du stemme på årets idrettsnamn under «Idrettsgallaen»",
-          "link": "https://www.nrk.no/artikkel/no-kan-du-stemme-pa-arets-idrettsnamn-under-idrettsgallaen-1536207",
-          "date": "2027-01-01T05:00:00.000Z"
-        },
-        {
-          "title": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
-          "link": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193",
-          "date": "2027-01-01T04:36:25.000Z"
         }
       ]
     },
@@ -111,6 +111,76 @@
       "id": "vg",
       "name": "VG",
       "items": [
+        {
+          "title": "Eksplosjoner i Iran",
+          "link": "https://www.vg.no/nyheter/i/6Pkp3W/eksplosjoner-nordoest-i-iran?utm_medium=rss",
+          "date": "2027-01-01T22:41:51.000Z"
+        },
+        {
+          "title": "Dartfenomenet Littler suste videre i jakten på ny VM-tittel – klar for semifinale",
+          "link": "https://www.vg.no/sport/i/kM34E9/dartfenomenet-luke-littler-suser-videre-i-jakten-paa-ny-vm-tittel-klar-for-semifinale?utm_medium=rss",
+          "date": "2027-01-01T22:26:12.000Z"
+        },
+        {
+          "title": "Brukerdata på avveie fra norsk fertilitetsklinikk: – Kartlegger omfanget",
+          "link": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie?utm_medium=rss",
+          "date": "2027-01-01T21:57:58.000Z"
+        },
+        {
+          "title": "Pickford i ordkrig med hissige Everton-fans etter ydmykelse",
+          "link": "https://www.vg.no/sport/i/aGWX74/leeds-stjerne-scoret-mot-gamleklubben-everton-refses-av-ekspertene?utm_medium=rss",
+          "date": "2027-01-01T21:55:58.000Z"
+        },
+        {
+          "title": "Landsby begravet i snø – 17-åring funnet i live etter fem dager",
+          "link": "https://www.vg.no/nyheter/i/r8WB2R/snoeskred-i-kashmir-17-aar-gammel-gutt-reddet-i-live?utm_medium=rss",
+          "date": "2027-01-01T21:29:53.000Z"
+        },
+        {
+          "title": "Nigel Farage giftet seg i hemmelighet på nyttårsaften",
+          "link": "https://www.vg.no/rampelys/i/pMpJ6E/nigel-farage-giftet-seg-med-laure-ferrari?utm_medium=rss",
+          "date": "2027-01-01T21:07:04.000Z"
+        },
+        {
+          "title": "Åpenhjertig Freyr: – Vært en vanskelig jul",
+          "link": "https://www.vg.no/sport/i/lMz71L/freyr-alexandersson-julen-har-vaert-vanskelig?utm_medium=rss",
+          "date": "2027-01-01T20:51:18.000Z"
+        },
+        {
+          "title": "«Making A Murderer»-tenåring får redusert straff",
+          "link": "https://www.vg.no/nyheter/i/vkOvQV/making-a-murderer-livstidsdom-reduseres-for-16-aarig-drapsmann?utm_medium=rss",
+          "date": "2027-01-01T20:28:48.000Z"
+        },
+        {
+          "title": "Dette preget Ukraina-krigen i 2026",
+          "link": "https://www.vg.no/nyheter/i/R1yeL2/krigen-utenfor-kartet?utm_medium=rss",
+          "date": "2027-01-01T20:15:21.000Z"
+        },
+        {
+          "title": "Trine Rein: – Lei meg på vegne av menneskeheten",
+          "link": "https://www.vg.no/rampelys/i/vkO40p/dyrevenn-trine-rein-kraftig-ut-mot-fyrverkeri?utm_medium=rss",
+          "date": "2027-01-01T19:33:53.000Z"
+        },
+        {
+          "title": "Årets første «Hver gang vi møtes»: Dette er VGs dom over låtene",
+          "link": "https://www.vg.no/rampelys/i/2v3qxy/hver-gang-vi-motes-2027-janove-ottesen-hylles?utm_medium=rss",
+          "date": "2027-01-01T19:29:46.000Z"
+        },
+        {
+          "title": "Glimt-helten Amahl Pellegrino er klubbløs: – Skal spille til jeg er 40",
+          "link": "https://www.vg.no/sport/i/pMpoqX/amahl-pellegrino-staar-uten-kontrakt?utm_medium=rss",
+          "date": "2027-01-01T19:24:43.000Z"
+        },
+        {
+          "title": "Støre hyller Jakob (14) i nyttårstalen",
+          "link": "https://www.vg.no/nyheter/i/AR36ar/jakob-14-hylles-i-stoeres-nyttaarstale?utm_medium=rss",
+          "date": "2027-01-01T18:30:47.000Z"
+        },
+        {
+          "title": "Britisk ambassadepersonell trekkes ut av Iran",
+          "link": "https://www.vg.no/nyheter/i/aGW55O/storbritannia-trekker-ambassadepersonell-ut-av-iran?utm_medium=rss",
+          "date": "2027-01-01T18:23:38.000Z"
+        },
         {
           "title": "Klemmen vekker oppsikt etter knallhard dopingkritikk",
           "link": "https://www.vg.no/sport/i/dJmxeq/maja-dahlqvist-slaktet-tyske-victoria-carls-seier-etter-dopingdom-saa-fikk-hun-en-klem-paa-tour-de-ski-aapningen?utm_medium=rss",
@@ -140,76 +210,6 @@
           "title": "Prins William håver inn",
           "link": "https://www.vg.no/rampelys/i/53nPOX/prins-williams-kongelige-pott-21-6-millioner-pund?utm_medium=rss",
           "date": "2027-01-01T15:20:28.000Z"
-        },
-        {
-          "title": "Rapport: «Hysj»-praksis beskyttet Epsteins hemmeligheter",
-          "link": "https://www.vg.no/nyheter/i/dJmBgB/jeffrey-epstein-dette-skjedde-paa-zorro-ranch?utm_medium=rss",
-          "date": "2027-01-01T14:53:17.000Z"
-        },
-        {
-          "title": "Lana Del Rey slipper to album samme dag",
-          "link": "https://www.vg.no/rampelys/i/53nPq1/lana-del-rey-utgir-to-nye-album-i-april?utm_medium=rss",
-          "date": "2027-01-01T14:35:50.000Z"
-        },
-        {
-          "title": "Nå har britenes livslange tobakks­salgsforbud startet",
-          "link": "https://www.vg.no/nyheter/i/M514vr/naa-starter-britenes-livslange-tobakkssalgsforbud?utm_medium=rss",
-          "date": "2027-01-01T12:45:02.000Z"
-        },
-        {
-          "title": "Eksperter advarer mot å «maksimere» ADHD-medisin",
-          "link": "https://www.vg.no/forbruker/i/0vndL2/raadene-som-skal-gi-bedre-effekt-av-adhd-medisin?utm_medium=rss",
-          "date": "2027-01-01T12:33:46.000Z"
-        },
-        {
-          "title": "To drept av fyrverkeri i Tyskland",
-          "link": "https://www.vg.no/nyheter/i/PvykLb/to-drept-av-fyrverkeri-i-tyskland?utm_medium=rss",
-          "date": "2027-01-01T11:57:54.000Z"
-        },
-        {
-          "title": "Magnus Carlsen (36) skal bli far igjen",
-          "link": "https://www.vg.no/sport/i/vkO4Gj/magnus-carlsen-skal-bli-far-igjen?utm_medium=rss",
-          "date": "2027-01-01T11:29:20.000Z"
-        },
-        {
-          "title": "Ti personer fikk øyeskader etter fyrverkeri: Barn alvorlig skadet",
-          "link": "https://www.vg.no/nyheter/i/PvykwX/ti-personer-fikk-oeyeskader-av-fyrverkeri-fire-er-alvorlig-skadet?utm_medium=rss",
-          "date": "2027-01-01T11:13:22.000Z"
-        },
-        {
-          "title": "Klæbo slo tilbake med seier i tour-starten: – Utklassing",
-          "link": "https://www.vg.no/sport/i/8PBrXE/klaebo-slo-tilbake-med-seier-i-tour-starten?utm_medium=rss",
-          "date": "2027-01-01T10:47:43.000Z"
-        },
-        {
-          "title": "Eldrebølgen: – Pårørende knekker sammen",
-          "link": "https://www.vg.no/helse/i/j3dE5e/overlege-paaroerende-i-eldreomsorgen-knekker-sammen?utm_medium=rss",
-          "date": "2027-01-01T10:24:27.000Z"
-        },
-        {
-          "title": "Hylles etter første pallplass – men ny fiasko for stortalent",
-          "link": "https://www.vg.no/sport/i/qOR2VE/disket-etter-to-gule-kort?utm_medium=rss",
-          "date": "2027-01-01T10:22:05.000Z"
-        },
-        {
-          "title": "Ole Kvalsvik Settemsdal (16) omkom i skiulykken på Strandafjellet",
-          "link": "https://www.vg.no/nyheter/i/WmqQaQ/ole-kvalsvik-settemsdal-16-omkom-i-skiulykken-paa-strandafjellet?utm_medium=rss",
-          "date": "2027-01-01T09:30:57.000Z"
-        },
-        {
-          "title": "Flere brudd på skjør våpenhvile i Ukraina",
-          "link": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
-          "date": "2027-01-01T08:31:27.000Z"
-        },
-        {
-          "title": "Råsterk start av de norske herrene – Emil Iversen slått ut",
-          "link": "https://www.vg.no/sport/i/Lo18j9/raasterk-start-av-de-norske-herrene-men-emil-iversen-slaatt-ut?utm_medium=rss",
-          "date": "2027-01-01T08:19:49.000Z"
-        },
-        {
-          "title": "Norske håp sjanseløse i vindfull Tour de Ski-prolog – italiensk sjokk",
-          "link": "https://www.vg.no/sport/i/6PkmXQ/norske-haap-sjanseloese-i-vindfull-tour-de-ski-prolog-italiensk-sjokk?utm_medium=rss",
-          "date": "2027-01-01T07:54:40.000Z"
         }
       ]
     },
@@ -217,6 +217,91 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+          "link": "https://www.fool.com/investing/2027/01/01/warren-buffett-said-you-should-be-ready-for-the-stock-market-to-cut-any-stock-you-own-in-half-history-says-he-was-right/?.tsrc=rss",
+          "date": "2027-01-01T22:38:01.000Z"
+        },
+        {
+          "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+          "link": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/?.tsrc=rss",
+          "date": "2027-01-01T21:55:40.000Z"
+        },
+        {
+          "title": "Every major Wall Street S&P 500 price target for 2027",
+          "link": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
+          "date": "2027-01-01T21:50:35.000Z"
+        },
+        {
+          "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
+          "link": "https://www.tikr.com/blog/moderna-is-going-to-be-the-most-valuable-drug-company-in-the-world-per-steve-weiss-eli-lilly-stands-in-the-way?ref=yahoofinance&tlnk=yf-270101-j26829xc&.tsrc=rss",
+          "date": "2027-01-01T21:35:34.000Z"
+        },
+        {
+          "title": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
+          "link": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/?.tsrc=rss",
+          "date": "2027-01-01T21:33:45.000Z"
+        },
+        {
+          "title": "Prediction: The Dow Will More Than Double Its 1,457-Point Gain in 2027. Here's What History and Wall Street Say",
+          "link": "https://www.fool.com/investing/2027/01/01/prediction-the-dow-will-more-than-double-its-1-457-point-gain-in-2027-here-s-what-history-and-wall-street-say/?.tsrc=rss",
+          "date": "2027-01-01T21:25:41.000Z"
+        },
+        {
+          "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
+          "date": "2027-01-01T21:20:02.000Z"
+        },
+        {
+          "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+          "link": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/?.tsrc=rss",
+          "date": "2027-01-01T20:32:13.000Z"
+        },
+        {
+          "title": "History Says This ETF Could Make You a Millionaire. Here's How.",
+          "link": "https://www.fool.com/investing/2027/01/01/history-says-this-etf-could-make-you-a-millionaire-heres-how/?.tsrc=rss",
+          "date": "2027-01-01T20:20:02.000Z"
+        },
+        {
+          "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+          "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
+          "date": "2027-01-01T20:12:24.000Z"
+        },
+        {
+          "title": "Why Rubrik Stock Surged 17.6% This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/?.tsrc=rss",
+          "date": "2027-01-01T19:38:13.000Z"
+        },
+        {
+          "title": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+          "link": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/?.tsrc=rss",
+          "date": "2027-01-01T19:32:54.000Z"
+        },
+        {
+          "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+          "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
+          "date": "2027-01-01T18:36:24.000Z"
+        },
+        {
+          "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+          "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
+          "date": "2027-01-01T18:05:02.000Z"
+        },
+        {
+          "title": "Why Arqit Quantum Stock Surged 21% This Week",
+          "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/?.tsrc=rss",
+          "date": "2027-01-01T18:05:01.000Z"
+        },
+        {
+          "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+          "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss",
+          "date": "2027-01-01T18:02:45.000Z"
+        },
+        {
+          "title": "How Much Risk is AI Market Concentration Posing?",
+          "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
+          "date": "2027-01-01T18:00:00.000Z"
+        },
         {
           "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
           "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
@@ -231,91 +316,6 @@
           "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
           "link": "https://247wallst.com/investing/2027/01/01/ten-winning-years-in-a-row-have-turned-1000-in-eli-lilly-into-more-than-18000/?.tsrc=rss",
           "date": "2027-01-01T17:01:02.000Z"
-        },
-        {
-          "title": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks",
-          "link": "https://247wallst.com/investing/2027/01/01/wall-street-sees-84-upside-in-servicenow-one-of-2026s-worst-stocks/?.tsrc=rss",
-          "date": "2027-01-01T16:57:18.000Z"
-        },
-        {
-          "title": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?",
-          "link": "https://247wallst.com/investing/2027/01/01/amex-stock-is-22-off-its-record-at-15-times-forward-earnings-buy-the-dip/?.tsrc=rss",
-          "date": "2027-01-01T16:42:41.000Z"
-        },
-        {
-          "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-          "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
-          "date": "2027-01-01T16:35:02.000Z"
-        },
-        {
-          "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
-          "link": "https://www.fool.com/investing/2027/01/01/wall-street-entering-2027-with-15-trillion-bubble-not-ai-bursting-before-our-eyes/?.tsrc=rss",
-          "date": "2027-01-01T16:26:02.000Z"
-        },
-        {
-          "title": "Why Americans Missed Out on The European Stock Market Rally in 2026",
-          "link": "https://beincrypto.com/american-investors-miss-europe-stock-rally/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "date": "2027-01-01T16:03:26.000Z"
-        },
-        {
-          "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
-          "link": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/?.tsrc=rss",
-          "date": "2027-01-01T15:50:02.000Z"
-        },
-        {
-          "title": "Why SentinelOne Stock Jumped This Week",
-          "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/?.tsrc=rss",
-          "date": "2027-01-01T15:30:24.000Z"
-        },
-        {
-          "title": "Signet (SIG) Down 12.1% Since Last Earnings Report: Can It Rebound?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/signet-sig-down-12-1-153004813.html?.tsrc=rss",
-          "date": "2027-01-01T15:30:04.000Z"
-        },
-        {
-          "title": "Five Below (FIVE) Down 22.9% Since Last Earnings Report: Can It Rebound?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-five-down-22-153004210.html?.tsrc=rss",
-          "date": "2027-01-01T15:30:04.000Z"
-        },
-        {
-          "title": "Netskope (NTSK) Up 18.1% Since Last Earnings Report: Can It Continue?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-18-1-since-153004822.html?.tsrc=rss",
-          "date": "2027-01-01T15:30:04.000Z"
-        },
-        {
-          "title": "Donaldson (DCI) Down 7% Since Last Earnings Report: Can It Rebound?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/donaldson-dci-down-7-since-153003765.html?.tsrc=rss",
-          "date": "2027-01-01T15:30:03.000Z"
-        },
-        {
-          "title": "Why Is Cracker Barrel (CBRL) Down 13.8% Since Last Earnings Report?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-cracker-barrel-cbrl-down-153003783.html?.tsrc=rss",
-          "date": "2027-01-01T15:30:03.000Z"
-        },
-        {
-          "title": "American Eagle (AEO) Down 6.8% Since Last Earnings Report: Can It Rebound?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/american-eagle-aeo-down-6-153002072.html?.tsrc=rss",
-          "date": "2027-01-01T15:30:02.000Z"
-        },
-        {
-          "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
-          "link": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/?.tsrc=rss",
-          "date": "2027-01-01T15:12:44.000Z"
-        },
-        {
-          "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
-          "link": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8&.tsrc=rss",
-          "date": "2027-01-01T14:42:33.000Z"
-        },
-        {
-          "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-          "link": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/?.tsrc=rss",
-          "date": "2027-01-01T14:37:14.000Z"
-        },
-        {
-          "title": "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.",
-          "link": "https://www.fool.com/investing/2027/01/01/how-likely-is-it-stock-market-crashes-under-donald-trump-in-2027-heres-what-history-tells-us/?.tsrc=rss",
-          "date": "2027-01-01T14:26:02.000Z"
         }
       ]
     },
