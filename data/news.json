@@ -1,13 +1,23 @@
 {
-  "updated": "2027-01-01T22:55:05.175Z",
+  "updated": "2027-01-02T03:00:48.058Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
         {
-          "title": "Eksplosjoner i Iran",
-          "link": "https://www.nrk.no/artikkel/eksplosjoner-i-iran-1537395",
+          "title": "USA brukte «alle bombers mor» i angrep på Iran",
+          "link": "https://www.nrk.no/artikkel/usa-brukte-alle-bombers-mor-i-angrep-pa-iran-1537396",
+          "date": "2027-01-02T02:35:53.000Z"
+        },
+        {
+          "title": "Israel: Iran har skutt missiler mot Israel",
+          "link": "https://www.nrk.no/nyheter/israel_-iran-har-skutt-missiler-mot-israel-1.18099212",
+          "date": "2027-01-01T23:57:03.000Z"
+        },
+        {
+          "title": "USA og Israel har angrepet Iran",
+          "link": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395",
           "date": "2027-01-01T22:51:36.000Z"
         },
         {
@@ -94,16 +104,6 @@
           "title": "Skalv på startstreken før sin første pallplass: – Jeg blir veldig kald av meg",
           "link": "https://www.nrk.no/artikkel/skalv-pa-startstreken-for-sin-forste-pallplass-jeg-blir-veldig-kald-av-meg-1537362",
           "date": "2027-01-01T10:13:35.000Z"
-        },
-        {
-          "title": "Flere universiteter krever at rektor kan sikkerhetsklareres",
-          "link": "https://www.nrk.no/artikkel/flere-universiteter-krever-at-rektor-kan-sikkerhetsklareres-1537324",
-          "date": "2027-01-01T09:57:13.000Z"
-        },
-        {
-          "title": "Ole (16) omkom på Strandafjellet",
-          "link": "https://www.nrk.no/artikkel/ole-16-omkom-pa-strandafjellet-1537366",
-          "date": "2027-01-01T09:45:13.000Z"
         }
       ]
     },
@@ -112,7 +112,37 @@
       "name": "VG",
       "items": [
         {
-          "title": "Eksplosjoner i Iran",
+          "title": "Brann i tankskip utenfor Hirtshals",
+          "link": "https://www.vg.no/nyheter/i/Vx1yoW/brann-i-tankskip-utenfor-hirtshals?utm_medium=rss",
+          "date": "2027-01-02T02:44:01.000Z"
+        },
+        {
+          "title": "Iransk TV: Drept i angrepet",
+          "link": "https://www.vg.no/nyheter/i/Wmq9aj/iransk-tv-drept-i-angrepet?utm_medium=rss",
+          "date": "2027-01-02T02:09:04.000Z"
+        },
+        {
+          "title": "Fly skled av rullebanen i Florida – Fem til sykehus",
+          "link": "https://www.vg.no/nyheter/i/0v4eWM/fly-skled-av-rullebanen-i-florida-fem-til-sykehus?utm_medium=rss",
+          "date": "2027-01-02T01:41:41.000Z"
+        },
+        {
+          "title": "USA slapp megabombe over Iran",
+          "link": "https://www.vg.no/nyheter/i/8PB3Od/cnn-usa-slapp-alle-bombers-mor-over-iran?utm_medium=rss",
+          "date": "2027-01-02T01:40:14.000Z"
+        },
+        {
+          "title": "Elina skulle se på rakettene – ble truffet",
+          "link": "https://www.vg.no/nyheter/i/r8W0gK/elina-skulle-se-paa-rakettene-ble-truffet?utm_medium=rss",
+          "date": "2027-01-02T01:09:33.000Z"
+        },
+        {
+          "title": "Vitne til VG: – Hører flyalarmen og smell",
+          "link": "https://www.vg.no/nyheter/i/JnEKB4/eisenkot-usa-saa-ikke-flere-diplomatiske-muligheter?utm_medium=rss",
+          "date": "2027-01-02T00:39:12.000Z"
+        },
+        {
+          "title": "USA og Israel angriper flere mål i Iran: – Langt fra over",
           "link": "https://www.vg.no/nyheter/i/6Pkp3W/eksplosjoner-nordoest-i-iran?utm_medium=rss",
           "date": "2027-01-01T22:41:51.000Z"
         },
@@ -180,36 +210,6 @@
           "title": "Britisk ambassadepersonell trekkes ut av Iran",
           "link": "https://www.vg.no/nyheter/i/aGW55O/storbritannia-trekker-ambassadepersonell-ut-av-iran?utm_medium=rss",
           "date": "2027-01-01T18:23:38.000Z"
-        },
-        {
-          "title": "Klemmen vekker oppsikt etter knallhard dopingkritikk",
-          "link": "https://www.vg.no/sport/i/dJmxeq/maja-dahlqvist-slaktet-tyske-victoria-carls-seier-etter-dopingdom-saa-fikk-hun-en-klem-paa-tour-de-ski-aapningen?utm_medium=rss",
-          "date": "2027-01-01T17:34:24.000Z"
-        },
-        {
-          "title": "Sykehjem-angrepet i Bergen: Retten tror ikke mann i 70-årene ville drepe",
-          "link": "https://www.vg.no/nyheter/i/R1yJp2/retten-betviler-drapsforsoek-paa-kvinne-i-90-aarene?utm_medium=rss",
-          "date": "2027-01-01T17:30:28.000Z"
-        },
-        {
-          "title": "Syv familie­medlemmer drept: – Vi mistet en liten gutt",
-          "link": "https://www.vg.no/nyheter/i/oM6jqm/gaza-minst-18-drept-i-israelske-angrep?utm_medium=rss",
-          "date": "2027-01-01T16:51:58.000Z"
-        },
-        {
-          "title": "Fotballspilleren Arthur Sales (24) død etter ulykke på trening",
-          "link": "https://www.vg.no/sport/i/0v4MRM/arthur-sales-doed-mamelodi-sundowns-bekrefter-doedsfallet?utm_medium=rss",
-          "date": "2027-01-01T16:29:22.000Z"
-        },
-        {
-          "title": "Vinddrama for landslagstreneren: – Jeg trodde jeg skulle dø",
-          "link": "https://www.vg.no/sport/i/oM6jrm/finaleomgangen-i-nyttaarshopprennet-avlyst-etter-vindkaos-marius-lindvik-ble-nummer-tre?utm_medium=rss",
-          "date": "2027-01-01T16:11:54.000Z"
-        },
-        {
-          "title": "Prins William håver inn",
-          "link": "https://www.vg.no/rampelys/i/53nPOX/prins-williams-kongelige-pott-21-6-millioner-pund?utm_medium=rss",
-          "date": "2027-01-01T15:20:28.000Z"
         }
       ]
     },
@@ -217,6 +217,21 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+          "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+          "date": "2027-01-02T02:17:00.000Z"
+        },
+        {
+          "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+          "link": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/?.tsrc=rss",
+          "date": "2027-01-02T00:50:02.000Z"
+        },
+        {
+          "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+          "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
+          "date": "2027-01-01T23:07:49.000Z"
+        },
         {
           "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
           "link": "https://www.fool.com/investing/2027/01/01/warren-buffett-said-you-should-be-ready-for-the-stock-market-to-cut-any-stock-you-own-in-half-history-says-he-was-right/?.tsrc=rss",
@@ -283,6 +298,16 @@
           "date": "2027-01-01T18:36:24.000Z"
         },
         {
+          "title": "5 Consumer Stocks With Standout Options Setups for Early 2027",
+          "link": "https://www.barchart.com/story/news/9506946/5-consumer-stocks-with-standout-options-setups-for-early-2027?.tsrc=rss",
+          "date": "2027-01-01T18:30:03.000Z"
+        },
+        {
+          "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html?.tsrc=rss",
+          "date": "2027-01-01T18:24:10.000Z"
+        },
+        {
           "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
           "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
           "date": "2027-01-01T18:05:02.000Z"
@@ -291,31 +316,6 @@
           "title": "Why Arqit Quantum Stock Surged 21% This Week",
           "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/?.tsrc=rss",
           "date": "2027-01-01T18:05:01.000Z"
-        },
-        {
-          "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
-          "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss",
-          "date": "2027-01-01T18:02:45.000Z"
-        },
-        {
-          "title": "How Much Risk is AI Market Concentration Posing?",
-          "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
-          "date": "2027-01-01T18:00:00.000Z"
-        },
-        {
-          "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
-          "date": "2027-01-01T17:06:14.000Z"
-        },
-        {
-          "title": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake",
-          "link": "https://www.fool.com/investing/2027/01/01/if-a-bear-market-strikes-in-2027-avoid-making-this-costly-mistake/?.tsrc=rss",
-          "date": "2027-01-01T17:05:01.000Z"
-        },
-        {
-          "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
-          "link": "https://247wallst.com/investing/2027/01/01/ten-winning-years-in-a-row-have-turned-1000-in-eli-lilly-into-more-than-18000/?.tsrc=rss",
-          "date": "2027-01-01T17:01:02.000Z"
         }
       ]
     },
