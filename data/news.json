@@ -1,10 +1,35 @@
 {
-  "updated": "2027-01-02T03:00:48.058Z",
+  "updated": "2027-01-02T10:14:31.417Z",
   "sources": [
     {
       "id": "nrk",
       "name": "NRK",
       "items": [
+        {
+          "title": "Norsk løpar i tårer etter fiasko: Braut Tour de Ski",
+          "link": "https://www.nrk.no/artikkel/norsk-lopar-i-tarer-etter-fiasko-braut-tour-de-ski-1537403",
+          "date": "2027-01-02T10:02:10.000Z"
+        },
+        {
+          "title": "Kvinne angripen med kniv på Jessheim",
+          "link": "https://www.nrk.no/artikkel/kvinne-angripen-med-kniv-pa-jessheim-1537400",
+          "date": "2027-01-02T08:03:49.000Z"
+        },
+        {
+          "title": "USAs ambassade i Saudi-Arabia i brann etter angrep",
+          "link": "https://www.nrk.no/nyheter/usas-ambassade-i-saudi-arabia-i-brann-etter-angrep-1.18099262",
+          "date": "2027-01-02T07:58:44.000Z"
+        },
+        {
+          "title": "Iranske medier: Iransk sjefforhandler er drept",
+          "link": "https://www.nrk.no/nyheter/iranske-medier_-iransk-sjefforhandler-er-drept-1.18099243",
+          "date": "2027-01-02T04:15:03.000Z"
+        },
+        {
+          "title": "Trump sier Irans øverste leder var mål for angrepet natt til lørdag",
+          "link": "https://www.nrk.no/nyheter/trump-sier-irans-overste-leder-var-mal-for-angrepet-natt-til-lordag-1.18099238",
+          "date": "2027-01-02T03:48:00.000Z"
+        },
         {
           "title": "USA brukte «alle bombers mor» i angrep på Iran",
           "link": "https://www.nrk.no/artikkel/usa-brukte-alle-bombers-mor-i-angrep-pa-iran-1537396",
@@ -16,8 +41,8 @@
           "date": "2027-01-01T23:57:03.000Z"
         },
         {
-          "title": "USA og Israel har angrepet Iran",
-          "link": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395",
+          "title": "Trump: Har angrepet 159 mål i Iran",
+          "link": "https://www.nrk.no/artikkel/trump-har-angrepet-159-mal-i-iran-1537395",
           "date": "2027-01-01T22:51:36.000Z"
         },
         {
@@ -46,8 +71,8 @@
           "date": "2027-01-01T18:04:25.000Z"
         },
         {
-          "title": "Sametings­‡presidenten i nyttårstalen: – 50.000 flere samisktalende",
-          "link": "https://www.nrk.no/artikkel/sametingspresidenten-i-nyttarstalen-50000-flere-samisktalende-1537080",
+          "title": "Sametings­‡presidenten i nyttårstalen: Ønsker 50.000 flere samisktalende",
+          "link": "https://www.nrk.no/artikkel/sametingspresidenten-i-nyttarstalen-onsker-50000-flere-samisktalende-1537080",
           "date": "2027-01-01T17:50:06.000Z"
         },
         {
@@ -79,31 +104,6 @@
           "title": "Så mye romsøppel svevet over Norge på nyttårsaften",
           "link": "https://www.nrk.no/artikkel/sa-mye-romsoppel-svevet-over-norge-pa-nyttarsaften-1535630",
           "date": "2027-01-01T12:17:50.000Z"
-        },
-        {
-          "title": "To drept av fyrverkeri i Tyskland",
-          "link": "https://www.nrk.no/artikkel/to-drept-av-fyrverkeri-i-tyskland-1537378",
-          "date": "2027-01-01T11:41:56.000Z"
-        },
-        {
-          "title": "Magnus Carlsen skal bli far igjen",
-          "link": "https://www.nrk.no/artikkel/magnus-carlsen-skal-bli-far-igjen-1537376",
-          "date": "2027-01-01T11:32:05.000Z"
-        },
-        {
-          "title": "12 personar fekk augeskadar på nyttårsaftan",
-          "link": "https://www.nrk.no/artikkel/12-personar-fekk-augeskadar-pa-nyttarsaftan-1537330",
-          "date": "2027-01-01T10:51:04.000Z"
-        },
-        {
-          "title": "Nyttårsbarnet født klokken 00.01",
-          "link": "https://www.nrk.no/artikkel/nyttarsbarnet-fodt-klokken-0001-1537370",
-          "date": "2027-01-01T10:22:10.000Z"
-        },
-        {
-          "title": "Skalv på startstreken før sin første pallplass: – Jeg blir veldig kald av meg",
-          "link": "https://www.nrk.no/artikkel/skalv-pa-startstreken-for-sin-forste-pallplass-jeg-blir-veldig-kald-av-meg-1537362",
-          "date": "2027-01-01T10:13:35.000Z"
         }
       ]
     },
@@ -112,12 +112,57 @@
       "name": "VG",
       "items": [
         {
+          "title": "Trump la ut skryteliste etter angrepet",
+          "link": "https://www.vg.no/nyheter/i/r8W0w0/trump-publiserer-kart-over-angrepet-i-iran?utm_medium=rss",
+          "date": "2027-01-02T09:58:33.000Z"
+        },
+        {
+          "title": "Haaland avslører treningsgrep: – Har ikke tatt benkpress på ti år",
+          "link": "https://www.vg.no/sport/i/AR3425/erling-braut-haalands-trening-dette-er-oevelser-de-fleste-ikke-vil-gjoere?utm_medium=rss",
+          "date": "2027-01-02T08:56:43.000Z"
+        },
+        {
+          "title": "USAs angrep på Iran",
+          "link": "https://www.vg.no/i/vg_621?utm_medium=rss",
+          "date": "2027-01-02T08:40:23.000Z"
+        },
+        {
+          "title": "Slik vil Demokratene stoppe Trump: – Ute av kontroll",
+          "link": "https://www.vg.no/nyheter/i/6Pkpge/trump-angrep-iran-i-nytt-militaerslag-demokratene-svarer?utm_medium=rss",
+          "date": "2027-01-02T08:33:17.000Z"
+        },
+        {
+          "title": "Flere land stenger luftrommet for sivil luftfart",
+          "link": "https://www.vg.no/nyheter/i/9BEj45/israel-stenger-luftrommet-for-sivil-luftfart?utm_medium=rss",
+          "date": "2027-01-02T08:22:32.000Z"
+        },
+        {
+          "title": "TV 2: Aabrekk bryter Tour de Ski",
+          "link": "https://www.vg.no/sport/i/Br35Le/tv-2-aabrekk-bryter-tour-de-ski?utm_medium=rss",
+          "date": "2027-01-02T08:18:23.000Z"
+        },
+        {
+          "title": "Kvinne forsøkt knivstukket: Gjerningsperson ringte politiet selv",
+          "link": "https://www.vg.no/nyheter/i/g30Vla/kvinne-forsoekt-knivstukket?utm_medium=rss",
+          "date": "2027-01-02T07:51:35.000Z"
+        },
+        {
+          "title": "Ber trenerne snakke ut med stortalentet: – Går rundt med høye skuldre",
+          "link": "https://www.vg.no/sport/i/6Pkma3/kjaeresten-lars-heggen-etter-milla-andreassen-disken-en-god-klem?utm_medium=rss",
+          "date": "2027-01-02T07:17:23.000Z"
+        },
+        {
+          "title": "Soulja Boy narkosiktet – risikerer ti års fengsel",
+          "link": "https://www.vg.no/rampelys/i/Vx1KBr/soulja-boy-siktet-etter-ny-paagripelse?utm_medium=rss",
+          "date": "2027-01-02T04:19:36.000Z"
+        },
+        {
           "title": "Brann i tankskip utenfor Hirtshals",
           "link": "https://www.vg.no/nyheter/i/Vx1yoW/brann-i-tankskip-utenfor-hirtshals?utm_medium=rss",
           "date": "2027-01-02T02:44:01.000Z"
         },
         {
-          "title": "Iransk TV: Drept i angrepet",
+          "title": "Tror Khamenei kan være drept",
           "link": "https://www.vg.no/nyheter/i/Wmq9aj/iransk-tv-drept-i-angrepet?utm_medium=rss",
           "date": "2027-01-02T02:09:04.000Z"
         },
@@ -142,7 +187,7 @@
           "date": "2027-01-02T00:39:12.000Z"
         },
         {
-          "title": "USA og Israel angriper flere mål i Iran: – Langt fra over",
+          "title": "USA og Israel angriper Iran: – Langt fra over",
           "link": "https://www.vg.no/nyheter/i/6Pkp3W/eksplosjoner-nordoest-i-iran?utm_medium=rss",
           "date": "2027-01-01T22:41:51.000Z"
         },
@@ -165,51 +210,6 @@
           "title": "Landsby begravet i snø – 17-åring funnet i live etter fem dager",
           "link": "https://www.vg.no/nyheter/i/r8WB2R/snoeskred-i-kashmir-17-aar-gammel-gutt-reddet-i-live?utm_medium=rss",
           "date": "2027-01-01T21:29:53.000Z"
-        },
-        {
-          "title": "Nigel Farage giftet seg i hemmelighet på nyttårsaften",
-          "link": "https://www.vg.no/rampelys/i/pMpJ6E/nigel-farage-giftet-seg-med-laure-ferrari?utm_medium=rss",
-          "date": "2027-01-01T21:07:04.000Z"
-        },
-        {
-          "title": "Åpenhjertig Freyr: – Vært en vanskelig jul",
-          "link": "https://www.vg.no/sport/i/lMz71L/freyr-alexandersson-julen-har-vaert-vanskelig?utm_medium=rss",
-          "date": "2027-01-01T20:51:18.000Z"
-        },
-        {
-          "title": "«Making A Murderer»-tenåring får redusert straff",
-          "link": "https://www.vg.no/nyheter/i/vkOvQV/making-a-murderer-livstidsdom-reduseres-for-16-aarig-drapsmann?utm_medium=rss",
-          "date": "2027-01-01T20:28:48.000Z"
-        },
-        {
-          "title": "Dette preget Ukraina-krigen i 2026",
-          "link": "https://www.vg.no/nyheter/i/R1yeL2/krigen-utenfor-kartet?utm_medium=rss",
-          "date": "2027-01-01T20:15:21.000Z"
-        },
-        {
-          "title": "Trine Rein: – Lei meg på vegne av menneskeheten",
-          "link": "https://www.vg.no/rampelys/i/vkO40p/dyrevenn-trine-rein-kraftig-ut-mot-fyrverkeri?utm_medium=rss",
-          "date": "2027-01-01T19:33:53.000Z"
-        },
-        {
-          "title": "Årets første «Hver gang vi møtes»: Dette er VGs dom over låtene",
-          "link": "https://www.vg.no/rampelys/i/2v3qxy/hver-gang-vi-motes-2027-janove-ottesen-hylles?utm_medium=rss",
-          "date": "2027-01-01T19:29:46.000Z"
-        },
-        {
-          "title": "Glimt-helten Amahl Pellegrino er klubbløs: – Skal spille til jeg er 40",
-          "link": "https://www.vg.no/sport/i/pMpoqX/amahl-pellegrino-staar-uten-kontrakt?utm_medium=rss",
-          "date": "2027-01-01T19:24:43.000Z"
-        },
-        {
-          "title": "Støre hyller Jakob (14) i nyttårstalen",
-          "link": "https://www.vg.no/nyheter/i/AR36ar/jakob-14-hylles-i-stoeres-nyttaarstale?utm_medium=rss",
-          "date": "2027-01-01T18:30:47.000Z"
-        },
-        {
-          "title": "Britisk ambassadepersonell trekkes ut av Iran",
-          "link": "https://www.vg.no/nyheter/i/aGW55O/storbritannia-trekker-ambassadepersonell-ut-av-iran?utm_medium=rss",
-          "date": "2027-01-01T18:23:38.000Z"
         }
       ]
     },
@@ -217,6 +217,21 @@
       "id": "yahoo",
       "name": "Yahoo Finance",
       "items": [
+        {
+          "title": "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027",
+          "link": "https://www.fool.com/investing/2027/01/02/new-inflation-report-portends-disaster-for-donald-trump-economy-and-ai-driven-bull-market-in-2027/?.tsrc=rss",
+          "date": "2027-01-02T09:26:01.000Z"
+        },
+        {
+          "title": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
+          "link": "https://www.fool.com/investing/2027/01/02/the-3-best-etfs-to-buy-for-2027-in-case-the-sell-off-comes-back/?.tsrc=rss",
+          "date": "2027-01-02T07:03:02.000Z"
+        },
+        {
+          "title": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
+          "link": "https://beincrypto.com/tom-lee-fed-ai-boom-bitcoin/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2027-01-02T04:32:42.000Z"
+        },
         {
           "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
           "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
@@ -301,21 +316,6 @@
           "title": "5 Consumer Stocks With Standout Options Setups for Early 2027",
           "link": "https://www.barchart.com/story/news/9506946/5-consumer-stocks-with-standout-options-setups-for-early-2027?.tsrc=rss",
           "date": "2027-01-01T18:30:03.000Z"
-        },
-        {
-          "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html?.tsrc=rss",
-          "date": "2027-01-01T18:24:10.000Z"
-        },
-        {
-          "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
-          "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
-          "date": "2027-01-01T18:05:02.000Z"
-        },
-        {
-          "title": "Why Arqit Quantum Stock Surged 21% This Week",
-          "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/?.tsrc=rss",
-          "date": "2027-01-01T18:05:01.000Z"
         }
       ]
     },
